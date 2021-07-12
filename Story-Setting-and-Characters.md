@@ -6,6 +6,8 @@ NOT SPOILERS:
 
 will have a story and distinct endings; will not be endless
 
+https://en.wikipedia.org/wiki/Secret_history
+
 allow easy contributing so people can add their own stories (tall tales)
 
 (many countries gained independence in this era)
