@@ -69,7 +69,6 @@ NEXT TASKS FOR PROTOTYPE
 * topdown 3D aiming and functional hitscan ‘pistol’
 * FOV & lighting migration to 3D
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
-* get pathfinding of ghost working (Astar? Navigation? Custom?)
 * ghost enemy ala Mazin’Dark (because it’s almost done) - AI should allow moving through walls but slower than player and only track player when close, should also be invisible, undamagable, and only detectable by sound and by being hit
 * cultist and zombie enemies - basic AI, good hit effects, knockback
 
