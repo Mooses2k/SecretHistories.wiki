@@ -194,6 +194,8 @@ How to deal with falls? Hang onto edge or reel back, probably. Uses a luck.
 
 Meaty hits, high feeling of physicality; fairly lethal combat, yet not too annoying traps
 
+Saber treatise from the 1800s (pg 6 shows lines of attack, with 7 being the thrust): https://swordfight.uk/wp-content/uploads/2018/01/ART-OF-DEFENCE-ON-FOOT-1824-Fourth-Edition.pdf
+
 Cursor right over top of enemy is more likely to be crit and damage is better closer to centerline the hit is; so stuff is grazing if not direct (especially against PC)
 
 two light rounds or one heavy round to center-mass stops a non-frenzied target
