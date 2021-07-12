@@ -123,6 +123,7 @@ Variety of locations and stories, PC internal monologue
 * different time periods and missions ala Nocturne
 * Thief
 * Secret Histories ala Cultist Simulator
+* Dark Pictures Anthology
 
 Co-op
 * ASw
