@@ -71,6 +71,7 @@ NEXT TASKS FOR PROTOTYPE
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
 * ghost enemy ala Mazin’Dark (because it’s almost done) - AI should allow moving through walls but slower than player and only track player when close, should also be invisible, undamagable, and only detectable by sound and by being hit
 * cultist and zombie enemies - basic AI, good hit effects, knockback
+* make lantern flicker a bit and be a little wavy
 
 ---INITIAL PROTOTYPE DONE---
 
