@@ -2,7 +2,7 @@
 
 ### 4.1 STORIES, VIGNETTES, NARRATIVE
 
-Too many spoilers here - collaborators only.
+(Too many spoilers here - collaborators only.)
 
 
 ### 4.2. GAME WORLD
@@ -13,9 +13,36 @@ beautiful decay, the beauty of ruins and abandoned places; cities in rain; night
 not constantly menacing, but moments of discomfort or wrongness sometimes penetrate this
 
 
-### 4.2.2. LOCATIONS/LEVELS
+### 4.2.2. LOCATIONS/LEVEL IDEAS
 
-Too many spoilers here - collaborators only.
+* Taiga in Siberia down to mosquitoy Lake Baikal
+* Dead forest in haze
+* Louisana bayou
+* New England gas lamp Lovecraft classic
+* Mozambique & South Africa
+* Wild West (in the Bone Tomahawk niche)
+* China during the Boxer Rebellion
+* caves - ice caves (Frozen Depths), lava caves, sea cave
+* Train - Union Pacific, Orient Express murder mystery or hunt and be hunted onboard, wreck on a lonely railway with abandoned rail station nearby
+* Ship of sail (The Terror in the arctic)
+* Circus or theme park, freak show
+* Castle, Cathedral, Crypt, Catacombs, Tomb
+* Farm, Barn
+* Tenements
+* Aquarium
+* Multistory Library
+* Lonely Bridge
+* Boathouse
+* Docks
+* Clocktower
+* Haunted mansion, of course
+* Tower, lighthouse
+*Ruins - contemporary early Industrial Revolution, middle ages, ancient Egypt, the East, South/Central America
+* Graveyard
+* Barely sub-surface in a diving bell
+* Hedge maze
+
+(Many spoilery locations not mentioned - collaborators only.)
 
 
 ### 4.2.3. LEVELS & LEVEL GEN
