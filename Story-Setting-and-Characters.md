@@ -10,7 +10,7 @@
 ### 4.2.1 GENERAL LOOK AND FEEL OF WORLD
 
 Beautiful decay, the beauty of ruins and abandoned places; cities in rain; night in the woods;
-not constantly menacing, but moments of discomfort or wrongness sometimes penetrate this
+not constantly menacing, but moments of discomfort or wrongness sometimes penetrate this.
 
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
