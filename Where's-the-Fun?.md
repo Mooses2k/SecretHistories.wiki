@@ -44,12 +44,6 @@ The fact that the complexity of RLs comes from simple individual elements also m
 https://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php
 https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-roguelike-game-d4e7e00dee4
 
-most puzzles in historic adventure games are silly, but conversations can be good
-The Hotline Miami interludes were lovely; this game could be, in a way, Hotline Cthulhu
-
-Combat seems like the focus; exploration, story, and conversation next
-    another focus is both tactics as well as character development/item-use strategy, exploration strategy
-
 "Berlin Interpretation defined roguelikes as having eight specific design tenets: random map generation, permadeath, turn-based combat, grid based movement, complexity to allow multiple solutions, non-modal so that all actions can be performed at any time, resource management, and hack 'n' slash combat. In order for a game to qualify as a roguelike based on the Berlin Interpretation, a game must meet all eight criteria."
     so, get rid of turn-based
     grid-based level design, but not movement
