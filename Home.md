@@ -19,4 +19,4 @@ Game Assets<br>
 <br>
 Where's the Fun?<br>
 <br>
-[Code Style Guide](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html)<br>
+<a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
