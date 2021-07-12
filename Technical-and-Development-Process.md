@@ -64,11 +64,11 @@ NEXT TASKS FOR PROTOTYPE
 * make design doc (use wireframes, pictures, bullet lists, mood boards for art style; Github + kanban - don't spoil story (allow many people to work with the millenialist cult idea, but don't spoil core story); move missing mechanics etc from wiki to this list below or straight to Issues in Github
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
 * make walls slighter bigger for better corners and SOP it
-* get pathfinding of ghost working (Astar? Navigation? Custom?)
 * fix player character not rotating when pointing out of map? (mesh below floor throughout map?)
 * topdown 3D aiming and functional hitscan ‘pistol’
 * FOV & lighting migration to 3D
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
+* get pathfinding of ghost working (Astar? Navigation? Custom?)
 * ghost enemy ala Mazin’Dark (because it’s almost done) - AI should allow moving through walls but slower than player and only track player when close, should also be invisible, undamagable, and only detectable by sound and by being hit
 * cultist and zombie enemies - basic AI, good hit effects, knockback
 
