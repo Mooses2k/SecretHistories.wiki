@@ -110,9 +110,9 @@ Different random gen styles for different areas: dungeon vs train vs graveyard v
 ### 4.2.4 TRAINING LEVEL
 
 Don’t be too unfriendly too early. Don’t push players away, give them a chance and help them learn basics.
-Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run.
+Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run. Game's hard, but give every opportunity to learn and git gud.
 
-Raven familiar = T'toryal Brrrd the tutorial bird - a little bit racist or crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and smart, sometimes creepy and weird
+Raven familiar = T'toryal Brrrd the tutorial bird - a little bit racist or crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and sharp, sometimes creepy and weird
 
 
 ### 4.3 CHARACTERS
