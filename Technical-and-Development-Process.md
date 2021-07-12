@@ -65,7 +65,6 @@ NEXT TASKS FOR PROTOTYPE
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
 * discuss art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
-* ghost enemy ala Mazin’Dark (because it’s almost done) - AI should allow moving through walls but slower than player and only track player when close, should also be invisible, undamagable, and only detectable by sound and by being hit
 * cultist and zombie enemies - basic AI, good hit effects, knockback
 * make lantern flicker a bit and be a little wavy
 * simple moody ambient noise/music loop
