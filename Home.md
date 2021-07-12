@@ -13,7 +13,7 @@ Start here-^<br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Gameplay-and-Mechanics>Gameplay and Mechanics</a><br>
 Story, Setting, & Characters<br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Interface>Interface</a><br>
-Artificial Intelligence<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Artifical-Intelligence>Artificial Intelligence</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Technical-and-Development-Process>Technical & Development Process</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Game-Assets>Game Assets</a><br>
 <br>
