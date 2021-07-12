@@ -20,7 +20,7 @@ Graveyard file shows it too
 
 ### 5.2. CONTROL SYSTEM
 
-(better to have fewer keys that then have overloaded uses)
+(better to have fewer keys, overloaded uses rather than TOO MANY KEYS)
 (when show control screen first time, ask if prefer E for ‘interact’ or F (other will be off-hand fire)
 (have somebody else think up gamepad controls)
 
