@@ -9,7 +9,7 @@
 
 ### 4.2.1 GENERAL LOOK AND FEEL OF WORLD
 
-beautiful decay, the beauty of ruins and abandoned places; cities in rain; night in the woods;
+Beautiful decay, the beauty of ruins and abandoned places; cities in rain; night in the woods;
 not constantly menacing, but moments of discomfort or wrongness sometimes penetrate this
 
 
@@ -22,7 +22,7 @@ not constantly menacing, but moments of discomfort or wrongness sometimes penetr
 * Mozambique & South Africa
 * Wild West (in the Bone Tomahawk niche)
 * China during the Boxer Rebellion
-* caves - ice caves (Frozen Depths), lava caves, sea cave
+* Caves - ice caves (Frozen Depths), lava caves, sea cave
 * Train - Union Pacific, Orient Express murder mystery or hunt and be hunted onboard, wreck on a lonely railway with abandoned rail station nearby
 * Ship of sail (The Terror in the arctic)
 * Circus or theme park, freak show
@@ -47,7 +47,7 @@ not constantly menacing, but moments of discomfort or wrongness sometimes penetr
 
 ### 4.2.3. LEVELS & LEVEL GEN
 
-designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike)
+Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike)
 Make some vaults per area in an easy format like CDDA
 JSON as much as possible
 Different random gen styles for different areas: dungeon vs train vs graveyard vs mansion vs caves, for instance
