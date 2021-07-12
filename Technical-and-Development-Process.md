@@ -2,16 +2,18 @@
 
 ### 7.1. TARGET HARDWARE
 
-Low-end gaming computer
-HTML5 if possible
+* Low-end gaming computer
+* HTML5 if possible
 
 
 ### 7.2. DEVELOPMENT HARDWARE AND SOFTWARE
 
 Godot, GDScript, JSON
+
 https://github.com/nezvers/Godot-GameTemplate
     and other templates for boring stuff
-currently based on ic3bug’s Multiplayer FPS template
+
+eventually referencing code from ic3bug’s Multiplayer FPS template
 
 
 ### 7.3. NETWORK REQUIREMENTS
@@ -21,19 +23,25 @@ tk
 
 ### 7.4. DEVELOPMENT PROCESS
 
-CREDITS & HELPERS
-    Design
-        Mooses2k
-    Art
-        pratamacam
-        jlmodels
-        itch.io etc artists
-    Programming
-        crazyStewie
-        Mooses2k
-    Writing
-        Mooses2k
-    Testing
+CREDITS
+
+Design
+* Mooses2k
+
+Programming
+* crazyStewie
+* Mooses2k
+
+Art
+* pratamacam
+* jlmodels
+* itch.io etc artists (add as use)
+
+Writing
+* Mooses2k
+
+Testing
+
 
 DEVELOPMENT PROCESS
 use Github Projects board, break into two-week milestones
@@ -140,3 +148,4 @@ NEXT TASKS FOR PROTOTYPE
 * Fashion Souls & more and more objects, characters, etc
 * CDDA JSON compatability
 * crowd-sourced stories/levels (and programming & other assets etc, as it's FOSS)
+* GPT-3 integration :)
