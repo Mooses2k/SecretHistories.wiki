@@ -2,13 +2,13 @@
 
 ### 8.1. MODELS
 
-(objects and characters should have origin bottom-center; floors, top-center, walls should be 1x3x.01m apparent and should be aligned on the edge of a floor tile, just 0.5 m to the [unknown direction at the moment] direction of origin, with that origin at bottom)
+(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1x3x.01m apparent and should be aligned on the edge of a floor tile, just 0.5 m to the [unknown direction at the moment] direction of origin, with that origin at bottom)
 
 FIREARMS from the period
 * S&W Model 1 revolver
 * S&W Model 10
 * Colt Frontier revolver
-* Sharps
+* Sharps rifle
 * Colt Model 1878 Coach Gun
 * Colt Peacemaker, Colt M1892
 * Nagant M1985
