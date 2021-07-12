@@ -30,8 +30,10 @@ Roguelike gamers, topdown shooter gamers, stealth gamers, Souls gamers, masochis
 
 Top-down or FPS, enter the procedurally generated dungeon/mansion/graveyard/town/train/ship and explore, discover secrets. Sneak past foes, fight brutally and realistically when necessary. Fighting uses realistic melee tactics and skills. Long-guns of the 1890s such as the Winchester rifle and double-barreled shotguns will be common. Offhand items can be melee weapons, guns, throwables, lanterns, and more. Guns use a Receiver-style fiddliness and most handguns of the era are single-action, requiring pulling the hammer before each shot. Makes shooting a little slower and slightly cumbersome until skill developed, but gives weight to the experience - all weapons suitably deadly with one- and two-shots common. Overall, rewards skill and leans towards showing that the player is not Rambo versus the horror of the cosmos.
 
+Things that lurk can hear noise the player makes, and see spill-over from the player's light source. They will flank or lay in ambush and run to gather reinforcements. Different factions will move through the level with their own objectives and reactions to other factions.
+
 Eventually:
-Vignettes between missions like Hotline Miami whereby player learns about lore and something that needs to be done. Planning for an expedition, maybe buying from an interesting supplier NPC with conversation. Overland map with random encounters based on resources and people brought along. Can upgrade character with equipment and feats.
+Vignettes between missions like Hotline Miami whereby player learns about lore and a prompt for something that needs to be done in the world. Planning for an expedition, maybe buying from an interesting supplier NPC with conversation. Overland map with random encounters based on resources and people brought along. Can upgrade character with equipment and feats.
 
 Combat seems like the focus; exploration, story, and conversation next. Another focus is both interesting tactics, character development/item-use strategy, exploration strategy.
 
