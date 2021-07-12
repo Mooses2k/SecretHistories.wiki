@@ -79,7 +79,7 @@ NEXT TASKS FOR PROTOTYPE
 * better zombie model w/ aimations - idle, walk, grab, bite from grab, ragdoll die
 * good configurable gunsmoke, light, & sound
 
----BASIC PLAYER ANIMATIONS PROTOTYPE DONE---
+---BASIC ANIMATIONS PROTOTYPE DONE---
 
 * melee - different hitboxes for foible and forte of weapons, different hurt boxes for graze, solid hit, & critical
 * grabs and holding thrust in enemy and moving them, throwing to ground
