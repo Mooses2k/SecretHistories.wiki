@@ -4,6 +4,14 @@
 
 (objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1x3x.01m apparent and should be aligned on the edge of a floor tile, just 0.5 m to the [unknown direction at the moment] direction of origin, with that origin at bottom)
 
+Clothing styling
+* khaki/navy trenchcoat/covert coat, pea coat, bridge coat (gun flap, shoulder-holster)
+* British army desert khaki
+* Hunt:Showdown for examples for the bayou, 
+* Wild West examples everywhere
+* Boxer Rebellion?
+* Indian rebel with pagri and talwar?
+
 FIREARMS from the period
 * S&W Model 1 revolver
 * S&W Model 10
