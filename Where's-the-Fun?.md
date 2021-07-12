@@ -1,0 +1,58 @@
+### 9. WHERE’S THE FUN?
+
+"Complex systems that require me to be strategic and tactical at the same time. Also building tons of characters and playing around the game.
+Also, YASD."
+
+"They're not carefully controlled structured experiences like most games, without their mechanics being too out of whack to enjoy. Or in other words, you get to learn them."
+
+"If you think about it, the reason why roguelikes are so based on procedural generation and general randomness is because their creators fucking want to play the game too - without knowing where every secret is and how to win each battle before-hand! It's a bit egocentric if you want to think of it that way, but that doesn't mean it's any less of a great game design or player experience!"
+
+"I love exploring all the different aspects of the character build space, and the decisions I have to make about my setup. Then I love the challenges that come along and threaten me, and require clever solutions.
+What I dislike most is the game duration. Roguelikes tend to have really long runs, and there are famous classics of the genre that have run times that make me unwilling to even try them. Shorter games like Brogue, and even D**mRL and The Ground Gives Way, are still too long for me to casually bop out a game when I have a small crack of time in my life."
+
+"Most games guarantee success, so you never really achieve it. In roguelikes, you earn it, it's real.
+Roguelikes have actual consequences to your actions. Every decision matters, and it can all go to shit with one wrong one.
+When I turn a corner and see a dragon or something big, it's a pants-crapping moment. It fulfils the fantasy of all those books and movies I saw growing up. When I see a dragon or something big in most other games, all I see is a bigger goblin."
+
+">it can all go to shit with one wrong one
+This is also a weakness of roguelikes, in my opinion, because this can be taken to extremes that are not strategically meaningful, fun or interesting - especially if a game is designed or coded so that it can be relatively common.
+One example I have is in r/DCSS - you can be breezing through a branch, completely obliterating everything on your path with ease, taking out dozens of enemies at a time because you're over-powered for the current level and then you die because you didn't notice that there actually was an out-of-level creature among the dozens of fodder in your screen. Or you realize too late that you're in trouble because your HP just went to 10%.
+Don't get me wrong, I'm all for keeping players on their toes and never giving you a feeling that you're completely secure, anywhere you may be, whatever step of overpowered either. My problem with that is that the game requires you to mash buttons constantly to get rid of dozens if not half a hundred monsters in some levels, yet at the same time it requires you not to mash buttons because an overpowered monster that is "hidden in plainsight" could kill you in two turns if you do one-too-many mashes when you shouldn't. That's just shit-head design."
+
+"Roguelikes are the ultimate tactical experience - not even games like X-Com do it better, in my opinion. That's my initial draw to RLs, I think. They are rich, fun, challenging, not too fast but not too sluggish either, mentally engaging, with high stakes and high rewards...
+They hit that sweet spot that is defined by one of my favorite game design principles: simple elements combining with each other to create very complex situations. Be it different items that you're holding allowing you to make strategic plays or two different monsters that on their own are simple to deal with but when combined make you really stop to think how to handle the situation - you just never exhaust the possibilities. Even if you play the same character build and game for ten years, the way roguelikes are designed, it's almost guaranteed that you'll always come into a novel situation once in a while - or an old situation that you are now seeing with new eyes and new ways to approach it!
+The fact that the complexity of RLs comes from simple individual elements also means that you never have to read the manual before beginning.. which you definitely can't do with chess, for example, or Magic: The Gathering! Each individual concept is very simple - sure, a RL may have hundreds of wands, scrolls and potions, but you don't need to know any of that in advance, all you have to do is try your new thing once, learn what it does and then you're good to go for next time. It's all very intuitive and lets you learn while you play, which is amazing - but at the same time, as all rogues here know, it gives birth to a level of complexity and richness that is almost unmatched in the gaming scene... it's a bit of a miracle of game design, to be honest."
+
+"Impermanence
+        I think the reason to play roguelikes in general, and NetHack in particular, is what it teaches you about the impermanence of all things. This is such an important life lesson that many Eastern religions make this a focal point.
+        For example, take Tibetan Buddhists. They have a ritual where they painstakingly craft an incredibly detailed sand mandala. The work takes days. Then they destroy it.
+        Many modern roguelikes downplay the pain of permadeath by making the game fairly short. If you die, then you lose 20-40 minutes of work in a worst-case scenario.
+        NetHack embraces the philosophy of permadeath. You can put in 12 hours or more carefully crafting a character. You are extremely careful to be fully mindful at all moments. You’ve thought about all 40,000 keystrokes that you’ve made to this point.
+        Then maybe you get impatient and press left one too many times and die.
+        Maybe you stop paying careful attention for just a tiny moment. Maybe you just didn’t realize that a sea creature could grab you and pull you in. Maybe it is completely out of your control and a black dragon spawns due to pure randomness and blasts you with disintegration.
+        All your work is gone forever.
+        Maybe I just think about stuff too much, but when this happens to me it really forces me to confront the idea of impermanence.
+    Lessons for Life
+        All of the scenarios I just listed have corresponding counterparts in real life. Maybe you are a really careful driver, but in a moment of impatience you don’t look both ways and you are in a serious accident.
+        It only took that tiny moment. Maybe you didn’t realize that the intersection gave the other person the right of way. Maybe you were careful, and randomness put you in a position where the other person was drunk.
+        The point is that your actions and choices have consequences that are sometimes irreversible. Randomness has consequences that are sometimes irreversible.
+        Just as the Buddhist ritual teaches you this lesson and lets you think about it before the consequences are real, NetHack also teaches you this lesson.
+        This may seem silly to people who haven’t experienced putting a whole day of effort into something that gets lost forever, but it really makes you think about these issues and which of your choices led you there."
+
+(Dark Souls too kinda) and Dead Cells mixes roguelike elements with traditional metroidvania levels resulting a unique “roguevania” style that encourages exploration throughout levels and finding hidden pathways to new areas.
+
+https://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php
+https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-roguelike-game-d4e7e00dee4
+
+most puzzles in historic adventure games are silly, but conversations can be good
+The Hotline Miami interludes were lovely; this game could be, in a way, Hotline Cthulhu
+
+Combat seems like the focus; exploration, story, and conversation next
+    another focus is both tactics as well as character development/item-use strategy, exploration strategy
+
+"Berlin Interpretation defined roguelikes as having eight specific design tenets: random map generation, permadeath, turn-based combat, grid based movement, complexity to allow multiple solutions, non-modal so that all actions can be performed at any time, resource management, and hack 'n' slash combat. In order for a game to qualify as a roguelike based on the Berlin Interpretation, a game must meet all eight criteria."
+    so, get rid of turn-based
+    grid-based level design, but not movement
+    everything else sounds good
+
+"The point of a good rogue-like is never about getting to the end, but all the varying ways the middle can turn out differently. "
