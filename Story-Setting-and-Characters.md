@@ -44,8 +44,6 @@ Darkwood vignettes; Hotline Miami and Katana Zero style too
 
 Opening mission is tutorial survival and reach surface, is not meant to be won, but could be with excellent play on subsequent tries.
 
-Raven familiar = T'toryal Brrrd the tutorial bird - a little bit racist or crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and smart, sometimes creepy and weird
-
 If certain player characters die, others can take over for some missions with changes to story for better or ill. Make it so that can leave almost any mission and that failing some in some ways or even dying can be better.
 
 The Staircase in Olympic National Park developed in this time period, 1890
@@ -113,6 +111,8 @@ Different random gen styles for different areas: dungeon vs train vs graveyard v
 
 Don’t be too unfriendly too early. Don’t push players away, give them a chance and help them learn basics.
 Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run.
+
+Raven familiar = T'toryal Brrrd the tutorial bird - a little bit racist or crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and smart, sometimes creepy and weird
 
 
 ### 4.3 CHARACTERS
