@@ -138,6 +138,7 @@ NEXT TASKS FOR PROTOTYPE
 * more tilesets
 * more foes & obstacles & challenges
 * multiple storylines & more player characters
+* expedition system, conversation system, buying gear, etc
     ...
 
 ---BETA DONE---
