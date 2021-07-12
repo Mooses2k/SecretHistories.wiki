@@ -44,6 +44,7 @@ Testing
 
 
 DEVELOPMENT PROCESS
+
 use Github Projects board, break into two-week milestones
 
 "We don't use a monolithic GDD that evolves during development, but rather a document that can be used by the team to get up to speed. Then, a few corrections are made to reflect the feedback or ideas of the team during the Game Design phase.
