@@ -5,18 +5,18 @@ Or<br>
 Or<br>
 <b>CURIOUS HAPPENINGS SURROUNDING THE CULT OF EARTHLY KNOWLEDGE CIRCA THE YEAR 1900 AS TOLD BY VARIOUS PARTIES CONTEMPORARY TO SAID EVENTS, VOL I.</b>
 </p>
-
-
-Game Overview
-Start here.
-
-Gameplay and Mechanics
-Story, Setting, & Characters
-Interface
-Artificial Intelligence
-Technical & Development Process
-Game Assets
-
-Where's the Fun?
-
-[Code Style Guide](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html)
+<br>
+<br>
+Game Overview<br>
+Start here.<br>
+<br>
+Gameplay and Mechanics<br>
+Story, Setting, & Characters<br>
+Interface<br>
+Artificial Intelligence<br>
+Technical & Development Process<br>
+Game Assets<br>
+<br>
+Where's the Fun?<br>
+<br>
+[Code Style Guide](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html)<br>
