@@ -1,5 +1,7 @@
 ### 9. WHERE’S THE FUN?
 
+Other opinions:
+
 "Complex systems that require me to be strategic and tactical at the same time. Also building tons of characters and playing around the game.
 Also, YASD."
 
