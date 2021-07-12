@@ -1,0 +1,89 @@
+### 5. INTERFACE
+
+### 5.1. VISUAL SYSTEM
+
+FOV/MOUSE-AIM
+about ASw size player or a bit smaller? Camera zoom controllable or automatic based on field (Noct), city/town/large building (ASw), crypt/cave (Unexplored/Crown Trick)
+
+FOV SOLUTION:
+Solved by crazyStewie
+
+minimum of UI (avoid bars, numbers, etc)
+* heavy breathing for stamina?
+* bleeding and favoring limbs/wobbling for injury; shrinking, red vision
+* remembering/physically checking ammo remaining
+* if do have popouts, keep to sides of screen, not a toolbar on bottom, right-side, left-side slideouts for inv and char? keep center play space more square?
+
+have message history like a roguelike?
+Graveyard file shows it too
+
+
+### 5.2. CONTROL SYSTEM
+
+(better to have fewer keys that then have overloaded uses)
+(when show control screen first time, ask if prefer E for ‘interact’ or F (other will be off-hand fire)
+(have somebody else think up gamepad controls)
+
+Movement
+* WASD ala ASw
+* Shift - sprint (loud, reduces stamina)
+* C or LAlt - toggle crouch (later implemented, offer hold or toggle)
+* Space - overloaded for dodge/lunge, mantle (when we have different height stuff), jump (if sprinting, once we have things to jump)
+
+Inventory
+* I or TAB - inventory (and char sheet?)
+* 1-2 - wield or stow strappable long weapon (longguns, swords)
+* 3-0 - wield or stow small (perhaps in off-hand) item
+* T - throw if cursor not close, drop item on surface when mouse pointed close by?
+
+Melee (stick/bar, knife, saber, spear, staff/polearm)
+(maybe letting go of mouse button early turns it into a feint?)
+* Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint
+* Right - 1 or 3 cut etc
+* Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard
+* Thumb - Parry (block is auto if you're facing and not acting, but takes stamina)
+* F to grab and potentially move (also should be able to do this with spear/pitchfork!)
+* LCtrl - kick (doors, Sparta, downed enemies stomp)
+
+Gun (ready)
+* Left-click - fire
+* Right-click - aim (zooms screen? allows moving mouse out further? just more accurate? slows movement?)
+* Middle-click - pistol-whip/butt-strike/bayonet
+* Mouse-thumb - hammer/levering (option for hammering to be automatic)
+
+Gun (reloading) (option for easy reloading with R)
+* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject (be aware this maybe should be reversed on shotguns)
+* R - remove spent shells/ejector rod
+* E - enter new shells (with speedloader if have) (feat to do two at a time)
+
+Mouse-wheel?
+* Zoom? nah
+* change weapon?/item? maybe
+* change ammo? no
+* Cycle other action options? modal use can be annoying
+* Rotate cylinder of SAA etc?
+* Slowly open doors?
+
+Off-hand
+(don't be annoying and require free hand to pick items up)
+(inventory keys above to wield or stow item)
+* X or V for left weapon's hammer?
+* disallow reloading left gun while in left hand
+* most revolvers of the era were single-action, so needed hammer cocked each shot
+* E - execute/evoke/engage/eat/empty(into your mouth) offhand item; swing one-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
+(E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
+
+Interface & misc
+* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to stake a door? (or as item consumable off-hand use?); Hold F to drag body or live enemy or something like furniture to blockade
+* Z - zap a spell? (spoiler territory)
+* L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
+* Enter - Text chat/chat with NPC/make noise
+* M - map
+* J - journal, found documents, etc
+* Esc - menu (no pause unless local game?)
+
+
+### 5.4 HELP SYSTEM
+
+Systems hints in dialogue and logs
+Learn something about the weapons and lore by looking at them; gameplay hints too
