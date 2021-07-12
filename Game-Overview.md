@@ -33,6 +33,8 @@ Top-down or FPS, enter the procedurally generated dungeon/mansion/graveyard/town
 Eventually:
 Vignettes between missions like Hotline Miami whereby player learns about lore and something that needs to be done. Planning for an expedition, maybe buying from an interesting supplier NPC with conversation. Overland map with random encounters based on resources and people brought along. Can upgrade character with equipment and feats.
 
+Combat seems like the focus; exploration, story, and conversation next. Another focus is both interesting tactics, character development/item-use strategy, exploration strategy.
+
 
 ### 2.5. ART STYLE
 
