@@ -63,6 +63,7 @@ MOVE TO ISSUES AND SET APPROPRIATE MILESTONES - CHECK WITH STEWIE
 NEXT TASKS FOR PROTOTYPE
 * make design doc (use wireframes, pictures, bullet lists, mood boards for art style; Github + kanban - don't spoil story (allow many people to work with the millenialist cult idea, but don't spoil core story); move missing mechanics etc from wiki to this list below or straight to Issues in Github
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
+* decide on the project organization
 * make walls slighter bigger for better corners and SOP it
 * fix player character not rotating when pointing out of map? (mesh below floor throughout map?)
 * topdown 3D aiming and functional hitscan ‘pistol’
