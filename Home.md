@@ -12,7 +12,7 @@ Start here-^<br>
 <br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Gameplay-and-Mechanics>Gameplay and Mechanics</a><br>
 Story, Setting, & Characters<br>
-Interface<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Interface>Interface</a><br>
 Artificial Intelligence<br>
 Technical & Development Process<br>
 Game Assets<br>
