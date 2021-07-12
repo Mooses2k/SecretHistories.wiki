@@ -11,7 +11,7 @@ Or<br>
 Start here-^<br>
 <br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Gameplay-and-Mechanics>Gameplay and Mechanics</a><br>
-Story, Setting, & Characters<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Story-Setting-and-Characters>Story, Setting, & Characters</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Interface>Interface</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Artifical-Intelligence>Artificial Intelligence</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Technical-and-Development-Process>Technical & Development Process</a><br>
