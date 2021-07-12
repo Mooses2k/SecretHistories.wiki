@@ -2,7 +2,63 @@
 
 ### 4.1 STORIES, VIGNETTES, NARRATIVE
 
-(Too many spoilers here - collaborators only.)
+NOT SPOILERS:
+
+will have a story and distinct endings; will not be endless
+
+allow easy contributing so people can add their own stories (tall tales)
+
+(many countries gained independence in this era)
+https://en.wikipedia.org/wiki/British_Raj & https://en.wikipedia.org/wiki/Indian_Civil_Service & https://en.wikipedia.org/wiki/Kim_(novel)
+Egypt
+South Africa
+Louisiana bayou
+Siberian taiga & tundra
+Steppes & Lake Baikal
+Tibet or Nepal
+https://en.wikipedia.org/wiki/Office_of_Naval_Intelligence
+https://en.wikipedia.org/wiki/Okhrana
+https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898) & https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War
+https://en.wikipedia.org/wiki/Wounded_Knee_Massacre
+https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution
+https://en.wikipedia.org/wiki/Matchgirls%27_strike
+https://en.wikipedia.org/wiki/The_Secret_Agent
+https://en.wikipedia.org/wiki/Bituminous_Coal_Miners%27_Strike_of_1894 (firedamp)
+https://en.wikipedia.org/wiki/Klondike_Gold_Rush
+https://en.wikipedia.org/wiki/1892_New_Orleans_general_strike
+https://en.wikipedia.org/wiki/Plessy_v._Ferguson
+
+Ways to tell story in a game that aren't hackneyed
+* beware notes and audiologs etc - they can be overused and silly; have to use notes and journals somewhat, but it's...easy to be corny here
+* narrator? Hotline Miami, Dark Pictures Anthology, 
+* internal narration maybe best (Thief) though silent protagonist an option (Souls, HL)
+* journal written by PC ala Night in the Woods, as unreliable narrator
+* show, don't tell generally; leave lore hidden in plain sight and pieced together over time like Dark Souls
+
+teach history of the period
+
+can use this:
+At the end of the 19th century, the Yellow Peril or Yellow Terror had gripped the imagination of the Western world; works such as weird fiction author M. P. Shiel’s The Yellow Danger; Or, what Might Happen in the Division of the Chinese Empire Should Estrange all European Countries (1898) were pure invective, fueling racist and Orientalist fantasies about Asia and the prospect of a global conflict on the lines not of nation-states, but of race.
+
+Darkwood vignettes; Hotline Miami and Katana Zero style too
+
+Opening mission is tutorial survival and reach surface, is not meant to be won, but could be with excellent play on subsequent tries.
+
+Raven familiar = T'toryal Brrrd the tutorial bird - a little bit racist or crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and smart, sometimes creepy and weird
+
+If certain player characters die, others can take over for some missions with changes to story for better or ill. Make it so that can leave almost any mission and that failing some in some ways or even dying can be better.
+
+The Staircase in Olympic National Park developed in this time period, 1890
+
+New England legends, generally
+
+sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat areas
+
+https://en.wikipedia.org/wiki/Crimean_War
+
+Thief like intro text crossing the screen for story; that jingle and mood of the original Thief game's intro is good too
+
+(Many spoilers not listed here - collaborators only.)
 
 
 ### 4.2. GAME WORLD
