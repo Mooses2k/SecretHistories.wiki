@@ -14,7 +14,7 @@ Start here-^<br>
 Story, Setting, & Characters<br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Interface>Interface</a><br>
 Artificial Intelligence<br>
-Technical & Development Process<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Technical-and-Development-Process>Technical & Development Process</a><br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Game-Assets>Game Assets</a><br>
 <br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Where's-the-Fun%3F>Where's the Fun?</a><br>
