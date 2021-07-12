@@ -98,6 +98,7 @@ Depth of simulation, procedural
 * Shadows of Doubt
 * Noita for fire, water, sand, poison, etc
 * Smart Kobold
+* Monstrum
 
 Meaty, physical, detailed
 * Receiver
