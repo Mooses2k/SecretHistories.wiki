@@ -10,7 +10,7 @@ Or<br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Game-Overview>Game Overview</a><br>
 Start here-^<br>
 <br>
-Gameplay and Mechanics<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Gameplay-and-Mechanics>Gameplay and Mechanics</a><br>
 Story, Setting, & Characters<br>
 Interface<br>
 Artificial Intelligence<br>
