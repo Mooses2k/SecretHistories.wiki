@@ -65,8 +65,7 @@ NEXT TASKS FOR PROTOTYPE
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
 * decide on the project organization
 * make walls slighter bigger for better corners and SOP it
-* fix player character not rotating when pointing out of map? (mesh below floor throughout map?)
-* topdown 3D aiming and functional hitscan ‘pistol’
+* topdown 3D aiming and functional hitscan ‘pistol’ (currently needs to be inside enemy)
 * FOV & lighting migration to 3D
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
 * ghost enemy ala Mazin’Dark (because it’s almost done) - AI should allow moving through walls but slower than player and only track player when close, should also be invisible, undamagable, and only detectable by sound and by being hit
