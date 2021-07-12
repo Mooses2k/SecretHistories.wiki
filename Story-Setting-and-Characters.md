@@ -47,17 +47,16 @@ not constantly menacing, but moments of discomfort or wrongness sometimes penetr
 
 ### 4.2.3. LEVELS & LEVEL GEN
 
-Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike)
-Make some vaults per area in an easy format like CDDA
-JSON as much as possible
-Different random gen styles for different areas: dungeon vs train vs graveyard vs mansion vs caves, for instance
+Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike).
+Make some vaults per area in an easy format like CDDA.
+JSON as much as possible.
+Different random gen styles for different areas: dungeon vs train vs graveyard vs mansion vs caves, for instance.
 
 
 ### 4.2.4 TRAINING LEVEL
 
 Don’t be too unfriendly too early. Don’t push players away, give them a chance and help them learn basics.
-Movement, inventory, melee, offhand items, guns
-Light, noise, stealth, positioning, preparation, when to run
+Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run.
 
 
 ### 4.3 CHARACTERS
