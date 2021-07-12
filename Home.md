@@ -7,7 +7,7 @@ Or<br>
 </p>
 <br>
 <br>
-Game Overview<br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Game-Overview>Game Overview</a><br>
 Start here.<br>
 <br>
 Gameplay and Mechanics<br>
