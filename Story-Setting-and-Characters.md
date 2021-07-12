@@ -9,24 +9,24 @@ will have a story and distinct endings; will not be endless
 allow easy contributing so people can add their own stories (tall tales)
 
 (many countries gained independence in this era)
-https://en.wikipedia.org/wiki/British_Raj & https://en.wikipedia.org/wiki/Indian_Civil_Service & https://en.wikipedia.org/wiki/Kim_(novel)
-Egypt
-South Africa
-Louisiana bayou
-Siberian taiga & tundra
-Steppes & Lake Baikal
-Tibet or Nepal
-https://en.wikipedia.org/wiki/Office_of_Naval_Intelligence
-https://en.wikipedia.org/wiki/Okhrana
-https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898) & https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War
-https://en.wikipedia.org/wiki/Wounded_Knee_Massacre
-https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution
-https://en.wikipedia.org/wiki/Matchgirls%27_strike
-https://en.wikipedia.org/wiki/The_Secret_Agent
-https://en.wikipedia.org/wiki/Bituminous_Coal_Miners%27_Strike_of_1894 (firedamp)
-https://en.wikipedia.org/wiki/Klondike_Gold_Rush
-https://en.wikipedia.org/wiki/1892_New_Orleans_general_strike
-https://en.wikipedia.org/wiki/Plessy_v._Ferguson
+* https://en.wikipedia.org/wiki/British_Raj & https://en.wikipedia.org/wiki/Indian_Civil_Service & https://en.wikipedia.org/wiki/Kim_(novel)
+* Egypt
+* South Africa
+* Louisiana bayou
+* Siberian taiga & tundra
+* Steppes & Lake Baikal
+* Tibet or Nepal
+* https://en.wikipedia.org/wiki/Office_of_Naval_Intelligence
+* https://en.wikipedia.org/wiki/Okhrana
+* https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898) & https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War
+* https://en.wikipedia.org/wiki/Wounded_Knee_Massacre
+* https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution
+* https://en.wikipedia.org/wiki/Matchgirls%27_strike
+* https://en.wikipedia.org/wiki/The_Secret_Agent
+* https://en.wikipedia.org/wiki/Bituminous_Coal_Miners%27_Strike_of_1894 (firedamp)
+* https://en.wikipedia.org/wiki/Klondike_Gold_Rush
+* https://en.wikipedia.org/wiki/1892_New_Orleans_general_strike
+* https://en.wikipedia.org/wiki/Plessy_v._Ferguson
 
 Ways to tell story in a game that aren't hackneyed
 * beware notes and audiologs etc - they can be overused and silly; have to use notes and journals somewhat, but it's...easy to be corny here
