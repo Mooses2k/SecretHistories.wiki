@@ -60,8 +60,11 @@ Tag Github issues good for first timer
 
 
 MOVE TO ISSUES AND SET APPROPRIATE MILESTONES
+
 NEXT TASKS FOR PROTOTYPE
+
 Mooses2k:
+
 * make design doc (use wireframes for screen and game flow; pictures, mood boards for art style; Github + kanban - don't spoil story (allow many people to work with the millenialist cult idea, but don't spoil core story); move missing mechanics etc from wiki to this list below or straight to Issues in Github
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
 * note art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
