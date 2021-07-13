@@ -59,22 +59,27 @@ have a constraint list (scope, what is this game not)
 Tag Github issues good for first timer
 
 
-MOVE TO ISSUES AND SET APPROPRIATE MILESTONES - CHECK WITH STEWIE
+MOVE TO ISSUES AND SET APPROPRIATE MILESTONES
 NEXT TASKS FOR PROTOTYPE
-* make design doc (use wireframes, pictures, bullet lists, mood boards for art style; Github + kanban - don't spoil story (allow many people to work with the millenialist cult idea, but don't spoil core story); move missing mechanics etc from wiki to this list below or straight to Issues in Github
+Mooses2k:
+* make design doc (use wireframes for screen and game flow; pictures, mood boards for art style; Github + kanban - don't spoil story (allow many people to work with the millenialist cult idea, but don't spoil core story); move missing mechanics etc from wiki to this list below or straight to Issues in Github
 * check Pixel Dungeon for good random gen ideas (rec by crazyStewie)
-* discuss art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
-* meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/ ; light flash, smoke
-* cultist and zombie enemies - basic AI, good hit effects, knockback
-* make lantern flicker a bit and be a little wavy
+* note art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
+* also, slow the ghost down to half that speed, also zombie should have same speed (half current ghost)
+* mess with particle effects tutorial for smoke and hit effects
 * simple moody ambient noise/music loop
+
+crazyStewie:
+* meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/
+* good configurable gunsmoke, light, & sound - and add it for shotgun
+* cultist and zombie enemies - good hit effects, knockback, basic AI states: idle, random patrol, chase, attack (shoot for cultist, has shotgun as well)
+* make lantern flicker a bit and be a little wavy
 
 ---INITIAL PROTOTYPE DONE---
 
 * better player model w/ sword, shotgun
 * player animations - idle, walk, sprint, shoot, melee 1 2 7 cuts
 * better zombie model w/ aimations - idle, walk, grab, bite from grab, ragdoll die
-* good configurable gunsmoke, light, & sound
 
 ---BASIC ANIMATIONS PROTOTYPE DONE---
 
