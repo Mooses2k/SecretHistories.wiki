@@ -75,7 +75,7 @@ Mooses2k:
 crazyStewie:
 * meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/
 * good configurable gunsmoke, light, & sound - and add it for shotgun
-* cultist and zombie enemies - good hit effects, knockback, basic AI states: idle, random patrol, chase, attack (shoot for cultist, has shotgun as well)
+* cultist and zombie enemies - good hit effects, knockback, basic AI states: idle, random patrol, chase, grab (for zombie - should slow down player), attack (shoot for cultist, has shotgun)
 * make lantern flicker a bit and be a little wavy
 
 ---INITIAL PROTOTYPE DONE---
