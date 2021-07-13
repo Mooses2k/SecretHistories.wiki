@@ -131,3 +131,7 @@ Player Characters
 * Cowboy
 * Native American/Inuit Shaman
 * British Occultist
+
+Enemies
+
+(very spoilery as it is somewhat a horror game. Though some inspirations are Monstrum, Slenderman, Infra Arcana, SCP)
