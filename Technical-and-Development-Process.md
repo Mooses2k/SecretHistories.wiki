@@ -66,13 +66,13 @@ NEXT TASKS FOR PROTOTYPE
 Mooses2k:
 
 * complete design doc (use wireframes for screen and game flow; pictures, mood boards for art style; Github + kanban
-* note art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
+* note art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1-0.3 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
 * also, slow the ghost down to half that speed, also zombie should have same speed (half current ghost)
 * mess with particle effects tutorial for smoke and hit effects
 * simple moody ambient noise/music loop
+* meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/
 
 crazyStewie:
-* meaty shotgun - https://victorkarp.wordpress.com/2019/09/24/godot-engine-creating-a-shotgun-using-multiple-raycasts-at-the-same-time/
 * good configurable gunsmoke, light, & sound - and add it for shotgun
 * cultist and zombie enemies - good hit effects, knockback, basic AI states: idle, random patrol, chase, grab (for zombie - should slow down player), attack (shoot for cultist, has shotgun)
 * make lantern flicker a bit and be a little wavy
@@ -131,8 +131,7 @@ crazyStewie:
 ---STEALTH PROTOTYPE DONE---
 
 * JSON support for vaults/tombs, enemies, items for easy entry for contributors and scaling
-* multi-tile prefabs, vaults, & levers
-* tombs & dark areas
+* multi-tile prefabs/vaults/tombs, & levers & other dynamic objects
 * maybe graveyard surface level before entering the depths
 * build single story w/ level progression and finale (themed areas) - first campaign ala Infra Arcana
 
