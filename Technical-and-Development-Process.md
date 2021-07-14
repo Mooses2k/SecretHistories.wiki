@@ -116,6 +116,7 @@ crazyStewie:
 
 * better world art - final decision on art assets (voxel/low-poly?)
 * surface graveyard/church level with its own tileset
+* simple weather/fog/dust effects system
 * more random stuff on ground, tables, chairs, bookcases; better room building based on purpose of room; perhaps basic vaults/tombs
 * basic UI main menu - start or quit, in game: ESC pauses game, brings up main menu
 * death effect, message, & return to main menu
@@ -148,8 +149,6 @@ crazyStewie:
 ---SINGLEPLAYER ALPHA DONE---
 
 * multiplayer coop
-    ...everything else not slated for "DLC"
-* traitor mechanic - needs design
 * ramps/stairs & aiming up and down, jumping, mantling, crouching for sound and cover
 * FPS mode
 * breakable and burnable objects/furniture
@@ -158,7 +157,6 @@ crazyStewie:
 * multiple storylines & more player characters
 * expedition system, conversation system, buying gear, etc
 * journal system to track notes, objectives, expedition stuff, characters, factions (optionally even make it a case file where player can piece together parts of story to figure out what's really going on)
-* simple weather/fog/dust effects system
 * easy difficulty mode (allow option to restart mission or accept death and move on)
 
 ---ALPHA DONE---
@@ -170,6 +168,7 @@ crazyStewie:
 
 ---BETA DONE ("RELEASE")---
 
+* traitor mechanic - needs design
 * message history and graveyard files ala roguelikes
 * fire, oil, water, sand, etc
 * Fashion Souls & more and more objects, characters, etc
