@@ -86,7 +86,7 @@ crazyStewie:
 
 ---BASIC ANIMATIONS PROTOTYPE DONE---
 
-* luck for player (2 luck rings around player that show when HUD shows (changing weps), 3rd hit kills)
+* luck for player
 * melee - different hitboxes for foible and forte of weapons, different hurt boxes for graze, solid hit, & critical
 * grabs and holding thrust in enemy and moving them, throwing to ground
 * stomp on ground
@@ -94,6 +94,7 @@ crazyStewie:
 * kick doors open
 * throwable consumables like dynamite & firebombs
 * wounds, ailments, assorted nastiness
+* non-blatant UI for things like luck (2 luck rings around player that show when HUD shows (changing weps), 3rd hit kills), stamina (heavy breathing), wounds (bleeding, limp, dialogue about being unable to move arm, etc)
 
 ---COMBAT PROTOTYPE DONE---
 
@@ -101,39 +102,42 @@ crazyStewie:
 * inventory & character sheet
 * luck restore items
 * armor
+* weapons & ammo system; add some weapons
 * weapon switching
-* offhand items/consumables & switching
 * basic reloading based on ammo in inv
+* offhand items/consumables & switching
 * items drop near to where dragdropped or cursor pointing if keypress
 * furniture, chests, bookcases, deco, and loot added to level gen
 * can stake doors closed
 * traps
+* test options for mousewheel
 
 ---INVENTORY & WORLD OBJECTS & LOOT PROTOTYPE DONE---
 
 * better world art - final decision on art assets (voxel/low-poly?)
+* surface graveyard/church level with its own tileset
 * more random stuff on ground, tables, chairs, bookcases; better room building based on purpose of room; perhaps basic vaults/tombs
 * basic UI main menu - start or quit, in game: ESC pauses game, brings up main menu
 * death effect, message, & return to main menu
+* ambient sound, music (on the graveyard on the surface and in vignette and main menu), sound effects
 
 ---ART & UI PROTOTYPE DONE---
 
 * detection of how much light is on player (just if in Light's area?)
 * stealth - noise & enemy senses (cones for vision, should see player-held light, sound reduced by walls/doors)
 * more enemies & AI
-* level atmosphere such as fog, ambient noise, vermin/crows, level feel messages
+* level atmosphere such as fog, ambient noise, vermin/crows, level feeling messages
 
 ---STEALTH PROTOTYPE DONE---
 
 * JSON support for vaults/tombs, enemies, items for easy entry for contributors and scaling
 * multi-tile prefabs, vaults, & levers
 * tombs & dark areas
-* roguelike level feelings
 * build single story w/ level progression and finale (themed areas) - first campaign ala Infra Arcana
 * more items and weapons & item identification (common and pedantic gun names too)
 * more enemies that use special mechanics, AI
 * enemy factions that interact
-* tutorial adaptive help or tutorial mission
+* tutorial adaptive help or tutorial mission & help system (just documentation maybe as part of a basic journal system)
 * maybe tut section then Hotline Miami/Katana Zero style vignette before main mission
 * maybe graveyard surface level before entering the depths
 * special mission mechanics - in this case, probably just sanity
@@ -146,27 +150,27 @@ crazyStewie:
 * multiplayer coop
     ...everything else not slated for "DLC"
 * traitor mechanic - needs design
-* ramps/stairs & aiming up and down, jumping, mantling
+* ramps/stairs & aiming up and down, jumping, mantling, crouching for sound and cover
 * FPS mode
 * breakable and burnable objects/furniture
 * consider 'carryover' after death roguelite options and implement if desired (mainly just story now, story isn't always effed if you die many missions)
+* more foes & obstacles & challenges
+* multiple storylines & more player characters
+* expedition system, conversation system, buying gear, etc
+* journal system to track notes, objectives, expedition stuff, characters, factions (optionally even make it a case file where player can piece together parts of story to figure out what's really going on)
+* simple weather/fog/dust effects system
+* easy difficulty mode (allow option to restart mission or accept death and move on)
 
 ---ALPHA DONE---
 
 * better procgen levels (different styles: caves, train, mansion, graveyard, etc)
 * more tilesets
-* more foes & obstacles & challenges
-* multiple storylines & more player characters
-* expedition system, conversation system, buying gear, etc
-* easy difficulty mode (allow option to restart mission or accept death and move on)
+* broad testing, optimizations, & bugfixes like: make Stewie's visibility camera follow player for visibility optimization
     ...
 
----BETA DONE---
+---BETA DONE ("RELEASE")---
 
-* broad testing, optimizations, & bugfixes like: make Stewie's visibility camera follow player for visibility optimization
-
----"RELEASE"---
-
+* message history and graveyard files ala roguelikes
 * fire, oil, water, sand, etc
 * Fashion Souls & more and more objects, characters, etc
 * CDDA JSON compatability
