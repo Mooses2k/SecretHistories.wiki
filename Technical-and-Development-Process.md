@@ -143,7 +143,8 @@ crazyStewie:
 * maybe graveyard surface level before entering the depths
 * special mission mechanics - in this case, probably just sanity
 * experience from discovery and loot and missions completion (OSR-style); feat selection system
-* advanced reload system
+* fiddly gun reload system ala Receiver
+* breakable and burnable objects/furniture
 * save/load
 
 ---SINGLEPLAYER ALPHA DONE---
@@ -151,7 +152,6 @@ crazyStewie:
 * multiplayer coop
 * ramps/stairs & aiming up and down, jumping, mantling, crouching for sound and cover
 * FPS mode
-* breakable and burnable objects/furniture
 * consider 'carryover' after death roguelite options and implement if desired (mainly just story now, story isn't always effed if you die many missions)
 * more foes & obstacles & challenges
 * multiple storylines & more player characters
