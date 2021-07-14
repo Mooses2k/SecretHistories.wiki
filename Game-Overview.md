@@ -71,6 +71,8 @@ HL style prefer not to take player control away during cutscenes
 
 Want to achieve the wonder and interestingness of exploring a Dark Souls level; would be nice to have a some grand set pieces, such as the underground [SPOILER], or the church on the surface, or a vast underground borehole, a train, ship of sail, etc. Fantastic locations.
 
+art specifications (walls and floor dimensions, origin, alignment) - make walls slighter bigger for better corners and SOP it? 0.1-0.3 inside cell, 2m wide, 3m tall not overlap into next cell; have separate common corner piece
+
 
 ### 2.6. THEMES
 
