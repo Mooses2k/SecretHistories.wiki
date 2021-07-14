@@ -86,22 +86,28 @@ crazyStewie:
 
 ---BASIC ANIMATIONS PROTOTYPE DONE---
 
+* luck for player (2 luck rings around player that show when HUD shows (changing weps), 3rd hit kills)
 * melee - different hitboxes for foible and forte of weapons, different hurt boxes for graze, solid hit, & critical
 * grabs and holding thrust in enemy and moving them, throwing to ground
 * stomp on ground
 * doors gridmap & make them functional
 * kick doors open
+* throwable consumables like dynamite & firebombs
 * wounds, ailments, assorted nastiness
 
 ---COMBAT PROTOTYPE DONE---
 
-* candles, candleabras, torch scones, braziers, and gas lamps in environment - some lit at start, lightable with use key
+* candles, candleabras, torch scones, braziers (kickable to spill), and gas lamps in environment - some lit at start, lightable with use key
 * inventory & character sheet
+* luck restore items
+* armor
 * weapon switching
 * offhand items/consumables & switching
 * basic reloading based on ammo in inv
 * items drop near to where dragdropped or cursor pointing if keypress
 * furniture, chests, bookcases, deco, and loot added to level gen
+* can stake doors closed
+* traps
 
 ---INVENTORY & WORLD OBJECTS & LOOT PROTOTYPE DONE---
 
@@ -122,9 +128,16 @@ crazyStewie:
 * JSON support for vaults/tombs, enemies, items for easy entry for contributors and scaling
 * multi-tile prefabs, vaults, & levers
 * tombs & dark areas
+* roguelike level feelings
 * build single story w/ level progression and finale (themed areas) - first campaign ala Infra Arcana
-* more items and weapons & item identificaion (common and pedantic gun names too)
+* more items and weapons & item identification (common and pedantic gun names too)
 * more enemies that use special mechanics, AI
+* enemy factions that interact
+* tutorial adaptive help or tutorial mission
+* maybe tut section then Hotline Miami/Katana Zero style vignette before main mission
+* maybe graveyard surface level before entering the depths
+* special mission mechanics - in this case, probably just sanity
+* experience from discovery and loot and missions completion (OSR-style); feat selection system
 * advanced reload system
 * save/load
 
@@ -132,9 +145,11 @@ crazyStewie:
 
 * multiplayer coop
     ...everything else not slated for "DLC"
+* traitor mechanic - needs design
 * ramps/stairs & aiming up and down, jumping, mantling
 * FPS mode
 * breakable and burnable objects/furniture
+* consider 'carryover' after death roguelite options and implement if desired (mainly just story now, story isn't always effed if you die many missions)
 
 ---ALPHA DONE---
 
@@ -143,6 +158,7 @@ crazyStewie:
 * more foes & obstacles & challenges
 * multiple storylines & more player characters
 * expedition system, conversation system, buying gear, etc
+* easy difficulty mode (allow option to restart mission or accept death and move on)
     ...
 
 ---BETA DONE---
