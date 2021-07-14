@@ -174,7 +174,7 @@ crazyStewie:
 
 * traitor mechanic - needs design
 * message history and graveyard files ala roguelikes
-* fire, oil, water, sand, etc
+* Noita fluid physics - fire, oil, water, sand, etc
 * Fashion Souls & more and more objects, characters, etc
 * crowd-sourced stories/levels (and programming & other assets etc, as it's FOSS)
 * totally unnecessary crafting system cuz every game needs one apparently
