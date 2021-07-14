@@ -198,5 +198,6 @@ music?
 * ambient mostly
 * really light mood music sometimes
 * for important scene, maybe something dramatic
+* could have specific music signalling a few different enemies as a warning that the player could learn
 
 Clocktower music was really good in Dead Cells
