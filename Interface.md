@@ -31,7 +31,7 @@ Movement
 * Space - overloaded for dodge/lunge, mantle (when we have different height stuff), jump (if sprinting, once we have things to jump)
 
 Inventory
-* I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?)
+* I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-2 - wield or stow strappable long weapon (longguns, swords)
 * 3-0 - wield or stow small (perhaps in off-hand) item
 * T - throw if cursor not close, drop item on surface when mouse pointed close by?
