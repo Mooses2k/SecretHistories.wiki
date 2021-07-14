@@ -69,6 +69,8 @@ It’s important that the tone is not entirely and always oppressive. It’s a g
 
 HL style prefer not to take player control away during cutscenes
 
+Want to achieve the wonder and interestingness of exploring a Dark Souls level; would be nice to have a some grand set pieces, such as the underground [SPOILER], or the church on the surface, or a vast underground borehole, a train, ship of sail, etc. Fantastic locations.
+
 
 ### 2.6. THEMES
 
