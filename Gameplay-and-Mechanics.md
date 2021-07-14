@@ -198,8 +198,8 @@ Saber treatise from the 1800s (pg 6 shows lines of attack, with 7 being the thru
 
 Cursor right over top of enemy is more likely to be crit and damage is better closer to centerline the hit is; so stuff is grazing if not direct (especially against PC)
 
-two light rounds or one heavy round to center-mass stops a non-frenzied target
-four-five light rounds or one to two heavy rounds to center-mass stops a frenzied
+Two light rounds or one heavy round to center-mass stops a non-frenzied target;
+four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot
 
 Intelligent enemies
 * survival instinct
@@ -212,7 +212,7 @@ For melee, distance matters: hit location will have different effects such as cl
 
 Or maybe: one lethal versus non-frenzied, one to two versus frenzied, two to four versus reanimated corpses or perhaps animated corpses can only be grazed (cut off limbs) and crit
 
-Slashing doesn't work against armor
+Slashing doesn't work against armor, 
 armored foes are largely immune to cutting
 
 For undead, big guns may not terminate them, but they'll knock em down
@@ -239,11 +239,11 @@ Breach and clear tactics like Hotline Miami and Swat 4.
 
 Falls are grazing, lethal, or critical depending on height
 
-flint and steel and matches take 1-3 tries to light offhand bomb?, weighted towards fewer? Just to keep uncertainty
+Flint and steel and matches take 1-3 tries to light offhand bomb?, weighted towards fewer? Just to keep uncertainty
 
 Critical hit acts are two lethals?
 
-One second invulnerability after damaged player?
+One second invulnerability after player is damaged?
 
 Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, no manual hammering/levering, easy reload, etc
 
@@ -255,6 +255,10 @@ Player should be able to hold a lantern/torch in offhand while holding longgun? 
 
 
 ### 3.2.6. ECONOMY – What is the economy of the game?
+
+(expedition planning side of things)
+
+tk
 
 
 ### 3.2.7. AUDIO & STEALTH
