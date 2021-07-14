@@ -134,13 +134,16 @@ crazyStewie:
 * JSON support for vaults/tombs, enemies, items for easy entry for contributors and scaling
 * multi-tile prefabs, vaults, & levers
 * tombs & dark areas
+* maybe graveyard surface level before entering the depths
 * build single story w/ level progression and finale (themed areas) - first campaign ala Infra Arcana
+
+---LEVEL GEN MILESTONE DONE---
+
 * more items and weapons & item identification (common and pedantic gun names too)
 * more enemies that use special mechanics, AI
 * enemy factions that interact
 * tutorial adaptive help or tutorial mission & help system (just documentation maybe as part of a basic journal system)
 * maybe tut section then Hotline Miami/Katana Zero style vignette before main mission
-* maybe graveyard surface level before entering the depths
 * special mission mechanics - in this case, probably just sanity
 * experience from discovery and loot and missions completion (OSR-style); feat selection system
 * fiddly gun reload system ala Receiver
