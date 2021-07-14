@@ -149,6 +149,7 @@ crazyStewie:
 * fiddly gun reload system ala Receiver
 * breakable and burnable objects/furniture
 * save/load
+* "market" - RPS, GitHub, Roguebasin, itch.io, etc
 
 ---SINGLEPLAYER ALPHA DONE---
 
