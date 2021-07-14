@@ -21,4 +21,4 @@ Start here-^<br>
 <br>
 <a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
 <br>
-<a href=>https://github.com/Mooses2k/HotlineCthulhu/wiki/>Credits</a><br>
+<a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/>Credits</a><br>
