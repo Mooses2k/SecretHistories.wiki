@@ -172,9 +172,11 @@ crazyStewie:
 * message history and graveyard files ala roguelikes
 * fire, oil, water, sand, etc
 * Fashion Souls & more and more objects, characters, etc
-* CDDA JSON compatability
 * crowd-sourced stories/levels (and programming & other assets etc, as it's FOSS)
-* GPT-3 integration :)
+* totally unnecessary crafting system cuz every game needs one apparently
+* CDDA JSON compatability
+* completely integrate CDDA to make it basically realtime CDDA
+* GPT-3 NPCs :)
 * a pony
 
 ---PONY MILESTONE---
