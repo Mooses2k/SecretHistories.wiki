@@ -126,11 +126,11 @@ Crouch eventually for cover gun combat.
 
 INVENTORY IDEAS – NOT SET IN STONE – SEE CONTROLS FOR MORE INFO ON LIKELY SYSTEM (1-2 long weapons, 3-0 small items; can have one thing in each hand, can’t reload if an item is in offhand; can’t shoot a longgun accurately with something in offhand; also, can hold a heavy/drop weapon (no inventory number), dropped automatically if any other item taken into any hand (spear, Maxim gun :) etc ))
 
-Minecraft/Fortnite bar, DCSS - not enough realism for weight/volume
-Hunt/GTFO: primary x2 or primary, secondary, sidearm, tool, consumable x?
-CDDA too overkill, Diablo too overkill
-polearms and large weapons must be dropped, never holstered/strapped
-so?: oversized (drop) weapon, 2x primary, 4-7x sidearms/tools/consumables?
+* Minecraft/Fortnite bar, DCSS - not enough realism for weight/volume
+* Hunt/GTFO: primary x2 or primary, secondary, sidearm, tool, consumable x?
+* CDDA too overkill, Diablo too overkill
+* polearms and large weapons must be dropped, never holstered/strapped
+* so?: oversized (drop) weapon, 2x primary, 4-7x sidearms/tools/consumables?
 
 How to allow two-handing offhand items? If not holding drop weapon (heavy weapon) or longgun, take offhand in both hands with number key. Allows fast bomb prep and throw, some items require two hands like medkit.
 How to allow storing long guns? Can store two on straps but each one slows you down on draw and offhand actions? Can't roll with a longgun strapped.
