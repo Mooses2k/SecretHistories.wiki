@@ -20,3 +20,5 @@ Start here-^<br>
 <a href=https://github.com/Mooses2k/HotlineCthulhu/wiki/Where's-the-Fun%3F>Where's the Fun?</a><br>
 <br>
 <a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
+<br>
+<a href=>https://github.com/Mooses2k/HotlineCthulhu/wiki/>Credits</a><br>
