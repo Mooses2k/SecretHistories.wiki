@@ -107,7 +107,7 @@ crazyStewie:
 * basic reloading based on ammo in inv
 * offhand items/consumables & switching
 * items drop near to where dragdropped or cursor pointing if keypress
-* furniture, chests, bookcases, deco, and loot added to level gen
+* furniture, chests, bookcases, fountains, deco, and loot added to level gen
 * can stake doors closed
 * traps
 * test options for mousewheel
