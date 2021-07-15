@@ -81,6 +81,7 @@ Off-hand
 Interface & misc
 * F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to stake a door? (or as item consumable off-hand use?); Hold F to drag body or live enemy or something like furniture to blockade; rapidly tap F to put out fire?
 * Z - zap a spell? (spoiler territory)
+* X - change selected spell?
 * L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
 * Enter - Text chat/chat with NPC/make noise
 * M - map
