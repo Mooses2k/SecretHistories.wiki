@@ -33,7 +33,7 @@ FIREARMS from the period
 * Colt Model 1900
 * Winchester 1873 & later
 * Winchester 1887 shotgun
-* Browning early pump-actions
+* Browning early pump-actions & Auto-5 (1898)
 * Winchester 1894 in .30-30
 * Gehewr (Mauser) 98
 * Colt M1892
