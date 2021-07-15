@@ -17,6 +17,10 @@ minimum of UI (avoid bars, numbers, etc)
 have message history like a roguelike?
 Graveyard file shows it too
 
+fun names for new game, load game etc
+* Load = Find the path
+* Quit = Turn and flee
+
 
 ### 5.2. CONTROL SYSTEM
 
@@ -81,6 +85,9 @@ Interface & misc
 * M - map
 * J - journal, found documents, etc
 * Esc - menu (no pause unless local game?)
+
+have a roguelike pause button?
+implement a timestop, unreliable rewind? lots of work 
 
 
 ### 5.4 HELP SYSTEM
