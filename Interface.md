@@ -33,7 +33,7 @@ Movement
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-2 - wield or stow strappable long weapon (longguns, swords)
-* 3-0 - wield or stow small (perhaps in off-hand) item
+* 3-0 - wield or stow small (perhaps in off-hand) item (double-tap switches hand?)
 * T - throw if cursor not close, drop item on surface when mouse pointed close by?
 
 Melee (stick/bar, knife, saber, spear, staff/polearm)
