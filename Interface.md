@@ -5,9 +5,6 @@
 FOV/MOUSE-AIM
 about ASw size player or a bit smaller? Camera zoom controllable or automatic based on field (Noct), city/town/large building (ASw), crypt/cave (Unexplored/Crown Trick)
 
-FOV SOLUTION:
-Solved by crazyStewie
-
 minimum of UI (avoid bars, numbers, etc)
 * two small rings around base of player for luck (only shown upon invetory interaction or main menu press, or when losing one
 * heavy breathing for stamina?
@@ -64,10 +61,11 @@ Gun (reloading) (option for easy reloading with R)
 Mouse-wheel?
 * Zoom? nah
 * change weapon?/item? maybe
-* change ammo? no
+* change ammo type? no
 * Cycle other action options? modal use can be annoying
 * Rotate cylinder of SAA etc?
 * Slowly open doors?
+* Fast-forward/rewind time? :)
 
 Off-hand
 (don't be annoying and require free hand to pick items up)
@@ -89,7 +87,7 @@ Interface & misc
 * Esc - menu (no pause unless local game?)
 
 have a roguelike pause button?
-implement a timestop, unreliable rewind? lots of work 
+implement a timestop button for roguelike players
 
 
 ### 5.4 HELP SYSTEM
