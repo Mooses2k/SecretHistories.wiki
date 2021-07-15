@@ -153,6 +153,8 @@ Just say an adventurer has many loops, belts, bandoliers, holsters, sheathes, an
 Simple inventory is ten items plus drop item which doesn't need a number...that enough? Or anything else goes in a loot bag? Don't count things like matches, flint and steel, candle, ammo, and loot. Benefit of allowing more than ten items is having just ten means people will drop marginal stuff instead of trying to find interesting use for it? Benefit is lower barrier to entry (but this is not a casual game, it's for RL ppl), simpler, rooting around backpack not fun for everybody. Certain things like lantern fuel, medical, stakes, ammo, quest items, could all be tracked resources instead of item slots. 
 Drawback is carrying multiple lanterns for use as throwable firebombs wouldn't be as easy? things in inventory can be attacked (OSR style: attack all parts of the character sheet)
 
+maybe throwables/consumables always in offhand?
+
 Perhaps anything in the environment other than creatures and furniture can be considered an ‘item’ and picked up, for the purposes mainly of throwing for distraction or damage?
 
 
