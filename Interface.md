@@ -9,6 +9,7 @@ FOV SOLUTION:
 Solved by crazyStewie
 
 minimum of UI (avoid bars, numbers, etc)
+* two small rings around base of player for luck (only shown upon invetory interaction or main menu press, or when losing one
 * heavy breathing for stamina?
 * bleeding and favoring limbs/wobbling for injury; shrinking, red vision
 * remembering/physically checking ammo remaining
