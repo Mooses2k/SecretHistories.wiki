@@ -321,6 +321,7 @@ FEATS
 * grit
 * heightened senses
 * reloading speed and number of rounds
+* ambidextrous - offhand precision same as main hand
 * movement speed
 * weapons speed
 * weapon strength (melee)
