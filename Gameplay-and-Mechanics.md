@@ -52,6 +52,7 @@ IDENTIFICATION OF UNKNOWN ITEMS
 I enjoy the identification minigame, unknown items, potions, strange artifacts
 have names for guns based on who is player character
 common names for common men, exact names for pedants, e.g. “buffalo gun” or “Sharps fifty cal”
+potion of confusion should randomize inventory keys and reload controls
 
 Someone online says that Rogue’s original ID minigame was best-tuned example
 
