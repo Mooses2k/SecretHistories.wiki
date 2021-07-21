@@ -42,7 +42,7 @@ Melee (stick/bar, knife, saber, spear, staff/polearm)
 (maybe letting go of mouse button early turns it into a feint?)
 * Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint
 * Right - 1 or 3 cut etc
-* Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard
+* Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's grab like F but with more movement
 * Thumb - Parry (block is auto if you're facing and not acting, but takes stamina)
 * F to grab and potentially move (also should be able to do this with spear/pitchfork!)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
@@ -51,7 +51,7 @@ Gun (ready)
 * Left-click - fire
 * Right-click - aim (zooms screen? allows moving mouse out further? just more accurate? slows movement?)
 * Middle-click - pistol-whip/butt-strike/bayonet
-* Mouse-thumb - hammer/levering (option for hammering to be automatic)
+* Mouse-thumb - hammer/levering (option for hammering to be automatic) (levering maybe should be right-click, overloading aim when the gun is not levered yet?)
 
 Gun (reloading) (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject (be aware this maybe should be reversed on shotguns)
@@ -62,22 +62,22 @@ Mouse-wheel?
 * Zoom? nah
 * change weapon?/item? maybe
 * change ammo type? no
-* Cycle other action options? modal use can be annoying
-* Rotate cylinder of SAA etc?
-* Slowly open doors?
+* Cycle other action options? no, modal use can be annoying
+* Rotate cylinder of SAA etc? (maybe E and R?)
+* Slowly open doors? na, hold F
 * Fast-forward/rewind time? :)
 
 Off-hand
 (don't be annoying and require free hand to pick items up)
 (inventory keys above to wield or stow item)
-* X or V for left weapon's hammer?
+* V for left weapon's hammer?
 * disallow reloading left gun while in left hand
 * most revolvers of the era were single-action, so needed hammer cocked each shot
-* E - execute/evoke/engage/eat/empty(into your mouth) offhand item; swing one-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
+* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing one-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 
 Interface & misc
-* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to stake a door? (or as item consumable off-hand use?); Hold F to drag body or live enemy or something like furniture to blockade; rapidly tap F to put out fire?
+* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F to put out fire?
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
 * L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
