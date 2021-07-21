@@ -100,6 +100,7 @@ MELEE WEAPONS/SHIELDS
 * +pitchfork
 * shortspear
 * halberd/glaive
+* longpole
 * longspear/pike (hard since should get stuck like everywhere)
 * shields - wrapped cloth around arm, barrel lid, buckler, +small shield, tower shield/sputum
 
