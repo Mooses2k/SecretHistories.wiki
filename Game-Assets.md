@@ -97,8 +97,8 @@ MELEE WEAPONS/SHIELDS
 * longsword
 * two-handed sword
 * shovel
-* pitchfork
-* +shortspear
+* +pitchfork
+* shortspear
 * halberd/glaive
 * longspear/pike (hard since should get stuck like everywhere)
 * shields - wrapped cloth around arm, barrel lid, buckler, +small shield, tower shield/sputum
