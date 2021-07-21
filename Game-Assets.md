@@ -73,7 +73,8 @@ MELEE WEAPONS/SHIELDS
 * sharp rock
 * stick
 * plank
-* +club
+* club
+* +hammer & stakes (1 inv slot, when stakes empty, hammer still usable for melee)
 * pipe
 * metal bar
 * sharpened bar
