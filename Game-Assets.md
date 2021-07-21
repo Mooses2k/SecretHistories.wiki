@@ -46,7 +46,7 @@ AMMO from the period
 (https://www.reddit.com/r/AskHistorians/comments/1y5uth/what_ammo_cartridge_was_how_the_west_was_won_ie/)
 
 * 7.62×38mmR
-* .22 short
+* .22 short (pretty worthless in this game and no above guns use it)
 * .44 Henry rimfire
 * .44-40
 * .50-70 Governemnt
