@@ -65,7 +65,9 @@ Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * E - enter new shells (with speedloader if have) (feat to do two at a time)
 
 Stripper-clip Reloading (option for easy reloading with R)
-* (Many later rifles, semi-auto pistols...)
+* R - held to cycle bolt, tapped to toggle bolt into open/closed position for reloading
+* E - set stripper-clip in grooves
+* Mouse-far-thumb (held) - when held, presses rounds from stripper-clip into magazine
 
 Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open/close loading cover
