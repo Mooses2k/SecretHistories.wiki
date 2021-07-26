@@ -141,6 +141,22 @@ other OSR stuff?
 
 Incredibly rare item or boon which grants unlimited luck for short period
 
+free art packs that are relevant:
+
+low-poly:
+* https://ignite-assets.itch.io/dungeon-crawler-
+* https://brokenvector.itch.io/ultimate-low-poly-dungeon
+* https://niko-3d-models.itch.io/3d-assets-bundle-medieval-house-interior
+* https://soi.itch.io/medieval-interior-asset-pack
+* https://free-game-assets.itch.io/free-medieval-props-3d-low-poly-models
+* https://free-game-assets.itch.io/free-environment-props-3d-low-poly-pack
+* https://quaternius.itch.io/150-lowpoly-nature-models
+* https://maxparata.itch.io/tinyvoxeldungeon
+
+voxel:
+* https://maxparata.itch.io/tinyvoxeldungeon
+* https://maxparata.itch.io/voxelgraveyard
+
 
 ### 8.2. ANIMATIONS
 
