@@ -204,6 +204,8 @@ Cursor right over top of enemy is more likely to be crit and damage is better cl
 Two light rounds or one heavy round to center-mass stops a non-frenzied target;
 four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot
 
+lethal attacks kill, but not always right away
+
 Intelligent enemies
 * survival instinct
 * some don't chase, some flank or wait in ambush around corners
