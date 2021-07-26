@@ -101,7 +101,6 @@ Interface & misc
 * F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F to put out fire?
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
-* L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
 * Enter - Text chat/chat with NPC/make noise
 * M - map
 * J - journal, found documents, etc
@@ -109,6 +108,7 @@ Interface & misc
 
 have a roguelike pause button?
 implement a timestop button for roguelike players
+* If so, then maybe also L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
 
 
 ### 5.4 HELP SYSTEM
