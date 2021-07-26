@@ -22,8 +22,12 @@ fun names for new game, load game etc
 
 ### 5.2. CONTROL SYSTEM
 
+(The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a single-shot shotgun or rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds)
+
 (better to have fewer keys, overloaded uses rather than TOO MANY KEYS)
+
 (when show control screen first time, ask if prefer E for ‘interact’ or F (other will be off-hand fire)
+
 (have somebody else think up gamepad controls)
 
 Movement
@@ -47,16 +51,28 @@ Melee (stick/bar, knife, saber, spear, staff/polearm)
 * F to grab and potentially move (also should be able to do this with spear/pitchfork!)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
-Gun (ready)
+Firearm (ready)
 * Left-click - fire
 * Right-click - aim (zooms screen? allows moving mouse out further? just more accurate? slows movement?)
 * Middle-click - pistol-whip/butt-strike/bayonet
-* Mouse-thumb - hammer/levering (option for hammering to be automatic) (levering maybe should be right-click, overloading aim when the gun is not levered yet?)
+* Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
+* R - racks pump-shotty
+* Right-click - overrides aim for lever-action guns when no round is chambered
 
-Gun (reloading) (option for easy reloading with R)
+Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject (be aware this maybe should be reversed on shotguns)
 * R - remove spent shells/ejector rod
 * E - enter new shells (with speedloader if have) (feat to do two at a time)
+
+Stripper-clip Reloading (option for easy reloading with R)
+* Many later rifles, semi-auto pistols...
+
+Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
+* SAA, Nagant, etc...
+
+Lever-action/Tube-magazine Reloading (option for easy reloading with R)
+* Mouse-far-thumb (held) - when held, gun is tilted into position
+* E - enter new shells
 
 Mouse-wheel?
 * Zoom? nah
