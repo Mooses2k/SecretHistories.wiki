@@ -129,10 +129,10 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 * lanterns
 * torch
 * medical stuff of the era, (can be more complicated later, IA level is fine for now) - historical medicine more or less: laudanum, morphine, amphetamine? Bandages, lithium; tonics, potions, tinctures
-*Infra Arcana other items
-*Casimir Zeglen silk bullet-resistant vest & late metal cuirasses & 'improvised lobster armor'
-*https://smallwarsjournal.com/jrnl/art/the-history-of-body-armor-from-medieval-times-to-today
-*Japanese ninja eggs filled with pepper and glass etc (metsubushi)
+* Infra Arcana other items
+* Casimir Zeglen silk bullet-resistant vest & late metal cuirasses & 'improvised lobster armor'
+* https://smallwarsjournal.com/jrnl/art/the-history-of-body-armor-from-medieval-times-to-today
+* Japanese ninja eggs filled with pepper and glass etc (metsubushi)
 
 strange devices – spoiler territory
 
