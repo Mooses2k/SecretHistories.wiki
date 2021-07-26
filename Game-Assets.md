@@ -24,6 +24,7 @@ FIREARMS from the period
 * .577/450 Martini–Henry
 * Lee-Metford
 * Lee-Enfield
+* Lebel 1886 or M93
 * Henry Repeating RIfle
 * LeMat Revolver
 * Maxim gun
@@ -52,6 +53,7 @@ AMMO from the period
 * .50-70 Governemnt
 * .38 & .45 Long Colt
 * .303 British
+* 8×50mmR Lebel
 * .42 ball & 20-gauge shot
 * 12-gauge shot
 * 12-gauge dragon-breath rounds
