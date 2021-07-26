@@ -192,7 +192,11 @@ train (jlmodels working on it)
 ### 8.4. SOUND
 
 noise as game mechanic (detailed below)
+
+freesound.org
+
 https://www.kenney.nl/assets?q=audio
+
 have other links, plenty of free assets, will likely not be doing any audio creation of our own
 
 
