@@ -22,7 +22,7 @@ fun names for new game, load game etc
 
 ### 5.2. CONTROL SYSTEM
 
-(The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a single-shot shotgun or rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds)
+(The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds)
 
 (better to have fewer keys, overloaded uses rather than TOO MANY KEYS)
 
@@ -71,9 +71,9 @@ Stripper-clip Reloading (option for easy reloading with R)
 
 Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open/close loading cover
-* R - remove spent shells
-* E - enter new shells
-* Q? F? X? mouse-wheel (wrong hand)? - rotate cylinder
+* R - remove spent shell
+* E - enter new shell
+* Q? F? V? mouse-wheel (wrong hand)? - rotate cylinder
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
