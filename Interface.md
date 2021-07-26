@@ -65,10 +65,13 @@ Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * E - enter new shells (with speedloader if have) (feat to do two at a time)
 
 Stripper-clip Reloading (option for easy reloading with R)
-* Many later rifles, semi-auto pistols...
+* (Many later rifles, semi-auto pistols...)
 
 Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
-* SAA, Nagant, etc...
+* Mouse-far-thumb – open/close loading cover
+* R - remove spent shells
+* E - enter new shells
+* Q? F? X? mouse-wheel (wrong hand)? - rotate cylinder
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
