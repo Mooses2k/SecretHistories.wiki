@@ -338,7 +338,8 @@ FEATS
 * try to avoid pure damage increase, make it more interesting
 * Pick up and throw snakes as feat lol
 * chuck one hand bomb, maybe lighting from cigarette. Make that an optional. You can burn a Lucky Strike to slightly reduce stealth but have always light available. Or as a feat?
-* doors fly off hinges when kicked, can cause damage, knockdowns
+* thunderous thighs - doors fly off hinges when kicked, can cause damage, knockdowns; stomps more likely to kill
+* grappler - moves people more when grabbing
 
 
 ### 3.3. GAME OPTIONS
