@@ -157,6 +157,8 @@ voxel:
 * https://maxparata.itch.io/tinyvoxeldungeon
 * https://maxparata.itch.io/voxelgraveyard
 
+Vignette sections could be like one of those little model rooms floating in the void.
+
 
 ### 8.2. ANIMATIONS
 
