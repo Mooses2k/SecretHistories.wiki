@@ -13,6 +13,9 @@ Clothing styling
 * Indian rebel with pagri and talwar?
 
 FIREARMS from the period
+
+https://sketchfab.com/TastyTony/collections
+
 * S&W Model 1 revolver
 * S&W Model 10
 * Colt Frontier revolver
