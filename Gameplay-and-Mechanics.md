@@ -322,7 +322,7 @@ FEATS
 * tough hide
 * grit
 * heightened senses
-* reloading speed and number of rounds
+* reloading speed and number of rounds (coach-gun cowboy: double-shell reload, double-hammer)
 * ambidextrous - offhand precision same as main hand
 * movement speed
 * weapons speed
