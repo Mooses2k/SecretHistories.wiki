@@ -72,6 +72,7 @@ AMMO from the period
 MELEE WEAPONS/SHIELDS
 
 (+ means start with these, rest can be bloat)
+(for polearms, right-click is chop, left is sweep, center is thrust as usual)
 
 * +unarmed (Hong Kong style (Wing Chun), Karate, Judo, western boxing)
 * rock
