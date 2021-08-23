@@ -73,7 +73,7 @@ Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open/close loading cover
 * R - remove spent shell
 * E - enter new shell
-* Q? F? V? mouse-wheel (wrong hand)? - rotate cylinder
+* Q? Q & V? F? - rotate cylinder
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
