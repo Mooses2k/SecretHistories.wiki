@@ -72,6 +72,9 @@ Some traps including spike pits and chutes to lower levels. How to make these in
 Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and flood traps. If you know where they are, you can trigger them from a distance by tossing an item onto their pressure plates."
 Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
 ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
+Blasting charges and other explosives can cause cavein.
+
+
 
 
 ### 3.1.4. OBJECTIVES
