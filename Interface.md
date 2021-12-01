@@ -50,7 +50,7 @@ Melee (stick/bar, knife, saber, spear, staff/polearm)
 * Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind)
 * Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's equivalent to grabbing with F
 * Thumb - Parry? (block is auto if you're facing and not acting, but takes stamina)
-* F to grab and potentially move (also should be able to do this with spear/pitchfork held thrust!)
+* F - grab and potentially move (also should be able to do this with spear/pitchfork held thrust!)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
 Firearm (ready)
