@@ -30,7 +30,7 @@ fun names for new game, load game etc
 
 (have somebody else think up gamepad controls)
 
-(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use)
+(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use; one of each can be selected at any time)
 
 Movement
 * WASD ala ASw
