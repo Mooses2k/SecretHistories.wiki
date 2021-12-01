@@ -6,7 +6,7 @@ FOV/MOUSE-AIM
 about ASw size player or a bit smaller? Camera zoom controllable or automatic based on field (Noct), city/town/large building (ASw), crypt/cave (Unexplored/Crown Trick)
 
 minimum of UI (avoid bars, numbers, etc)
-* two small rings around base of player for luck (only shown upon invetory interaction or main menu press, or when losing one
+* two small rings around base of player for luck (only shown upon inventory interaction or main menu press, or when losing one
 * heavy breathing for stamina?
 * bleeding and favoring limbs/wobbling for injury; shrinking, red vision
 * remembering/physically checking ammo remaining
