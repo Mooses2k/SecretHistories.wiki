@@ -59,7 +59,7 @@ Firearm (ready)
 * Middle-click - pistol-whip/butt-strike/bayonet
 * Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
 * R - racks pump-shotty
-* Right-click - overrides aim for lever-action guns when no round is chambered
+* Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
