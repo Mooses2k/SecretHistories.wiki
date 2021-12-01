@@ -30,6 +30,8 @@ fun names for new game, load game etc
 
 (have somebody else think up gamepad controls)
 
+(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use)
+
 Movement
 * WASD ala ASw
 * Shift - sprint (loud, reduces stamina)
@@ -40,15 +42,15 @@ Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-2 - wield or stow strappable long weapon (longguns, swords)
 * 3-0 - wield or stow small (perhaps in off-hand) item (double-tap switches hand?)
-* T - throw if cursor not close, drop item on surface when mouse pointed close by?
+* T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita)
 
 Melee (stick/bar, knife, saber, spear, staff/polearm)
 (maybe letting go of mouse button early turns it into a feint?)
-* Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint
-* Right - 1 or 3 cut etc
+* Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint (or Left click to cut either way)
+* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind)
 * Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's grab like F but with more movement
 * Thumb - Parry (block is auto if you're facing and not acting, but takes stamina)
-* F to grab and potentially move (also should be able to do this with spear/pitchfork!)
+* F to grab and potentially move (also should be able to do this with spear/pitchfork held thrust!)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
 Firearm (ready)
@@ -60,12 +62,12 @@ Firearm (ready)
 * Right-click - overrides aim for lever-action guns when no round is chambered
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
-* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject (be aware this maybe should be reversed on shotguns)
+* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
 * R - remove spent shells/ejector rod
 * E - enter new shells (with speedloader if have) (feat to do two at a time)
 
 Stripper-clip Reloading (option for easy reloading with R)
-* R - held to cycle bolt, tapped to toggle bolt into open/closed position for reloading
+* R - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
 * E - set stripper-clip in grooves
 * Mouse-far-thumb (held) - when held, presses rounds from stripper-clip into magazine
 
@@ -81,14 +83,13 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 
 Mouse-wheel?
 * Zoom? nah
-* change weapon?/item? maybe
+* change weapon?/item? maybe, most obvious and expected
 * change ammo type? no
 * Cycle other action options? no, modal use can be annoying
-* Rotate cylinder of SAA etc? (maybe E and R?)
-* Slowly open doors? na, hold F
-* Fast-forward/rewind time? :)
+* Rotate cylinder of SAA etc? (maybe E and R? or F? )
+* Slowly open doors? na, hold F?
 
-Off-hand
+Off-hand (eventual, this may be too annoying; initially don't allow dual wield, Q or E just uses item)
 (don't be annoying and require free hand to pick items up)
 (inventory keys above to wield or stow item)
 * V for left weapon's hammer?
@@ -98,7 +99,7 @@ Off-hand
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 
 Interface & misc
-* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F to put out fire?
+* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self?
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
 * Enter - Text chat/chat with NPC/make noise
