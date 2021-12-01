@@ -55,7 +55,7 @@ Melee (stick/bar, knife, saber, spear, staff/polearm)
 
 Firearm (ready)
 * Left-click - fire
-* Right-click - aim (zooms screen? allows moving mouse out further? just more accurate? slows movement?)
+* Right-click - aim (zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
 * Middle-click - pistol-whip/butt-strike/bayonet
 * Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
 * R - racks pump-shotty
