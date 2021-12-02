@@ -38,6 +38,8 @@ Movement
 * C or LAlt - toggle crouch (later implemented, offer hold or toggle)
 * Space - overloaded for dodge/lunge, mantle (when we have different height stuff), jump (if sprinting, once we have things to jump)
 
+(holding R to reload shows other ammos and shows how many you have?)
+
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-2 - wield or stow strappable long weapon (longguns, swords)
