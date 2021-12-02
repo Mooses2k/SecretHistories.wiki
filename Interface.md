@@ -32,6 +32,8 @@ fun names for new game, load game etc
 
 (initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use; one of each can be selected at any time)
 
+(accessible)
+
 Movement
 * WASD ala ASw
 * Shift - sprint (loud, reduces stamina)
