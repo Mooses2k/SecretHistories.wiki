@@ -44,7 +44,7 @@ At the end of the 19th century, the Yellow Peril or Yellow Terror had gripped th
 
 Darkwood vignettes; Hotline Miami and Katana Zero style too
 
-Opening mission is tutorial survival and reach surface, is not meant to be won, but could be with excellent play on subsequent tries.
+Opening mission is tutorial survival and reach surface, is not meant to be won, but could be with excellent play on subsequent tries. Or perhaps is foreshadowing and ends with a portcullis dropping or dangerous enemy appearing, screen cuts, then time rolled back to earlier and main game begins.
 
 If certain player characters die, others can take over for some missions with changes to story for better or ill. Make it so that can leave almost any mission and that failing some in some ways or even dying can be better.
 
