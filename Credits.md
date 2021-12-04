@@ -1,3 +1,23 @@
+CREDITS
+
+Design
+* Mooses2k
+
+Programming
+* crazyStewie
+* Mooses2k
+
+Art
+* pratamacam
+* jlmodels
+* itch.io etc artists (add as use)
+
+Writing
+* Mooses2k
+
+Testing
+
+
 Programming by crazySteweie
 
 
@@ -15,3 +35,7 @@ Credits to all inspirational games [here](https://github.com/Mooses2k/HotlineCth
 
 (eventually) Most gun models courtesy https://sketchfab.com/TastyTony/
 Animations added
+
+https://brokenvector.itch.io/ultimate-low-poly-dungeon
+
+
