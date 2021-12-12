@@ -46,7 +46,7 @@ Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-2 - wield or stow strappable long weapon (longguns, swords)
 * 3-0 - wield or stow small item (if weapon, in main hand; if consumable, in off-hand)
-* T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita)
+* T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses
 
 Melee (stick/bar, knife, saber, spear, staff/polearm)
 (maybe letting go of mouse button early turns it into a feint?)
@@ -101,6 +101,7 @@ Off-hand (eventual, this may be too annoying; initially don't allow dual wield, 
 * most revolvers of the era were single-action, so needed hammer cocked each shot
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing one-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
+(this may may not be necessary, replaced with left-click as above?)
 
 Interface & misc
 * F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self?
