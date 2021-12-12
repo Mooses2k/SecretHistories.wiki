@@ -110,6 +110,7 @@ Interface & misc
 * M - map
 * J - journal, found documents, etc
 * Esc - menu (no pause unless local game?)
+* F11 - fullscreen / previous windowed mode toggle
 
 have a roguelike pause button?
 implement a timestop button for roguelike players
