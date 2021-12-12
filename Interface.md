@@ -36,6 +36,8 @@ fun names for new game, load game etc
 
 (accessible)
 
+(option for hotbar on left, right, bottom)
+
 Movement
 * WASD ala ASw
 * Shift - sprint (loud, reduces stamina)
