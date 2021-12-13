@@ -67,6 +67,7 @@ AMMO from the period
 * .30-30
 * M/88
 * Colt .38 & .41
+* .38/200 for Webley
 * .450 Black Powder Express & .450 NX
 
 MELEE WEAPONS/SHIELDS
