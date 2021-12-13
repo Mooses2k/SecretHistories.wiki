@@ -30,7 +30,7 @@ fun names for new game, load game etc
 
 (have somebody else think up gamepad controls)
 
-(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use; one of each can be selected at any time)
+(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use; one of each can be selected at any time) (or perhaps special slot for armor and lightsource - if you have a small/one-hand item selected on the hotbar, you have the lightsource out as well (can turn on or off with E?))
 
 (holding R to reload shows other ammos and shows how many you have?)
 
