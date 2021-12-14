@@ -46,8 +46,7 @@ Movement
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-2 - wield or stow strappable long weapon (longguns, swords)
-* 3-0 - wield or stow small item (if weapon, in main hand; if consumable, in off-hand)
+* 1-0 - wield or stow hotbar item (encumbering items slow player slighty for each one he has) (when grabbing something, player puts away weapon and hands are both on bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?)
 * T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses
 
 Melee (stick/bar, knife, saber, spear, staff/polearm)
