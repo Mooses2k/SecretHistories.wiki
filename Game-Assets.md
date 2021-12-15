@@ -52,7 +52,7 @@ AMMO from the period
 * 7.62×38mmR
 * .22 short (pretty worthless in this game and no above guns use it)
 * .44 Henry rimfire
-* .44-40
+* .44 Winchester
 * .50-70 Governemnt
 * .38 & .45 Long Colt
 * .303 British
