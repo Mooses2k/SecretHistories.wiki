@@ -53,7 +53,7 @@ Inventory
 Melee (stick/bar, knife, saber, spear, staff/polearm)
 (maybe letting go of mouse button early turns it into a feint?)
 * Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint (or Left click to cut either way)
-* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind) (or Left-click to thrust, Right-click to cut, avoiding Middle-mouse press)
+* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind) (or Left-click to thrust, Right-click to cut, avoiding Middle-mouse press) (maybe to which side of centerline you are aiming at the enemy, the swing will begin)
 * Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's equivalent to grabbing with F
 * Thumb - Parry? (block is auto if you're facing and not acting, but takes stamina)
 * F - grab and potentially move (also should be able to do this with spear/pitchfork held thrust!)
