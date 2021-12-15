@@ -47,12 +47,13 @@ Movement
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield or stow hotbar item (encumbering items slow player slighty for each one he has) (when grabbing something, player puts away weapon and hands are both on bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by tapping or holding F again or pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object)
+* Mousewheel - change hotbar item selected
 * T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses
 
 Melee (stick/bar, knife, saber, spear, staff/polearm)
 (maybe letting go of mouse button early turns it into a feint?)
 * Left - 2 or 4 cut or 5 if push/grab first to gut-cut; short press to feint (or Left click to cut either way)
-* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind)
+* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind) (or Left-click to thrust, Right-click to cut, avoiding Middle-mouse press)
 * Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's equivalent to grabbing with F
 * Thumb - Parry? (block is auto if you're facing and not acting, but takes stamina)
 * F - grab and potentially move (also should be able to do this with spear/pitchfork held thrust!)
@@ -63,7 +64,7 @@ Firearm (ready)
 * Right-click - aim (zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
 * Middle-click - pistol-whip/butt-strike/bayonet
 * Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
-* R - racks pump-shotty
+* E or R - racks pump-shotty (in advanced reloading realism mode)
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
@@ -85,14 +86,6 @@ Pre-swing-out-cylinder Revolver Reloading (option for easy reloading with R)
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
 * E - enter new shells
-
-Mouse-wheel?
-* Zoom? nah
-* change weapon?/item? maybe, most obvious and expected
-* change ammo type? no
-* Cycle other action options? no, modal use can be annoying
-* Rotate cylinder of SAA etc? (maybe E and R? or F? )
-* Slowly open doors? na, hold F?
 
 Off-hand (eventual, this may be too annoying; initially don't allow dual wield, Q or E just uses item)
 (don't be annoying and require free hand to pick items up)
