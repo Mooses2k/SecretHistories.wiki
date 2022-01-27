@@ -35,10 +35,10 @@ https://sketchfab.com/TastyTony/collections
 * Mauser C96
 * Luger Modell 1900 Parabellum
 * Colt Model 1900
-* Winchester 1873 & later
 * Winchester 1887 shotgun
-* Browning early pump-actions & Auto-5 (1898)
+* Winchester 1892 in .44 Win
 * Winchester 1894 in .30-30
+* Browning early pump-actions & Auto-5 (1898)
 * Gehewr (Mauser) 98
 * Colt M1892
 * Spencer pump-action
