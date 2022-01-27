@@ -52,13 +52,13 @@ AMMO from the period
 * 7.62×38mmR
 * .22 short (pretty worthless in this game and no above guns use it)
 * .44 Henry rimfire
-* .44 Winchester
+* .44 Winchester (black powder)
 * .50-70 Governemnt
 * .38 & .45 Long Colt
 * .303 British
 * 8×50mmR Lebel
 * .42 ball & 20-gauge shot
-* 12-gauge shot
+* 12-gauge shot (black powder)
 * 12-gauge dragon-breath rounds
 * 7.65×25mm Borchardt & 7.63×25mm Mauser
 * 7.65×21mm Parabellum
@@ -67,7 +67,7 @@ AMMO from the period
 * .30-30
 * M/88
 * Colt .38 & .41
-* .38/200 for Webley
+* .455 Webley
 * .450 Black Powder Express & .450 NX
 
 MELEE WEAPONS/SHIELDS
