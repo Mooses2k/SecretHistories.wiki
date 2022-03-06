@@ -2,7 +2,7 @@
 
 ### 5.1. VISUAL SYSTEM
 
-FOV/MOUSE-AIM
+In topdown mode: FOV/MOUSE-AIM
 about ASw size player or a bit smaller? Camera zoom controllable or automatic based on field (Noct), city/town/large building (ASw), crypt/cave (Unexplored/Crown Trick)
 
 minimum of UI (avoid bars, numbers, etc)
