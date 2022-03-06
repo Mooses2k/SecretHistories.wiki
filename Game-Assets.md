@@ -2,15 +2,16 @@
 
 ### 8.1. MODELS
 
-(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1x3x.01m apparent and should be aligned on the edge of a floor tile, just 0.5 m to the [unknown direction at the moment] direction of origin, with that origin at bottom)
+(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1.5m x .02m x 3m and should be grid-center pivot aligned
 
-Clothing styling
+Clothing styling - 1890s
 * khaki/navy trenchcoat/covert coat, pea coat, bridge coat (gun flap, shoulder-holster)
 * British army desert khaki
 * Hunt:Showdown for examples for the bayou, 
 * Wild West examples everywhere
 * Boxer Rebellion?
 * Indian rebel with pagri and talwar?
+
 
 FIREARMS from the period
 
@@ -116,7 +117,7 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 
 strange devices – spoiler territory
 
-rope and grappel
+rope and grapple
 other OSR stuff?
 
 Incredibly rare item or boon which grants unlimited luck for short period
@@ -125,6 +126,7 @@ Incredibly rare item or boon which grants unlimited luck for short period
 ### 8.2. ANIMATIONS
 
 (enemy animations will go a long ways towards spooking up the game)
+(heads need to be able to pivot to look at player)
 
 http://mocap.cs.cmu.edu/motcat.php
 https://www.3dart.it/en/download-150-mocap-moves-library/
@@ -156,17 +158,9 @@ https://gameassetsfree.com/assets/101692-advanced-arpg-combat-system-v2-4-25-unr
 for reverse engineering?
 
 
-### 8.3. TILESETS
+### 8.3. MODULAR KITS
 
-Free itch.io voxel dungeon one, improve on it
-Free itch.io graveyard one, improve on it
-Need many more, for each location we use
-train (jlmodels working on it)
-* https://misteriopress.com/2015/10/1890s-train-travel/
-* https://www.kristinholt.com/archives/3038
-* https://www.atlasobscura.com/articles/an-illustrated-history-of-the-orient-express
-* https://www.artstation.com/artwork/WWEYE
-* https://www.railswest.com/technology/pullman.html
+Make extensive use of modular kits, using free assets where possible
 
 
 ### 8.4. SOUND
@@ -179,6 +173,8 @@ https://www.kenney.nl/assets?q=audio
 
 have other links, plenty of free assets, will likely not be doing any audio creation of our own
 
+Friends will be doing voice acting
+
 
 ### 8.5. MUSIC
 
@@ -189,3 +185,5 @@ music?
 * could have specific music signalling a few different enemies as a warning that the player could learn
 
 Clocktower music was really good in Dead Cells
+
+Have a friend doing some music
