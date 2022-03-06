@@ -114,7 +114,7 @@ classic OSR D&D lessons:
 * don’t forget the loot
 * rooms can be interconnected
 * secure the area before messing with stuff
-* investigate, explorate,
+* investigate, explore
 * take care negotiating with dubious NPCs
 * puzzle-solve
 * Locked doors always take time to force open unless by explosives
@@ -139,6 +139,7 @@ classic OSR D&D lessons:
 * Don’t raid a tomb until it’s the last thing you’re ready to do on the level, then run to exit
 * Burning the place should be a powerful strategy but creates dangerous smoke and destroys loot and teaches future levels to lock away flammables and keep water handy and they're more defensive
 * Drinking dungeon sludge (potions, fountains) is risky but potentially rewarding
+* Not everything encountered in the dungeon in inherently hostile - information and other help can be gained from some
 
 
 ### 3.2. MECHANICS
