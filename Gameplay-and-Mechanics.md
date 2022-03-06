@@ -343,6 +343,22 @@ FEATS
 * chuck one hand bomb, maybe lighting from cigarette. Make that an optional. You can burn a Lucky Strike to slightly reduce stealth but have always light available. Or as a feat?
 * thunderous thighs - doors fly off hinges when kicked, can cause damage, knockdowns; stomps more likely to kill
 * grappler - moves people more when grabbing
+* CoCthulhu traits, inured to helplessness, violence 
+
+Branch rewards:
+Info
+Dark vision
+VotE lightsource
+Superior gun like dampened spike thrower
+Spells and potions
+Magic weapon
+Garbage, subverting expectations
+Person to save and talk to
+
+what other forms of advancement?
+    player skill
+    knowledge of story and objectives - progress deeper into what's really going on
+    gear including artifacts
 
 
 ### 3.3. GAME OPTIONS
