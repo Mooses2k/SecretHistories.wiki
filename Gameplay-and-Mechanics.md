@@ -153,6 +153,8 @@ Magic and the nature of reality – spoiled section hidden for all but collabora
 
 gunsmoke obscuring vision slightly like in SBTF
 
+smoke from torches a hazard, thanks Lindybeige
+
 Would be nice: simulation like Noita of fire spreading, mainly; water too
 
 
