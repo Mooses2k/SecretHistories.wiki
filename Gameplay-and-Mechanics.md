@@ -358,9 +358,7 @@ Have feelings for levels like some roguelikes
 
 Losing is fun. You knew that, right?
 
-Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You don't get experience for killing enemies...or maybe only in special circumstances?
-Or ID from treasure like OSR?
-Something else?
+Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You  get little experience for killing enemies...or maybe only in special circumstances?
 
 FEATS
 * uncanny luck - where chance that lethal damage doesn't use up a luck point)
