@@ -354,6 +354,9 @@ roguelike - permadeath per mission, with overall results and history changing ba
 bad dude/nightmare/NG+ - tougher everything or custom game
 options - don't judge, allow toggle easier reloading and no hammering/levering (can be annoying for ppl)
 
+have options to minimize horror aspects of game? Maybe remove some enemies and offer more handholding with journal? Bright darkness? permadeath toggle?
+claustrophobia? high-ceiling mode or no ceilings (grey above)
+
 
 ### 3.4. REPLAYING AND SAVING
 
