@@ -24,9 +24,16 @@ Graveyard file shows it too
 
 (have somebody else think up gamepad controls)
 
-(initially, if 1-0 number item is weapon, it's right-hand, if consumable it sits in the left hand and can press Q or E to use; one of each can be selected at any time) (or perhaps special slot for armor and lightsource - if you have a small/one-hand item selected on the hotbar, you have the lightsource out as well (can turn on or off with E?))
+(encumbering items slow player slightly for eachlarger item he has)
 
-(holding R to reload shows other ammos and shows how many you have?)
+(bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) (same inventory key pressed again stows item)
+
+(if player tries to pick up item while hands full, item picked up replaces item in offhand if possible (item is one-handed) and if no light-source is active in offhand, otherwise replaces item in main hand. This will auto-drop a bulky item if that's what's in hands at the time.)
+
+(don't be annoying and require free hand to snuff light-source)
+
+
+(holding R to reload shows other ammos and shows how many you have and lets you unload guns you've picked up)
 
 (accessible)
 
@@ -38,7 +45,7 @@ Movement
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-0 - wield or stow hotbar item (encumbering items slow player slighty for each one he has) (when grabbing something, player puts away weapon and hands are both on bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by tapping or holding F again or pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) (same inventory key pressed again stows item)
+* 1-0 - wield in main hand or stow hotbar item
 * Mousewheel - change hotbar item selected
 * T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses (can be interrupted by letting go in case don't mean to, perhaps potions have stack amount (percentage) of fullness and effects are partial or duration-based on how much like Noita; allows sip testing of potions)
 
@@ -80,7 +87,6 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * E - enter new shells
 
 Off-hand
-(don't be annoying and require free hand to pick items up or snuff light-source)
 * V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot)
 * (disallow reloading left gun while in left hand)
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
