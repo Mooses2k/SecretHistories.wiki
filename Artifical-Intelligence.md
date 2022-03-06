@@ -14,24 +14,23 @@ Factions for interesting dynamics in dungeon, with different attitudes to other 
 States for enemies
 * Idle
 * Wandering
-* Alert
+* Alert/Investigating
 * Chasing
-* Flanking
-* Ambushing
+* Positioning - Flanking/Ambushing
 * Attacking
 * Fleeing
 
 
 ### 6.2. NON-COMBAT AND FRIENDLY CHARACTERS
 
-Enter to initiate chat at first, standard RPG convo menu? Don't have much idea on this yet.
+Enter to initiate chat at first, standard RPG convo menu or IF-style text parsing? Needs more design thought.
 
 
 ### 6.3. SUPPORT AI
 
-Largely built into Godot.
-AStar
-,,,
+We've made a custom behavior tree AI system.
+
+Navmesh generation at runtime is procedural and custom-made.
 
 
 ### 6.4. MACHINE LEARNING AND FANCY STUFF
