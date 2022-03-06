@@ -8,9 +8,9 @@ Or
 
 _If I can describe what I'm imagining in seven inspirations, it's:_
 * _Controls and some gameplay of Alien Swarm_
-* _Gameplay of OSR D&D
+* _Gameplay of OSR D&D_
 * _Story and world, some gameplay, and stealth of Infra Arcana_
-* _World-building of SCP
+* _World-building of SCP_
 * _Time period, guns, & stealth of Hunt: Showdown_
 * _Fiddly gun mechanics of Receiver_
 * _Melee of Hellish Quart_
