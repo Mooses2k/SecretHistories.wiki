@@ -15,10 +15,6 @@ minimum of UI (avoid bars, numbers, etc)
 have message history like a roguelike?
 Graveyard file shows it too
 
-fun names for new game, load game etc
-* Load = Find the path
-* Quit = Turn and flee
-
 
 ### 5.2. CONTROL SYSTEM
 
@@ -34,17 +30,15 @@ fun names for new game, load game etc
 
 (accessible)
 
-(option for hotbar on left, right, bottom)
-
 Movement
-* WASD ala ASw
+* WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
 * C or LAlt - toggle crouch (later implemented, offer hold or toggle)
 * Space - jump/mantle
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-0 - wield or stow hotbar item (encumbering items slow player slighty for each one he has) (when grabbing something, player puts away weapon and hands are both on bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by tapping or holding F again or pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object)
+* 1-0 - wield or stow hotbar item (encumbering items slow player slighty for each one he has) (when grabbing something, player puts away weapon and hands are both on bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by tapping or holding F again or pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) (same inventory key pressed again stows item)
 * Mousewheel - change hotbar item selected
 * T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses (can be interrupted by letting go in case don't mean to, perhaps potions have stack amount (percentage) of fullness and effects are partial or duration-based on how much like Noita; allows sip testing of potions)
 
@@ -79,24 +73,23 @@ Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option fo
 * Mouse-far-thumb – open/close loading cover
 * R - remove spent shell
 * E - enter new shell
-* Q? Q & F? F? - rotate cylinder
+* Q? Q & F? F? V? - rotate cylinder
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
 * E - enter new shells
 
-Off-hand (eventual, this may be too annoying; initially don't allow dual wield, Q or E just uses item)
-(don't be annoying and require free hand to pick items up)
-(inventory keys above to wield or stow item)
-* V for left weapon's hammer?
-* disallow reloading left gun while in left hand
-* many revolvers of the era were single-action, so needed hammer cocked each shot
+Off-hand
+(don't be annoying and require free hand to pick items up or snuff light-source)
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot)
+* (disallow reloading left gun while in left hand)
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
-(this may may not be necessary, replaced with left-click as above?)
+* Q - cycles through inventory and sets the item to be in the offhand if it's not two-handed
+* Q (held) - puts away current item, emptying hand
 
 Interface & misc
-* F - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
+* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
 * Enter - Text chat/chat with NPC/make noise
