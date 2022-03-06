@@ -101,6 +101,45 @@ Player skills
 * Navigation and mapping, including having player draw a map as they go if they like
 * etc
 
+classic OSR D&D lessons:
+* don’t split the party
+* bring help
+* keep a map
+* carry chalk
+* scout ahead, Dmagic always
+* carry a 10’ pole “don’t stick your hands anywhere you wouldn’t stick your dick” (all your 10ft poles should have hooks on the end or its obviously your first time playing --Arnold Kemp)
+* watch out for mimics
+* throw or push things/summons ahead of you to trigger traps (The Log/Summoned Rogue)
+* look up
+* don’t forget the loot
+* rooms can be interconnected
+* secure the area before messing with stuff
+* investigate, explorate,
+* take care negotiating with dubious NPCs
+* puzzle-solve
+* Locked doors always take time to force open unless by explosives
+    stuck doors, if not strong enough, eliminates surprise cuz it takes time, otherwise forces open
+* listening at doors, when touching door, sound on other side is louder
+* enemies won’t break down locked or spiked doors unless chasing player
+* tactics are, if you know monsters are coming around corner, snuff out lights to get the drop on them
+* creatures keep track of whether they know a trap exists; traps can be used against creatures unaware
+* half chance that dropping treasure or food as appropriate will cause them to pause to pick it up; also dropping obstacles is a thing, like caltrops
+* award XP by spotting, exploration, treasure, instead of killing promotes different playstyle
+* spying opportunities – long distances, portcullises and bars, one-way mirror, speaking tubes,
+* Never take a risk.
+* Never attack when there is any chance of failure.
+* Always separate the enemy.
+* Always wait, if there is time.
+* Use summons to separate them.
+* Use terrain to separate them.
+* Use organic elements of the environment - tactically valuable areas like chokepoints, bridges, overwatch positions, fortifications and arrowslits
+* No direct contact in the first area, use secondary elements to slow and kill opposition.
+* Be behind the enemy rather than in front of them.
+* Set up a battle. Send in a significant force of expendables and watch them fight to see what they do.
+* Don’t raid a tomb until it’s the last thing you’re ready to do on the level, then run to exit
+* Burning the place should be a powerful strategy but creates dangerous smoke and destroys loot and teaches future levels to lock away flammables and keep water handy and they're more defensive
+* Drinking dungeon sludge (potions, fountains) is risky but potentially rewarding
+
 
 ### 3.2. MECHANICS
 
