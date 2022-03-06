@@ -45,30 +45,6 @@ https://sketchfab.com/TastyTony/collections
 * Holland & Holland double-rifle in .450
 * Webley & Scott No. 1 Mk. III flare pistol
 
-AMMO from the period
-
-(https://www.reddit.com/r/AskHistorians/comments/1y5uth/what_ammo_cartridge_was_how_the_west_was_won_ie/)
-
-* 7.62×38mmR
-* .22 short (pretty worthless in this game and no above guns use it)
-* .44 Henry rimfire
-* .44 Winchester (black powder)
-* .50-70 Governemnt
-* .38 & .45 Long Colt
-* .303 British
-* 8×50mmR Lebel
-* .42 ball & 20-gauge shot
-* 12-gauge shot (black powder)
-* 12-gauge dragon-breath rounds
-* 7.65×25mm Borchardt & 7.63×25mm Mauser
-* 7.65×21mm Parabellum
-* 9×19mm Parabellum (1901)
-* .38 ACP
-* .30-30
-* M/88
-* Colt .38 & .41
-* .455 Webley
-* .450 Black Powder Express & .450 NX
 
 MELEE WEAPONS/SHIELDS
 
@@ -144,24 +120,6 @@ rope and grappel
 other OSR stuff?
 
 Incredibly rare item or boon which grants unlimited luck for short period
-
-free art packs that are relevant:
-
-low-poly:
-* https://ignite-assets.itch.io/dungeon-crawler-
-* https://brokenvector.itch.io/ultimate-low-poly-dungeon
-* https://niko-3d-models.itch.io/3d-assets-bundle-medieval-house-interior
-* https://soi.itch.io/medieval-interior-asset-pack
-* https://free-game-assets.itch.io/free-medieval-props-3d-low-poly-models
-* https://free-game-assets.itch.io/free-environment-props-3d-low-poly-pack
-* https://quaternius.itch.io/150-lowpoly-nature-models
-* https://maxparata.itch.io/tinyvoxeldungeon
-
-voxel:
-* https://maxparata.itch.io/tinyvoxeldungeon
-* https://maxparata.itch.io/voxelgraveyard
-
-Vignette sections could be like one of those little model rooms floating in the void.
 
 
 ### 8.2. ANIMATIONS
