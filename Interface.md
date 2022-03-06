@@ -33,7 +33,7 @@ Graveyard file shows it too
 (don't be annoying and require free hand to snuff light-source)
 
 
-(holding R to reload shows other ammos and shows how many you have and lets you unload guns you've picked up)
+(holding R to reload shows other ammos in a radial menu and shows how many you have and lets you unload as well)
 
 (accessible)
 
@@ -49,21 +49,21 @@ Inventory
 * Mousewheel - change hotbar item selected
 * T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses (can be interrupted by letting go in case don't mean to, perhaps potions have stack amount (percentage) of fullness and effects are partial or duration-based on how much like Noita; allows sip testing of potions)
 
-Melee (knife, cut & thrust sword, sabre, cudgel/mace, sledgehammer, staff/pitchfork/polearm)
+Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (maybe letting go of mouse button early turns it into a feint?, hold fully through and it cuts and returns to guard)
-* Left - 2 or 4 cut or 5 if close and push/grab first to gut-cut; short press to feint (or Left click to cut either way)
-* Right - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind) (or Left-click to thrust, Right-click to cut, avoiding Middle-mouse press) (maybe to which side of centerline you are aiming at the enemy, the swing will begin)
-* Middle - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's equivalent to grabbing with F (or middle-mouse is pommel-strike/hilt-strike?)
-* Moving towards enemy while attacking will lunge, moving back will fade
-* Thumb - Parry? (block is auto if you're facing and not acting, but takes stamina)
+(Moving towards enemy while attacking will lunge, moving back will fade)
+(looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
+* Left-click - 2 or 4 cut or 5 if close and push/grab first to gut-cut; short press to feint (or Left click to cut either way)
+* Right-click - 1 or 3 cut etc (or Right click to parry, avoiding requirement of thumb button or unnatural rebind) (or Left-click to thrust, Right-click to cut, avoiding Middle-mouse press) (maybe to which side of centerline you are aiming at the enemy, the swing will begin)
+* Middle-click - Thrust (if R or L is hit right before, have curved weapon, and have the feat, it can perform a tricky arc around thrust) Holding it down keeps it there. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; if unarmed, it's equivalent to grabbing with F (or middle-mouse is pommel-strike/hilt-strike?)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
 Firearm (ready)
 * Left-click - fire
-* Right-click - aim (zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
+* Right-click - aim (top-down: zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
 * Middle-click - pistol-whip/butt-strike/bayonet
 * Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
-* E or R - racks pump-shotty (in advanced reloading realism mode)
+* R - racks pump-shotty or cycles bolt on bolt-action (in advanced reloading realism mode)
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
@@ -87,8 +87,9 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * E - enter new shells
 
 Off-hand
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot)
-* (disallow reloading left gun while in left hand)
+(disallow reloading left gun while in left hand)
+
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action)
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through inventory and sets the item to be in the offhand if it's not two-handed
