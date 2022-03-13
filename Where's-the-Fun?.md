@@ -50,3 +50,5 @@ https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-
     everything else sounds good
 
 "The point of a good rogue-like is never about getting to the end, but all the varying ways the middle can turn out differently. "
+
+"Here’s the thing: replicating that old school RPG feel isn’t just about clattering polyhedrals and +1 to save vs funge. The real magic is in carefully navigating an unknown world where danger lurks around every corner, anything is possible and no one, not a solitary soul, cares if you live or die. That’s what Dark Souls absolutely nails."
