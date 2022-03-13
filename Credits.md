@@ -8,8 +8,6 @@ Programming
 * Mooses2k
 
 Art
-* pratamacam
-* jlmodels
 * itch.io etc artists (add as use)
 
 Writing
@@ -18,11 +16,6 @@ Writing
 Testing
 
 
-Programming by crazySteweie
-
-
-
-*add art credits
 
 
 "Dark Shadows"
@@ -35,7 +28,5 @@ Credits to all inspirational games [here](https://github.com/Mooses2k/HotlineCth
 
 (eventually) Most gun models courtesy https://sketchfab.com/TastyTony/
 Animations added
-
-https://brokenvector.itch.io/ultimate-low-poly-dungeon
 
 
