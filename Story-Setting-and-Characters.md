@@ -166,42 +166,85 @@ The conditions that Ruin imposes in the Trophy Dark are really good
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
 
-* Taiga in Siberia down to mosquitoy Lake Baikal
-* Dead forest in haze
-* Louisana bayou
-* New England gas lamp Lovecraft classic
-* Mozambique & South Africa
-* Wild West (in the Bone Tomahawk niche)
-* China during the Boxer Rebellion
-* Caves - ice caves (Frozen Depths), lava caves, sea cave
-* Train - Union Pacific, Orient Express murder mystery or hunt and be hunted onboard, wreck on a lonely railway with abandoned rail station nearby
-* Ship of sail (The Terror in the arctic)
-* Circus or theme park, freak show
-* Castle, Cathedral, Crypt, Catacombs, Tomb
-* Farm, Barn
-* Tenements
-* Aquarium
-* Multistory Library
-* Lonely Bridge
-* Boathouse
-* Docks
-* Clocktower
-* Haunted mansion, of course
-* Tower, lighthouse
-*Ruins - contemporary early Industrial Revolution, middle ages, ancient Egypt, the East, South/Central America
-* Graveyard
-* Barely sub-surface in a diving bell
-* Hedge maze
+From lecture hall in an observatory to train to hansom cab to forest path to old church in the woods. A trapdoor is found to go below. Multi-level crypts, then different branches below.
 
-(Many spoilery locations not mentioned - collaborators only.)
+(Locations and branch structures are spoilery - collaborators only.)
 
 
-### 4.2.3. LEVELS & LEVEL GEN
+### 4.2.3. LEVEL GEN
 
 Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike).
 Make some vaults per area in an easy format like CDDA.
 JSON as much as possible.
 Different random gen styles for different areas: dungeon vs train vs graveyard vs mansion vs caves, for instance.
+
+
+PROCEDURAL ITEM PLACEMENT
+requirement-based: bookcase needs back to wall unless knocked over, then can be anywhere in room, item usually found on flat surface, etc
+add noise to most placements like objects on table
+have items have traits like “found on surfaces”, “found in chests”, “found on shelves”?
+Look to CDDA and Incursion
+
+
+Consider using prefabs/vaults from other open source games like IA and DCSS for instant variety?
+    both seem sometimes too big?
+
+
+Fountains - sanity recovery, XP, rarely poison, paralysis, unconscious
+
+
+lots of good random gen in Mork Borg and Maze Rats etc
+
+
+I want the worldgen to prefer multiples of 2 tiles for rooms. So, 2, 4, 6 tile rooms are much more common than 1, 3, 5, 7.
+    As 3m wall segments look better
+    1.5m segments are more for very thin hallways
+
+
+if alcove, high chance of statue
+
+
+secret doors
+    wall looks funny, hinges or rotates or is pushed back on sliders
+    can be stone or wooden (breakable)
+
+
+bricked up doorway is option
+
+
+use Cogmind style tunneling, but start with 3m wide corridors and key map pieces
+allow room places symmetrically on top of corridor flagged crossroads or grand halls and more like to be perpendicular major corridors
+    make 3-5 long 3m wide corridors (with chance of bend or just shorter 3m corridors?)
+    place major prefab if should exist on this level
+    end one long corridor in rubble with percentage chance if on early dungeon level (to simulate there were other ways to get in, now closed)
+
+    with no door map, ensure play can path to end
+    find a long path
+    sometimes place player in centerish, sometimes right near edge
+
+    can use Dijkstra hot path to put story and puzzle elements ordered correctly, i.e. key in rooms 1-4 to get into room 5
+
+    if single tile exists in middle of nowhere turn it into a big pillar or cave in or important dungeon feature, statue, etc
+
+    mutators
+        easy to add noise in form of caveins and rubble
+        https://docs.google.com/document/d/e/2PACX-1vR2cc7r4s_K2T9AYWn06HiccQBv4jlfeFD874yWTa6BZOBDKLVMH7pRW0wZIOZ8cqHombTISFVMlkbV/pub
+        alcoves
+        symmetry
+        grow for water and crevase
+
+    use DCSS minivaults
+
+    crypts general settings should get more random the deeper player goes
+
+
+for rooms, have original purpose, and current purpose making some interesting mixes
+
+
+Skulls and such sometimes put in patterns of five
+
+
+floor clutter deco and other furniture should be usually placed away from walkways as defined by lines drawn between entrances to a room after required furniture placements
 
 
 ### 4.2.4 TRAINING LEVEL
