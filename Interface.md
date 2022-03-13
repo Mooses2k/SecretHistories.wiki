@@ -34,7 +34,7 @@ Graveyard file shows it too
 
 (holding R to reload shows other ammos in a radial menu and shows how many you have and lets you unload as well)
 
-(accessible, have left-hand mouse bind as well; what else? options to not hold keys down?)
+(accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
 
 Movement
 * WASD - directional movement
