@@ -426,7 +426,7 @@ Should be able to save and restore game ideally at any point, or at least after 
 for save/load:
 only allow autosave on stairs down? (optional like permadeath)
 when reload, level down stairs is regenerated
-    to avoid being able to reload and try again untilfind an easier one (should each reload become easier or harder?):
+    to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
         maybe have fewer items (and creatures?) on the level each time until becomes empty
         maybe literally more scum each time, as a fourth-wall breaking easter egg
         cursed if load three times
