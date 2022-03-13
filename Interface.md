@@ -32,10 +32,9 @@ Graveyard file shows it too
 
 (don't be annoying and require free hand to snuff light-source)
 
-
 (holding R to reload shows other ammos in a radial menu and shows how many you have and lets you unload as well)
 
-(accessible)
+(accessible, have left-hand mouse bind as well; what else? options to not hold keys down?)
 
 Movement
 * WASD - directional movement
