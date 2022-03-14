@@ -92,7 +92,7 @@ THROWN & MISC WEAPONS
 * dynamite bundle
 * grenade
 * fire bomb
-* smoke
+* smoke bomb
 * poison gas
 * acid
 * rocks
@@ -104,6 +104,7 @@ THROWN & MISC WEAPONS
 * boomerang
 * atlatl
 * javelin
+* metsubushi
 
 MISC INVENTORY AND OTHER STUFF FROM THE ERA
 * matches (or unlimited?)
@@ -132,7 +133,27 @@ http://mocap.cs.cmu.edu/motcat.php
 https://www.3dart.it/en/download-150-mocap-moves-library/
 https://mocaputd.com/downloads/
 
-walk, sidestep, backpedal, and run
+Player:
+Idle
+walk
+Run
+Sidestep
+Backpedal
+Aim
+Interact, Pickup
+Grab
+Interact
+Kick
+
+Cultist:
+Idle
+Walk
+Run
+Aim
+Interact, pickup
+Kick
+Grab
+Bite
 
 melee
 * knife 5 6 7
@@ -161,6 +182,14 @@ for reverse engineering?
 ### 8.3. MODULAR KITS
 
 Make extensive use of modular kits, using free assets where possible
+
+modular design:
+    Wall module
+    Pillar
+    Cornice
+    Trim module
+    Floor module
+    Ceiling module
 
 
 ### 8.4. SOUND
