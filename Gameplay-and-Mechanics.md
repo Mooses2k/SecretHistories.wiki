@@ -182,7 +182,7 @@ How to allow two-handing offhand items? If not holding drop weapon (heavy weapon
 How to allow storing long guns? Can store two on straps but each one slows you down on draw and offhand actions? Can't roll with a longgun strapped.
 Can only roll forwards, just strafe dodge other directions. (means player must point cursor on screen to dodgeroll from topdown which is is not typical)
 is a full ax or a longsword considered a 'longgun'?
-# MAYBE NO DODGEROLLS CUZ THEYRE BULLSHIT?
+MAYBE NO DODGEROLLS CUZ THEYRE BULLSHIT?
     
 1 and 2 are for longguns. 3 through 0 (-, =, backspace too?) for holsters, sheaths, pockets, tools, consumables
 F1-F12? more inv?
@@ -198,9 +198,9 @@ Just say an adventurer has many loops, belts, bandoliers, holsters, sheathes, an
 Simple inventory is ten items plus drop item which doesn't need a number...that enough? Or anything else goes in a loot bag? Don't count things like matches, flint and steel, candle, ammo, and loot. Benefit of allowing more than ten items is having just ten means people will drop marginal stuff instead of trying to find interesting use for it? Benefit is lower barrier to entry (but this is not a casual game, it's for RL ppl), simpler, rooting around backpack not fun for everybody. Certain things like lantern fuel, medical, stakes, ammo, quest items, could all be tracked resources instead of item slots. 
 Drawback is carrying multiple lanterns for use as throwable firebombs wouldn't be as easy? things in inventory can be attacked (OSR style: attack all parts of the character sheet)
 
-maybe throwables/consumables always in offhand?
-
 Perhaps anything in the environment other than creatures and furniture can be considered an ‘item’ and picked up, for the purposes mainly of throwing for distraction or damage?
+
+
 
 
 ### 3.2.4. NON-COMBAT ACTIONS IN THE WORLD
@@ -334,6 +334,84 @@ Not all missions in the total dark
 or dark sections like in Infra Arcana, but normally it's not totally black? Tiny light radius around self? Or insist on match, candle, torch, lantern?
 
 light can reflect in eyes of some creatures just outside light radius?
+Have light reflect off reflective surfaces at the higher distance...metal, mirrors, glass,...eyes
+
+Light is the primary resource.
+Never assume sight. Assume dark.
+The darkness is alive. Instead of being
+a simple black absence regard it as a
+kind of active liquid. It does not meekly
+disappear on the lighting of a candle. It
+follows the players like a stalking predator.
+The darkness is following them,
+surrounding them. It infiltrates slender
+claws behind shadowed columns, reaching
+towards the lantern, hungering to snuff it
+out. It backs away reluctantly before the
+light, it follows carefully and relentlessly,
+creeping as close as it can. It leaves chew
+marks in the corners of your sight.
+It should be almost embodied. In the
+same way that people in the Middle Ages
+often thought of god as a presence in the
+room. Not a general awareness or a set of
+laws but an actual person. Like someone
+standing silently in the corner of the
+room, watching you as you read this.
+The darkness is a character. It only wants
+one thing.
+The dark hates you.
+
+
+The different kinds of darkness (VotE)
+actually visible darkness like some games
+https://docs.google.com/document/d/e/2PACX-1vRyFxem6pxh07mu-rXQ0N5i73cgBz-IMRMlfz3Put9tOzYqSMfoBwRLTg6XQiuF2oFuuxUkzjfEiVzx/pub
+
+
+dropping a torch reduces its potential
+throwing a lightsource into the center of the room should be a resource-using but safer option
+hitting someone with it as well, reduces
+
+torch estimate:
+2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
+10’ for candle (half is dim for all the above) - there’s loose candle and candle in holder
+candelabra is 15’?
+torch - medium quality (loosely wrapped naphtha or tallow or bee's wax dipped cloth) : 15-25 mins (5 or 10 even) - 30’
+remember Lindybeige on torches
+have ancient oil lamps present to light?
+braziers too - 30’, oil or coals, can’t carry
+
+lighting environmental light sources as gameplay thing
+    have to push forward and explore into darkness to get to points you can light, but more exposed
+    can throw ahead torches etc at the risk of alerting enemies and burning them down faster
+
+
+“Sidebar: Shouldn't More Light Lead to More Encounters?
+I can see the logic in that line of reasoning.
+However, I'm not approaching this from a simulationist angle.  The Underworld is a mythic place.  It is a nest of dreams and darkness, and even the smallest basement is an extension of its will.  Light is a speartip that holds the Darkness at bay.
+And this reinforces the type of tension that I want to create.  I want players to have to choose between safety now VS conservation for the future.  Will low HP force them to burn through all of their torches in a hurry?  Will low torches force them to creep around in the thickening gloom?
+If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either.
+https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
+
+
+Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
+Occasional dungeon breeze can blow out open candle
+Protected by lantern
+
+
+Longer the candle, the more breaks off if dropped
+Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, short lifespan
+    is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting environmental candles where you explore
+
+
+LIGHT SOURCES FOUND IN WORLD:
+match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
+Bio luminescent spores in caves and can get a lantern of them
+fireflies
+other VotE lamps
+magma
+
+dark lanterns can hang from belt, but swing wildly
 
 dark makes things more dangerous with traps etc but better stealth?
 
