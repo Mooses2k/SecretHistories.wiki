@@ -2,15 +2,14 @@
 
 ### 8.1. MODELS
 
-(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1.5m x .02m x 3m and should be grid-center pivot aligned
+(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1.5m x .15m x 3m and should be grid-center pivot aligned
 
-Clothing styling - 1890s
-* khaki/navy trenchcoat/covert coat, pea coat, bridge coat (gun flap, shoulder-holster)
-* British army desert khaki
-* Hunt:Showdown for examples for the bayou, 
-* Wild West examples everywhere
-* Boxer Rebellion?
-* Indian rebel with pagri and talwar?
+
+You can hide the low polyness of a 3d model very easily with high quality textures, especially when you add normal and occlusion map. So the highly minimalistic low poly style is just a lot more recognizable as such and is what pops into peoples minds when you talk about low poly.
+
+With good textures, low poly doesn't look low poly at all.
+
+Parallax occlusion and normal mapping work wonders, along with good lightmapping.
 
 
 FIREARMS from the period
@@ -190,6 +189,30 @@ modular design:
     Trim module
     Floor module
     Ceiling module
+
+
+1.5m (5ft) and 3m (10ft prefab) standard for D&D compatability and tight spaces
+3m tall standard (5m for church?), then ceiling pieces (which can be under/at/over 3m height)
+each wall segment should be 0.15m (1ft = 0.3048m / half for each side)
+floor tiles should never rise above 0, collision should be at 0
+
+common prefab sizes:
+10'x10' closet, bedroom
+10'x20' crypt/tomb/vault
+20'x30' room
+30'x30' room
+
+player about 1.8m tall x 0.5m wide?
+
+
+45* maximum slope traversable
+Skyrim team recommends 2 character widths as minimum horizontal space
+
+
+mood board and palette choices for each level?
+    www.pictaculous.com
+
+"The main goal of this phase is to figure out the big picture ideas of the kit and how it fits in with the rest of the game.  This usually takes a relatively short period of time because it doesn't involve any actual content creation. Instead, you're mainly answering questions.  What is the visual theme of the kit? How is it different from other areas in the game? What kinds of spaces do you want to build with it?  How will be it be used?  How often will it be used? Some of these answers will be driven by design, others by art - it's important that both voices are being represented from the very beginning."
 
 
 ### 8.4. SOUND
