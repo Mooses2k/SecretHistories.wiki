@@ -2,12 +2,10 @@
 
 ### 2.1. GAME CONCEPT
 
-_Alien Swarm meets Infra Arcana._
+Simulationist dungeon delving
 
-Or
-
-_If I can describe what I'm imagining in seven inspirations, it's:_
 * _Controls and some gameplay of Alien Swarm_
+* _Same for Delver_
 * _Gameplay of OSR D&D_
 * _Story and world, some gameplay, and stealth of Infra Arcana_
 * _World-building of SCP_
@@ -63,20 +61,20 @@ Want to achieve the wonder and interestingness of exploring a Dark Souls level; 
 
 ### 2.6. THEMES
 
+Game is 100% free culture - GPL3 and Creative Commons
+
 * The past is not dead, it lies dormant
-* We weren't the first, but we may be the last; there are other histories where events occur differently
-* Grit & cunning win the day
-* Science is in its infancy, dark corners of the earth yet loom
+* We weren't the first, but we may be the last
+* There are other histories where events occur differently
+* Grit, cunning, & putting the pieces together win the day
+* Science is in its infancy, dark corners of the earth are yet unexplored
 * There is no eternal victory, only eternal vigilance; this is a holding action against the abyss
-* Crab mentality
+* Crab mentality and short-sightedness is common and a persistent threat
 * Teach heuristics and biases, ways societies fail
-* Colonialism/independence/racism/sexism; don't idealize the past, it was nasty and we’ve come a long ways
-* https://en.wikipedia.org/wiki/The_Great_Game
+* Colonialism/independence/racism/sexism; don't idealize nor whitewash the past, it was nasty and we’ve come a long ways
 
 
 ### 2.7. INSPIRATIONS
-
-_Alien Swarm meets Infra Arcana_
 
 Top-down realtime action RPG/roguelike (FPS options too)
 * Teleglitch
