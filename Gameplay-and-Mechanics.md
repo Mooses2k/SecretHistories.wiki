@@ -1,7 +1,8 @@
 ### 3. GAMEPLAY AND MECHANICS
 
-### 3.1. GAMEPLAY
+_Apologies for the note-taking, stream-of-consciousness of this_
 
+### 3.1. GAMEPLAY
 
 ### 3.1.1. GAMEPLAY PROGRESSION
 
