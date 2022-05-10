@@ -2,6 +2,8 @@
 
 ### 4.1 STORIES, VIGNETTES, NARRATIVE
 
+_Apologies for the note-taking, stream-of-consciousness of this_
+
 NOT SPOILERS:
 
 will have a story and distinct endings; will not be endless
@@ -66,13 +68,12 @@ Thief like intro text crossing the screen for story; that jingle and mood of the
 ### 4.2.1 GENERAL LOOK AND FEEL OF WORLD
 
 Beautiful decay, the beauty of ruins and abandoned places; cities in rain; night in the woods;
-not constantly menacing, but moments of discomfort or wrongness sometimes penetrate this.
+not constantly menacing, sometimes peaceful and beautiful but moments of discomfort or wrongness can penetrate this.
 
 ### 4.2.1.1 HORROR
 
 This game is primarily an OSR strategy roguelite
-This game is secondarily a horror game. (survival horror is more compelling horror; action-horror, ala SBTF or ASw is fine too)
-
+This game is secondarily a horror game. (survival horror is more compelling horror; action-horror, ala SBTF or ASw is fine too, but jump-scares alone are weaksauce, cuz:)
 
 "All scary things I can think of amount to powerlessness. Here are some things that can make one feel powerless:
 
@@ -166,7 +167,7 @@ The conditions that Ruin imposes in the Trophy Dark are really good
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
 
-From lecture hall in an observatory to train to hansom cab to forest path to old church in the woods. A trapdoor is found to go below. Multi-level crypts, then different branches below.
+From lecture hall in an observatory to train-station, then train to hansom cab to forest path to old church in the woods. A trapdoor is found to go below. Multi-level crypts, then different branches below.
 
 (Locations and branch structures are spoilery - collaborators only.)
 
@@ -253,6 +254,7 @@ Don’t be too unfriendly too early. Don’t push players away, give them a chan
 Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run. Game's hard, but give every opportunity to learn and git gud.
 
 Raven familiar = T'toryal Brrrd the tutorial bird - crass, has weird ideas, is a conspiracy nut; periodically mentions predilection for eating eyeballs; usually cute and sharp, sometimes creepy and weird
+What was the game? Sinister Names https://captaingames.itch.io/sinister-names
 
 
 ### 4.3 CHARACTERS
