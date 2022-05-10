@@ -6,6 +6,7 @@ Design
 Programming
 * crazyStewie
 * Mooses2k
+* AlektheSixth
 
 Art
 * itch.io etc artists (add as use)
