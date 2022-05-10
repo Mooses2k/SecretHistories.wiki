@@ -1,6 +1,6 @@
 ### 3. GAMEPLAY AND MECHANICS
 
-_Apologies for the note-taking, stream-of-consciousness of this_
+_Apologies for the note-taking, stream-of-consciousness, messy style of this_
 
 ### 3.1. GAMEPLAY
 
