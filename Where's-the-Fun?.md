@@ -1,5 +1,7 @@
 ### 9. WHERE’S THE FUN?
 
+Roguelikes:
+
 "Complex systems that require me to be strategic and tactical at the same time. Also building tons of characters and playing around the game.
 Also, YASD."
 
@@ -12,7 +14,7 @@ What I dislike most is the game duration. Roguelikes tend to have really long ru
 
 "Most games guarantee success, so you never really achieve it. In roguelikes, you earn it, it's real.
 Roguelikes have actual consequences to your actions. Every decision matters, and it can all go to shit with one wrong one.
-When I turn a corner and see a dragon or something big, it's a pants-crapping moment. It fulfils the fantasy of all those books and movies I saw growing up. When I see a dragon or something big in most other games, all I see is a bigger goblin."
+When I turn a corner and see a dragon or something big, it's a pants-crapping moment. It fulfills the fantasy of all those books and movies I saw growing up. When I see a dragon or something big in most other games, all I see is a bigger goblin."
 
 ">it can all go to shit with one wrong one
 This is also a weakness of roguelikes, in my opinion, because this can be taken to extremes that are not strategically meaningful, fun or interesting - especially if a game is designed or coded so that it can be relatively common.
@@ -46,8 +48,7 @@ https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-
 
 "Berlin Interpretation defined roguelikes as having eight specific design tenets: random map generation, permadeath, turn-based combat, grid based movement, complexity to allow multiple solutions, non-modal so that all actions can be performed at any time, resource management, and hack 'n' slash combat. In order for a game to qualify as a roguelike based on the Berlin Interpretation, a game must meet all eight criteria."
     so, get rid of turn-based
-    grid-based level design, but not movement
-    everything else sounds good
+    some grid-based level design, but not movement
 
 "The point of a good rogue-like is never about getting to the end, but all the varying ways the middle can turn out differently. "
 
