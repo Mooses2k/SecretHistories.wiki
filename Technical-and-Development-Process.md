@@ -7,7 +7,7 @@
 
 ### 7.2. DEVELOPMENT HARDWARE AND SOFTWARE
 
-Godot, GDScript, GDNative in C, C++
+Godot, GDScript, GDNative in C, C++, Rust
 
 
 ### 7.3. NETWORK REQUIREMENTS
