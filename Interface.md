@@ -52,7 +52,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 (maybe letting go of mouse button early turns it into a feint?, hold fully through and it cuts and returns to guard)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
-* Left-click - Thrust (holding it down keeps the weapon extended. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard
+* Left-click - Thrust (holding it down keeps the weapon extended. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; also allows holding out a pole(arm) and manipulating stuff from a safe distance or lifting up a rug or such
 * Right-click - Cut (if aiming to the right, 1 or 3 cut, aiming to the left, 2 or 4 cut; or maybe quadrants, aim to each quadrant off centerline to make that numbered cut?)
 * Middle-click - Pommel-strike/hilt-strike
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
