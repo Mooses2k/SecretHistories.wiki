@@ -1,5 +1,7 @@
 ### 8. ART ASSETS
 
+We can use CC0 and CC-BY, but everything we make is CC-BY-SA
+
 ### 8.1. MODELS
 
 (objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1.5m x .15m x 3m and should be grid-center pivot aligned
