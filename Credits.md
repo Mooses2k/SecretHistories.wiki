@@ -31,3 +31,7 @@ Credits to all inspirational games [here](https://github.com/Mooses2k/HotlineCth
 Animations added
 
 
+
+
+
+We can use CC0 and CC-BY, but everything we make is CC-BY-SA
