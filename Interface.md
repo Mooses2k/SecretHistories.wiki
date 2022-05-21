@@ -24,7 +24,7 @@ Graveyard file shows it too
 
 (have somebody else think up gamepad controls)
 
-(encumbering items slow player slightly for eachlarger item he has)
+(encumbering items slow player slightly for medium-sized (sword, longgun) item he has)
 
 (bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) (same inventory key pressed again stows item)
 
@@ -39,31 +39,30 @@ Graveyard file shows it too
 Movement
 * WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
-* C or LAlt - toggle crouch (later implemented, offer hold or toggle)
+* C or LAlt - toggle crouch (later implemented, offer hold or toggle) or perhaps tap to crouch, holding goes to prone (can then be released and tapping or holding the key from prone will stand to a crouch)?
 * Space - jump/mantle
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-0 - wield in main hand or stow hotbar item
-* Mousewheel - change hotbar item selected
-* T - throw if cursor not close, drop item on surface when mouse pointed close by? (like Noita) - alternative option...left-click while holding a fillable item offers it to a character or fills it at a source; holding right-click prepares it for throwing; hold left-click drinks/uses (can be interrupted by letting go in case don't mean to, perhaps potions have stack amount (percentage) of fullness and effects are partial or duration-based on how much like Noita; allows sip testing of potions)
+* 1-0 - wield hotbar item in main hand or stow hotbar item, emptying main hand
+* Mousewheel - change hotbar item selected as above
+* T - throw if far, drop item on surface when mouse pointed close by (like Noita)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
-(maybe letting go of mouse button early turns it into a feint?, hold fully through and it cuts and returns to guard)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
-* Left-click - Thrust (holding it down keeps the weapon extended. For instance, you can stick a zombie on a spear, holding it there and move it around, perhaps dropping it to the ground; letting go retracts to guard; also allows holding out a pole(arm) and manipulating stuff from a safe distance or lifting up a rug or such
-* Right-click - Cut (if aiming to the right, 1 or 3 cut, aiming to the left, 2 or 4 cut; or maybe quadrants, aim to each quadrant off centerline to make that numbered cut?)
-* Middle-click - Pommel-strike/hilt-strike
+* Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
+* Right-click - Cut (as above but slashing motions)
+* Middle-click - Pommel-strike/hilt-strike (perhaps for torches this is 'throw')
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
 Firearm (ready)
 * Left-click - fire
 * Right-click - aim (top-down: zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
 * Middle-click - pistol-whip/butt-strike/bayonet
-* Mouse-thumb - pull back hammer (option for hammering to be automatic) (feat allows both hammers on a double-weapon to be pulled at same time)
-* R - racks pump-shotty or cycles bolt on bolt-action (in advanced reloading realism mode)
-* Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round
+* Mouse-thumb - pull back hammer (option for hammering to be automatic)
+* R - racks pump-shotty or cycles bolt on bolt-action (in optional advanced reloading realism mode)
+* Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional advanced reloading realism mode)
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
@@ -86,16 +85,16 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * E - enter new shells
 
 Off-hand
-(disallow reloading left gun while in left hand)
-
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action)
-* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; sometimes will duplicate T for throw as in throwing knives or lit bomb
+(disallow reloading gun while in left hand or automatically puts main hand item away and reloads?)
+* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes will duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
-* Q - cycles through inventory and sets the item to be in the offhand if it's not two-handed
+* Q - cycles through small items in inventory and sets the item to be in the off-hand
 * Q (held) - puts away current item, emptying hand
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (optional option in 'gun realism mode')
+
 
 Interface & misc
-* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: grab item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
+* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
 * Enter - Text chat/chat with NPC/make noise
