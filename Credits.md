@@ -9,10 +9,14 @@ Programming
 * AlektheSixth
 
 Art
+* Kendarr
+* Wrothtyr
 * itch.io etc artists (add as use)
 
 Writing
 * Mooses2k
+* BarmyBrad
+* Grimaldi
 
 Testing
 
