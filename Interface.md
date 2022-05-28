@@ -47,6 +47,7 @@ Inventory
 * 1-0 - wield hotbar item in main hand or stow hotbar item, emptying main hand
 * Mousewheel - change hotbar item selected as above
 * T - throw if far, drop item on surface when mouse pointed close by (like Noita)
+* H for hands free? or simply holster main first, then offhand if that's all that's equipped
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
