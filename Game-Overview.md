@@ -92,21 +92,23 @@ Depth of simulation, procedural
 * Noita for fire, water, sand, poison, etc
 * Smart Kobold
 * Monstrum
+* STALKER
 
 Meaty, physical, detailed
 * Receiver
 * Hellish Quart
 * Dead Cells
 * Hunt: Showdown
+* Return of the Obra Dinn
 
 Style: dark, gritty, Souls
 * Dark Souls
-* Mozambique IF
+* Amnesia
 * Infra Arcana
 * Call of Cthulhu
 * Katana Zero
 * The Forest
-* The Ground Gives Way
+* I Can't Escape
 
 Variety of locations and stories, PC internal monologue
 * different time periods and missions ala Nocturne
