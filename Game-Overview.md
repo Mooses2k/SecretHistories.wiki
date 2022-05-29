@@ -93,6 +93,7 @@ Depth of simulation, procedural
 * Smart Kobold
 * Monstrum
 * STALKER
+* AI Dungeon
 
 Meaty, physical, detailed
 * Receiver
