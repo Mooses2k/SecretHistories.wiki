@@ -88,6 +88,7 @@ Top-down realtime action RPG/roguelike (FPS options too)
 
 Depth of simulation, procedural
 * CDDA
+* Eldritch
 * Shadows of Doubt
 * Noita for fire, water, sand, poison, etc
 * Smart Kobold
