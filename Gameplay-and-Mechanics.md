@@ -141,6 +141,7 @@ classic OSR D&D lessons:
 * Burning the place should be a powerful strategy but creates dangerous smoke and destroys loot and teaches future levels to lock away flammables and keep water handy and they're more defensive
 * Drinking dungeon sludge (potions, fountains) is risky but potentially rewarding
 * Not everything encountered in the dungeon in inherently hostile - information and other help can be gained from some
+* don't run/flee into the black (fog of war)
 
 
 ### 3.2. MECHANICS
