@@ -54,13 +54,13 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
-* Middle-click - Pommel-strike/hilt-strike (perhaps for torches this is 'throw')
+* Middle-click - Pommel-strike/hilt-strike (perhaps for torches this is 'throw', perhaps for everything main-hand)
 * LCtrl - kick (doors, Sparta, downed enemies stomp)
 
 Firearm (ready)
 * Left-click - fire
 * Right-click - aim (top-down: zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
-* Middle-click - pistol-whip/butt-strike/bayonet
+* Middle-click - pistol-whip/butt-strike/bayonet (or maybe main-hand throw)
 * Mouse-thumb - pull back hammer (option for hammering to be automatic)
 * R - racks pump-shotty or cycles bolt on bolt-action (in optional advanced reloading realism mode)
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional advanced reloading realism mode)
