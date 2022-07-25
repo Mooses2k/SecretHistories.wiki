@@ -2,9 +2,6 @@
 
 ### 5.1. VISUAL SYSTEM
 
-In topdown mode: FOV/MOUSE-AIM
-about ASw size player or a bit smaller? Camera zoom controllable or automatic based on field (Noct), city/town/large building (ASw), crypt/cave (Unexplored/Crown Trick)
-
 minimum of UI (avoid bars, numbers, etc)
 * two small rings around base of player for luck (only shown upon inventory interaction or main menu press, or when losing one
 * heavy breathing for stamina?
@@ -59,7 +56,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 
 Firearm (ready)
 * Left-click - fire
-* Right-click - aim (top-down: zooms screen and allows moving mouse out further if has a looking-glass sight? typically just more accurate and slows movement)
+* Right-click - aim (typically just more accurate and slows movement)
 * Middle-click - pistol-whip/butt-strike/bayonet (or maybe main-hand throw)
 * Mouse-thumb - pull back hammer (option for hammering to be automatic)
 * R - racks pump-shotty or cycles bolt on bolt-action (in optional advanced reloading realism mode)
@@ -90,7 +87,7 @@ Off-hand
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes will duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through small items in inventory and sets the item to be in the off-hand
-* Q (held) - puts away current item, emptying hand
+* Q (held) - swap items between hands (or puts away current item, emptying hand?)
 * V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (optional option in 'gun realism mode')
 
 
@@ -98,6 +95,7 @@ Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
 * Z - zap a spell? (spoiler territory)
 * X - change selected spell?
+* X and V are good for Stop and Go hand signals, too, optionally
 * Enter - Text chat/chat with NPC/make noise
 * M - map
 * J - journal, found documents, etc
