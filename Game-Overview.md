@@ -2,16 +2,13 @@
 
 ### 2.1. GAME CONCEPT
 
-Simulationist dungeon delving
+It takes place in 1894, and begins in the Greenwich Observatory, London, upon the re-discovery of a comet, not seen for 500 some years. A piece supposedly broke off and struck ground in Yorkshire, whereupon and church was built. The clergy dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they gradually were driven mad, and that church lies in ruins today. 
 
-* _Controls and some gameplay of Alien Swarm_
-* _Same for Delver_
-* _Gameplay of OSR D&D_
-* _Story and world, some gameplay, and stealth of Infra Arcana_
-* _World-building of SCP_
-* _Time period, guns, & stealth of Hunt: Showdown_
-* _Fiddly gun mechanics of Receiver_
-* _Melee of Hellish Quart_
+As a knave and professional graverobber, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. It's a first-person roguelite with stealth and combat elements. Realistic light-sources and doors are important parts of the gameplay. 
+
+It uses the SCP Foundation mythos. It will initially be single player, though I hope to eventually do a rewrite to Godot version 4 that includes coop multiplayer, down the road.
+
+Simulationist dungeon delving
 
 Just pre-1900 Cthulhu Mythos- and SCP-inspired top-down or FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. Eventually broken into a number of different stories with different player characters with an overarching plot about a millennialist cult operating in London and its surroundings.
 
