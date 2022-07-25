@@ -1,6 +1,6 @@
 ### 8. ART ASSETS
 
-We can use CC0 and CC-BY, but everything we make is CC-BY-SA
+We can use CC0, CC-BY, and CC-BY-SA, but everything we make is CC-BY-SA
 
 ### 8.1. MODELS
 
@@ -15,8 +15,6 @@ Parallax occlusion and normal mapping work wonders, along with good lightmapping
 
 
 FIREARMS from the period
-
-https://sketchfab.com/TastyTony/collections
 
 * S&W Model 1 revolver
 * S&W Model 10
