@@ -10,12 +10,12 @@ It uses the SCP Foundation mythos. It will initially be single player, though I 
 
 Simulationist dungeon delving
 
-Just pre-1900 Cthulhu Mythos- and SCP-inspired top-down or FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. Eventually broken into a number of different stories with different player characters with an overarching plot about a millennialist cult operating in London and its surroundings.
+Just pre-1900 Cthulhu Mythos- and SCP-inspired FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. Eventually broken into a number of different stories with different player characters with an overarching plot about a millennialist cult operating in London and its surroundings.
 
 
 ### 2.2. GENRE
 
-Co-op or singleplayer 3D top-down or FPS stealth combat roguelite
+Co-op or singleplayer 3D FPS stealth combat roguelite
 
 
 ### 2.3. TARGET AUDIENCE
@@ -25,7 +25,7 @@ Roguelike gamers, topdown shooter gamers, stealth gamers, Souls gamers, masochis
 
 ### 2.4. CORE GAMEPLAY LOOP
 
-Top-down or FPS, enter the procedurally generated dungeon/mansion/graveyard/town/train/ship and explore, discover secrets. Sneak past foes, fight brutally and realistically when necessary. Fighting uses realistic melee tactics and skills. Long-guns of the 1890s such as the Winchester rifle and double-barreled shotguns will be common. Offhand items can be melee weapons, guns, throwables, lanterns, and more. Guns use a Receiver-style fiddliness and weightiness. All weapons suitably deadly with one- and two-shots common. Overall, rewards skill and leans towards showing that the player is not Rambo versus the unknown horrors.
+FPS, enter the procedurally generated dungeon/mansion/graveyard/town/train/ship and explore, discover secrets. Sneak past foes, fight brutally and realistically when necessary. Fighting uses realistic melee tactics and skills. Long-guns of the 1890s such as the Winchester rifle and double-barreled shotguns will be common. Offhand items can be melee weapons, guns, throwables, lanterns, and more. Guns use a Receiver-style fiddliness and weightiness. All weapons suitably deadly with one- and two-shots common. Overall, rewards skill and leans towards showing that the player is not Rambo versus the unknown horrors.
 
 Things that lurk can hear noise the player makes, and see spill-over from the player's light-source. They will flank or lay in ambush and run to gather reinforcements. Different factions will move through the level with their own objectives and reactions to other factions.
 
