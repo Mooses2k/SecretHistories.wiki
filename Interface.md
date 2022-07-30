@@ -74,7 +74,7 @@ Off-hand
 
 Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if empty, in first free slot
-* Z - zap a spell? (spoiler territory) - scrolls live here too, not in an inventory slot
+* Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) - scrolls live here too, not in an inventory slot
 * X - change selected spell?
 * X and V are good for Stop and Go hand signals, too, optionally
 * Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
