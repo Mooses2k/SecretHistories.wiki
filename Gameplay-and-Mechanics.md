@@ -6,43 +6,19 @@ _Apologies for the note-taking, stream-of-consciousness, messy style of this_
 
 ### 3.1.1. GAMEPLAY PROGRESSION
 
-Starting with tutorial, adding complexity as the game progresses. Teach melee first, then basic offhand item use, then simple gun, then more complicated guns, more complicated offhand use. Feats add options too. It’s possible and okay to fail or even leave many missions and this results in changes to the overarching story
+Starting with tutorial, adding complexity as the game progresses. Teach basic movement and interaction first, then melee, then basic offhand item use, then firearms, more complicated offhand use. 
+
+Feats add options too. Feats are gained when finding a safe room or perhaps when finding specific, rare objects?
 
 CARRYOVER OF STUFF AFTER PLAYER DEATH
-and carry-over after death stuff shouldn't be necessary to win
+main carryover is world knowledge and player skill
 should be cosmetic or change the game in an interesting way but not be 'unlock to win'
 Binding of Issac okay, FTL okay, Rogue Legacy and Dead Cells not okay in this respect
-
-contrary opinion:
-    "It’s a fairly simple concept. When you die in a roguelite game, you take something with you into the next run. That might be experience points that make you stronger, unlocking new items to find in the dungeon, cards to add to your deck, or any other type of upgrade. Though you will still restart the game every time you die, you never truly restart from zero. In a roguelike game, on the other hand, you take nothing with you when you die. There is no progression between each run. Every time you restart, you’re restarting from absolute zero.
-Over the years, roguelites have become a lot more popular than roguelikes, and for good reason. Both types of games are quite punishing thanks to permadeath, but roguelites offer players tangible rewards for playing. When you fail in a roguelite, you will almost always still earn something that makes you feel stronger, safer, or more capable in the next run. Many roguelites provide upgrades that help you progress further in the game than you ever could have at the start. Hades was so well-received in part because you become more powerful the longer you play it. The levels and bosses become more challenging as you progress through the game, but in a way, the game becomes easier as you unlock more upgrades."
 
 
 ### 3.1.2. MISSION/CHALLENGE STRUCTURE
 
-Increasing difficulty, unlocking story, twisting understanding of motives of factions. Mixing different mission types to keep it fresh. Typically starting off slow-burn, but surprising sometimes, including having violence unexpectedly occur during a ‘vignette’ section, or apparent combat missions keep player in dread while no battle transpires.
-
-Expedition planning (if fail, people die, you have worse random encounters to get food, get ailments)
-Meet different people shops, antiquarians as vignettes
-the general store and the Specific Store
-maybe have buyable gear beforehand to make it like an expedition
-
-On expedition there can be events and do the dotted line across map. Little cottage or cave or abandoned church or bridge or ford,
-
-Special mechanic each expedition? (or some expeditions?)
-* Sanity (when the dark)
-* Heat/Cold
-* Lumes (for long times underground, maybe paired with sanity)
-* Ailments (malaria, turning to stone, mutation/corruption, zombification, blood loss, air running out, etc)
-* train speed/location?
-* Ship sinking?
-* Cargo lost/people lost?
-* Bomb fuse countdown
-
-1 player chosen at random as traitor rarely during coop play if 4 players on some missions
-
-OSR style random rolls as level progresses for random encounters as player takes time on the level?
-Fill level and determine room with OSR
+The game takes place in five Acts, with gradually increasing skill being required. Firstly, basic skills are learned and the requirements to complete the first Act are fairly straightforward. Act II unlocks most of the rest of the game. Act III and IV build are similar to Act II except each adds additional challenges. Act V is a timed challenge section with a boss arena.
 
 
 ### 3.1.3. PUZZLE STRUCTURE
@@ -50,23 +26,7 @@ Fill level and determine room with OSR
 Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys and tools for gating player is okay. 
 
 IDENTIFICATION OF UNKNOWN ITEMS
-I enjoy the identification minigame, unknown items, potions, strange artifacts
-have names for guns based on who is player character
-common names for common men, exact names for pedants, e.g. “buffalo gun” or “Sharps fifty cal”
-potion of confusion should randomize inventory keys and reload controls
-
-Someone online says that Rogue’s original ID minigame was best-tuned example
-
-Types of loot: books, coins, jewelry and gems, antiquities, statuettes randomly gen,.
-Ammo and guns often dropped from human enemies, but don't put loot where it doesn't make sense.
-
-How to do scrolls? Collaborator-only spoiler section.
-
-Potions can be food too or plants or mushrooms, creature parts, etc. Can be a bit monster bounty hunter like Hunt in this respect. Dispel or banish can sometimes be used.
-
-Changing clothing while on expedition seems silly but Infra Arcana does it well with vests, etc
-
-Keep an IDed list and a types of loots/treasure, standard roguelike
+have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
 TRAPS
 Some traps including spike pits and chutes to lower levels. How to make these interesting and fair instead of annoying? Can certainly affect enemies as well and the smart player uses them to their advantage. Some intelligent enemies would know about them (as they may have set them).
@@ -74,8 +34,6 @@ Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and 
 Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
 ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
 Blasting charges and other explosives can cause cavein.
-
-
 
 
 ### 3.1.4. OBJECTIVES
@@ -164,45 +122,13 @@ Would be nice: simulation like Noita of fire spreading, mainly; water too
 ### 3.2.2. MOVEMENT IN THE GAME
 
 Relatively slow for tension and stealth, maybe speeding up automatically in combat. Sprint possible.
-Jump maybe not needed right away. Mantling etc later too if needed.
-Crouch eventually for cover gun combat.
+Jump and mantling.
+Crouch for cover and stealth.
 
 
 ### 3.2.3. OBJECTS
 
-(dirty stream-of-consciousness section, sorry)
-
-INVENTORY IDEAS – NOT SET IN STONE – SEE CONTROLS FOR MORE INFO ON LIKELY SYSTEM (1-2 long weapons, 3-0 small items; can have one thing in each hand, can’t reload if an item is in offhand; can’t shoot a longgun accurately with something in offhand; also, can hold a heavy/drop weapon (no inventory number), dropped automatically if any other item taken into any hand (spear, Maxim gun :) etc ))
-
-* Minecraft/Fortnite bar, DCSS - not enough realism for weight/volume
-* Hunt/GTFO: primary x2 or primary, secondary, sidearm, tool, consumable x?
-* CDDA too overkill, Diablo too overkill
-* polearms and large weapons must be dropped, never holstered/strapped
-* so?: oversized (drop) weapon, 2x primary, 4-7x sidearms/tools/consumables?
-
-How to allow two-handing offhand items? If not holding drop weapon (heavy weapon) or longgun, take offhand in both hands with number key. Allows fast bomb prep and throw, some items require two hands like medkit.
-How to allow storing long guns? Can store two on straps but each one slows you down on draw and offhand actions? Can't roll with a longgun strapped.
-Can only roll forwards, just strafe dodge other directions. (means player must point cursor on screen to dodgeroll from topdown which is is not typical)
-is a full ax or a longsword considered a 'longgun'?
-MAYBE NO DODGEROLLS CUZ THEYRE BULLSHIT?
-    
-1 and 2 are for longguns. 3 through 0 (-, =, backspace too?) for holsters, sheaths, pockets, tools, consumables
-F1-F12? more inv?
-tilde for what? melee weapon? wizard mode? nothing?
-does make sense for toolbelt to be horizontal at bottom =/ (not always show, autohide)
-I mean, could use shift+1 through backspace for a total of 26 items but that's messy?
-could just do standard inv window and have five to 10 belt slots active (so bland)?
-
-Pressing the other long gun key will drop first if in combat is that annoying and have manual drop? 
-Hmm...maybe longpress holds it up to examine it? Gives stats etc. More natural than an inventory screen?
-Faster to draw another if drop first.
-Just say an adventurer has many loops, belts, bandoliers, holsters, sheathes, and pouches.
-Simple inventory is ten items plus drop item which doesn't need a number...that enough? Or anything else goes in a loot bag? Don't count things like matches, flint and steel, candle, ammo, and loot. Benefit of allowing more than ten items is having just ten means people will drop marginal stuff instead of trying to find interesting use for it? Benefit is lower barrier to entry (but this is not a casual game, it's for RL ppl), simpler, rooting around backpack not fun for everybody. Certain things like lantern fuel, medical, stakes, ammo, quest items, could all be tracked resources instead of item slots. 
-Drawback is carrying multiple lanterns for use as throwable firebombs wouldn't be as easy? things in inventory can be attacked (OSR style: attack all parts of the character sheet)
-
-Perhaps anything in the environment other than creatures and furniture can be considered an ‘item’ and picked up, for the purposes mainly of throwing for distraction or damage?
-
-
+See https://github.com/Mooses2k/SecretHistories/wiki/Interface
 
 
 ### 3.2.4. NON-COMBAT ACTIONS IN THE WORLD
@@ -210,12 +136,13 @@ Perhaps anything in the environment other than creatures and furniture can be co
 F held to grab enemy, furniture, door, anything that can be moved; maybe where on item you point is where you grab, allows grabbing low to shift tall furniture or grabbing high to topple it
 
 F tap to use an item in the world such as a door, a lever, a trap, pickup an item (should environment pieces be takeable? To throw as distractions or damage?)
-F tap also uses stairs or whatever to exit the dungeon level
 
-Enter to player chat but also talk with or at least initiate menu chat with NPCs. Can make more noise by putting ! At end, so it functions as making noise (like in IA) as well.
+Enter to player chat but also talk with or at least initiate menu chat with NPCs. Can make more noise by putting ! At end, so it functions as making noise (like in IA) as well. In the long term, speech-to-text, GPT-3 NPC cultist dialog, text-to-speech.
 
 
 ### 3.2.5. COMBAT
+
+(cleaning up this document, below is not clean)
 
 COMBAT MECHANICS
 plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
