@@ -85,6 +85,7 @@ Interface & misc
 * F11 - fullscreen / previous windowed mode toggle
 
 OPTIONAL FIREARM REALISM MODE:
+
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
 * R - remove spent shells/ejector rod
@@ -105,9 +106,9 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
 * E - enter new shells
 
+random ideas:
 
-
-have a roguelike pause button?
+maybe have a roguelike pause button?
 implement a timestop button for roguelike players
 * If so, then maybe also L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
 
