@@ -38,14 +38,15 @@ Graveyard file shows it too
 Movement
 * WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
-* C or LAlt - toggle crouch (later implemented, offer hold or toggle) or perhaps tap to crouch, holding goes to prone (can then be released and tapping or holding the key from prone will stand to a crouch)?
+* C or LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch)?
 * Space - jump/mantle
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield hotbar item in main hand or stow hotbar item, emptying main hand
 * Mousewheel - change hotbar item selected as above
-* T - throw if far, drop item on surface when mouse pointed close by (like Noita)
+* T - offhand throw if far, drop item on surface when mouse pointed close by (like Noita)
+* Middle-click - Main-hand throw if far, drop item on surface when mouse pointed close by (like Noita)
 * H for hands free? or simply holster main first, then offhand if that's all that's equipped
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
@@ -53,16 +54,15 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
-* Middle-click - Pommel-strike/hilt-strike (perhaps for torches this is 'throw', perhaps for everything main-hand)
-* LCtrl - kick (doors, Sparta, downed enemies stomp)
+* Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
+* LCtrl - kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (pommel/butt-strike/bayonet)
 
 Firearm (ready)
 * Left-click - fire
 * Right-click - aim (typically just more accurate and slows movement)
-* Middle-click - pistol-whip/butt-strike/bayonet (or maybe main-hand throw)
-* Mouse-thumb - pull back hammer (option for hammering to be automatic)
-* R - racks pump-shotty or cycles bolt on bolt-action (in optional advanced reloading realism mode)
-* Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional advanced reloading realism mode)
+* Mouse-thumb - pull back hammer (in optional firearm realism mode)
+* R - racks pump-shotty or cycles bolt on bolt-action (in optional firearm realism mode)
+* Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
@@ -89,8 +89,8 @@ Off-hand
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes will duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through small items in inventory and sets the item to be in the off-hand
-* Q (held) - swap items between hands (or puts away current item, emptying hand?)
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (optional option in 'gun realism mode')
+* Q (held) - swap items between hands
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode)
 
 
 Interface & misc
