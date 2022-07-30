@@ -61,28 +61,8 @@ Firearm (ready)
 * Left-click - fire
 * Right-click - aim (typically just more accurate and slows movement)
 * Mouse-thumb - pull back hammer (in optional firearm realism mode)
-* R - racks pump-shotty or cycles bolt on bolt-action (in optional firearm realism mode)
+* R - reloads (or racks pump-shotty or cycles bolt on bolt-action in optional firearm realism mode)
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
-
-Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
-* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
-* R - remove spent shells/ejector rod
-* E - enter new shells (with speedloader if have) (feat to do two at a time)
-
-Stripper-clip Reloading (option for easy reloading with R)
-* R - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
-* E - set stripper-clip in grooves
-* Mouse-far-thumb (held) - when held, presses rounds from stripper-clip into magazine
-
-Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option for easy reloading with R)
-* Mouse-far-thumb – open/close loading cover
-* R - remove spent shell
-* E - enter new shell
-* Q? Q & F? F? V? - rotate cylinder
-
-Lever-action/Tube-magazine Reloading (option for easy reloading with R)
-* Mouse-far-thumb (held) - when held, gun is tilted into position
-* E - enter new shells
 
 Off-hand
 (disallow reloading gun while in left hand or automatically puts main hand item away and reloads?)
@@ -103,6 +83,29 @@ Interface & misc
 * J - journal, found documents, etc
 * Esc - menu (no pause unless local game?)
 * F11 - fullscreen / previous windowed mode toggle
+
+OPTIONAL FIREARM REALISM MODE:
+Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
+* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
+* R - remove spent shells/ejector rod
+* E - enter new shells (with speedloader if have) (feat to do two at a time)
+
+Stripper-clip Reloading (option for easy reloading with R)
+* R - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
+* E - set stripper-clip in grooves
+* Mouse-far-thumb (held) - when held, presses rounds from stripper-clip into magazine
+
+Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option for easy reloading with R)
+* Mouse-far-thumb – open/close loading cover
+* R - remove spent shell
+* E - enter new shell
+* Q? Q & F? F? V? - rotate cylinder
+
+Lever-action/Tube-magazine Reloading (option for easy reloading with R)
+* Mouse-far-thumb (held) - when held, gun is tilted into position
+* E - enter new shells
+
+
 
 have a roguelike pause button?
 implement a timestop button for roguelike players
