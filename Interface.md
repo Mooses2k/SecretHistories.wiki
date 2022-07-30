@@ -43,11 +43,11 @@ Movement
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-0 - wield hotbar item in main hand or stow hotbar item, emptying main hand
-* Mousewheel - change hotbar item selected as above
-* T - offhand throw if far, drop item on surface when mouse pointed close by (like Noita)
-* Middle-click - Main-hand throw if far, drop item on surface when mouse pointed close by (like Noita)
-* H for hands free? or simply holster main first, then offhand if that's all that's equipped
+* 1-0 - wield hotbar item in main hand or, if in hand, emptying numbered item from (main- or off-) hand
+* Mousewheel - change hotbar item selected in main-hand
+* T - offhand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
+* Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
+* H - holster offhand item
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
@@ -92,12 +92,12 @@ Off-hand
 * Q (held) - swap items between hands
 * V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode)
 
-
 Interface & misc
-* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground)
-* Z - zap a spell? (spoiler territory)
+* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if empty, in first free slot
+* Z - zap a spell? (spoiler territory) - scrolls live here too, not in an inventory slot
 * X - change selected spell?
 * X and V are good for Stop and Go hand signals, too, optionally
+* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
 * Enter - Text chat/chat with NPC/make noise
 * M - map
 * J - journal, found documents, etc
