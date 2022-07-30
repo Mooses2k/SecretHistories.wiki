@@ -23,7 +23,9 @@ Graveyard file shows it too
 
 (encumbering items slow player slightly for medium-sized (sword, longgun) item he has)
 
-(bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture, maybe Left-click moves left, Middle forward, Right right?) (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) (same inventory key pressed again stows item)
+(bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) 
+
+(same inventory key pressed again stows item)
 
 (if player tries to pick up item while hands full, item picked up replaces item in offhand if possible (item is one-handed) and if no light-source is active in offhand, otherwise replaces item in main hand. This will auto-drop a bulky item if that's what's in hands at the time.)
 
