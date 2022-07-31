@@ -91,7 +91,7 @@ Interface & misc
 * M - chalk
 * M (held) - map
 * J - journal, found documents, etc
-* Esc - menu (no pause unless local game?)
+* Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * F11 - fullscreen / previous windowed mode toggle
 
 OPTIONAL FIREARM REALISM MODE:
