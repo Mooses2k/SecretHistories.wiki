@@ -10,6 +10,8 @@ Starting with tutorial, adding complexity as the game progresses. Teach basic mo
 
 Feats add options too. Feats are gained when finding a safe room or perhaps when finding specific, rare objects?
 
+Ammo should be kept minimal to keep survival horror feel. Player should never be OP.
+
 CARRYOVER OF STUFF AFTER PLAYER DEATH
 main carryover is world knowledge and player skill
 should be cosmetic or change the game in an interesting way but not be 'unlock to win'
@@ -33,7 +35,7 @@ Some traps including spike pits and chutes to lower levels. How to make these in
 Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and flood traps. If you know where they are, you can trigger them from a distance by tossing an item onto their pressure plates."
 Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
 ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
-Blasting charges and other explosives can cause cavein.
+Blasting charges and other explosives can cause cave-in.
 
 
 ### 3.1.4. OBJECTIVES
@@ -77,12 +79,12 @@ classic OSR D&D lessons:
 * take care negotiating with dubious NPCs
 * puzzle-solve
 * Locked doors always take time to force open unless by explosives
-    stuck doors, if not strong enough, eliminates surprise cuz it takes time, otherwise forces open
-* listening at doors, when touching door, sound on other side is louder
+    stuck doors, if you're not strong enough, eliminates surprise cuz it takes time, otherwise forces open
+* listening at doors, when touching door, sound on other side is heard louder
 * enemies won’t break down locked or spiked doors unless chasing player
-* tactics are, if you know monsters are coming around corner, snuff out lights to get the drop on them
+* tactic of, if you know monsters are coming around corner, snuff out lights to get the drop on them
 * creatures keep track of whether they know a trap exists; traps can be used against creatures unaware
-* half chance that dropping treasure or food as appropriate will cause them to pause to pick it up; also dropping obstacles is a thing, like caltrops
+* during chase, chance that dropping treasure or food as appropriate cause them to pause to pick it up; also dropping obstacles is a thing, like caltrops
 * award XP by spotting, exploration, treasure, instead of killing promotes different playstyle
 * spying opportunities – long distances, portcullises and bars, one-way mirror, speaking tubes,
 * Never take a risk.
@@ -142,7 +144,7 @@ Enter to player chat but also talk with or at least initiate menu chat with NPCs
 
 ### 3.2.5. COMBAT
 
-(cleaning up this document, below is not clean)
+(clean up this part)
 
 COMBAT MECHANICS
 plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
@@ -178,7 +180,7 @@ Cursor right over top of enemy is more likely to be crit and damage is better cl
 Two light rounds or one heavy round to center-mass stops a non-frenzied target;
 four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot
 
-lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, that just always has a negative counter on it, so without any further action, character will die, but more damage will speed it up
+lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, but character is slowed but still able to react somewhat - but without any further action, character will die, more damage speeds it up
 
 Intelligent enemies
 * survival instinct
@@ -196,7 +198,7 @@ armored foes are largely immune to cutting
 
 For undead, big guns may not terminate them, but they'll knock em down
 
-Ghosts...? must find special method or run away or potion of bravery or avenge or put them to rest somehow?
+Ghosts...? must find special method or run away or find way to put them to rest somehow?
 
 Mindless enemy should be able to walk onto point of spear (for a bit less damage)? :)
 
@@ -208,7 +210,7 @@ Invisible enemies are bullshit shenanigans sometimes, so be careful with player 
 Fewer but better enemies is a good trope ala Monstrum
 
 Should be able to kick over braziers like in IA.
-Can knock enemies down with grab or kick or doorslam or just a big hit then kick or melee can finish, but sometimes it'll swipe at you
+Can knock enemies down with grab or kick or doorslam or just a big hit then kick or melee can finish, but sometimes it'll swipe at you from the ground, stand on their head side to minimize that
 
 What should be the effect of wounds and ailments? Slow? Low luck max? Noise? Visible blood trail? Blurring vision, fading vision? Shaky aim? Occasionally fall over? Ocassional vomiting.  
 
@@ -216,11 +218,7 @@ Promote consumable use for interestingness
 
 Breach and clear tactics like Hotline Miami and Swat 4.
 
-Falls are grazing, lethal, or critical depending on height
-
-Flint and steel and matches take 1-3 tries to light offhand bomb?, weighted towards fewer? Just to keep uncertainty
-
-Critical hit acts are two lethals?
+Falls are grazing, lethal, or critical depending on height? Critical hit acts are two lethals?
 
 One second invulnerability after player is damaged?
 
@@ -228,7 +226,7 @@ Difficulty is number of enemies, alarm rate, frequency of out of depth creatures
 
 Wounds, ailments, and other assorted nastiness
 
-Make Spacebar more of a juke or lunge? situational circle step if a thrust, sidestep or juke if a cut
+Make Spacebar more of a juke or lunge?
 
 Player should be able to hold a lantern/torch in offhand while holding longgun? Can fire less accurately but can’t reload with lantern/torch in that hand? Dunno about this – realism versus fun issue – will have to test
 
@@ -242,6 +240,8 @@ tk
 
 ### 3.2.7. AUDIO & STEALTH
 
+(clean up this part)
+
 EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
 
 LIGHT/VISIBILITY
@@ -252,6 +252,7 @@ Some enemies carry light sources if they need them?
 * candleabra
 * torch
 * lantern
+* bio-luminescence
 * burning wick on their head? :)
 
 enemies should be able to see light sources of player, hear sounds - respond like Thief
@@ -291,15 +292,11 @@ The darkness is a character. It only wants
 one thing.
 The dark hates you.
 
-
 The different kinds of darkness (VotE)
 actually visible darkness like some games
 https://docs.google.com/document/d/e/2PACX-1vRyFxem6pxh07mu-rXQ0N5i73cgBz-IMRMlfz3Put9tOzYqSMfoBwRLTg6XQiuF2oFuuxUkzjfEiVzx/pub
 
-
-dropping a torch reduces its potential
-throwing a lightsource into the center of the room should be a resource-using but safer option
-hitting someone with it as well, reduces
+dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces
 
 torch estimate:
 2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
@@ -314,7 +311,6 @@ lighting environmental light sources as gameplay thing
     have to push forward and explore into darkness to get to points you can light, but more exposed
     can throw ahead torches etc at the risk of alerting enemies and burning them down faster
 
-
 “Sidebar: Shouldn't More Light Lead to More Encounters?
 I can see the logic in that line of reasoning.
 However, I'm not approaching this from a simulationist angle.  The Underworld is a mythic place.  It is a nest of dreams and darkness, and even the smallest basement is an extension of its will.  Light is a speartip that holds the Darkness at bay.
@@ -322,16 +318,13 @@ And this reinforces the type of tension that I want to create.  I want players 
 If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either.
 https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
 
-
 Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
 Occasional dungeon breeze can blow out open candle
 Protected by lantern
 
-
 Longer the candle, the more breaks off if dropped
 Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, short lifespan
     is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting environmental candles where you explore
-
 
 LIGHT SOURCES FOUND IN WORLD:
 match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
@@ -363,6 +356,8 @@ Have feelings for levels like some roguelikes
 
 ### 3.2.8. LOSING & ADVANCEMENT
 
+(clean up this part)
+
 Losing is fun. You knew that, right?
 
 Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You  get little experience for killing enemies...or maybe only in special circumstances?
@@ -383,7 +378,7 @@ FEATS
 * martial styles - Wing Chun, Eskrima, military saber, etc
 * fanning - if offhand free, can fire pistols faster
 * levering
-* parry/reposte automatically
+* parry/riposte automatically
 * stuff from Infra, DnD
 * try to avoid pure damage increase, make it more interesting
 * Pick up and throw snakes as feat lol
@@ -410,15 +405,16 @@ what other forms of advancement?
 
 ### 3.3. GAME OPTIONS
 
-DIFFICULTY MODES
-story mode/tourist difficult too
-easy – may restart mission if so choose upon death...or maybe not...maybe one reward is how story plays out different if you begin surviving and doing well; ask after death, is this how it went down or are you telling a tall tale?
-roguelike - permadeath per mission, with overall results and history changing based on success/failures
-bad dude/nightmare/NG+ - tougher everything or custom game
-options - don't judge, allow toggle easier reloading and no hammering/levering (can be annoying for ppl)
-
-have options to minimize horror aspects of game? Maybe remove some enemies and offer more handholding with journal? Bright darkness? permadeath toggle?
-claustrophobia? high-ceiling mode or no ceilings (grey above)
+DIFFICULTY MODES as a series of toggles:
+* no permadeath
+* save anywhere
+* advanced, Receiver-style firearms/reloading
+* reduced horror elements
+* reduced claustrophobia
+* no spiders
+* no snakes
+* bright darkness
+* more handholding with journal
 
 
 ### 3.4. REPLAYING AND SAVING
@@ -427,11 +423,10 @@ Replayability comes from:
 * different character builds
 * different outcomes in story based on success or failure of missions
 * almost all levels are randomly generated
-
-Should be able to save and restore game ideally at any point, or at least after each dungeon level or worst case, each mission.
+* each Act adds additional challenge requirements
 
 for save/load:
-only allow autosave on stairs down? (optional like permadeath)
+only allow autosave on stairs down or saferoom (optional, but recommended like permadeath, otherwise save anywhere)
 when reload, level down stairs is regenerated
     to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
         maybe have fewer items (and creatures?) on the level each time until becomes empty
