@@ -31,8 +31,6 @@ Graveyard file shows it too
 
 (don't be annoying and require free hand to snuff light-source)
 
-(holding R to reload shows other ammos in a radial menu and shows how many you have and lets you unload as well)
-
 (accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
 
 Movement
@@ -62,6 +60,7 @@ Firearm (ready)
 * Right-click - aim (typically just more accurate and slows movement)
 * Mouse-thumb - pull back hammer (in optional firearm realism mode)
 * R - reloads (or racks pump-shotty or cycles bolt on bolt-action in optional firearm realism mode)
+* R (held) - shows other ammo types in a radial menu, shows how many you have, lets you unload as well
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
 
 Off-hand
