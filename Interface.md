@@ -87,9 +87,10 @@ G - for last gesture
 
 Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if empty, in first free slot
-* Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) - scrolls live here too, not in an inventory slot
-* X - change selected spell?
-* M - map
+* Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
+* Z (held) - select spell/scroll?
+* M - chalk
+* M (held) - map
 * J - journal, found documents, etc
 * Esc - menu (no pause unless local game?)
 * F11 - fullscreen / previous windowed mode toggle
@@ -115,12 +116,6 @@ Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option fo
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
 * E - enter new shells
-
-random ideas:
-
-maybe have a roguelike pause button?
-implement a timestop button for roguelike players
-* If so, then maybe also L - point mouse at, hit L for look/display info about? (ignore normal ground/walls) (is this needed?)
 
 
 ### 5.4 HELP SYSTEM
