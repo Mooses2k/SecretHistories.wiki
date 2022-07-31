@@ -165,6 +165,9 @@ ways to deal with unlikihood of one-man army? Devil's own luck such that it's mo
 * Jade
 * Dreamcatcher
 
+Gunshots are grazing as long as have luck. 
+Luck = plot armor?
+
 Player outclasses almost all opponents, but enemy numbers and their sneakiness can overwhelm. Opponents in multitudes, with traps, and ranged, and magic are especially bad.
 
 How will armor work? Stops or reduces grazes while present? Stops one or more lethal then breaks? In general, Player can't be crit except in extraordinary circumstances?
