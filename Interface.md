@@ -75,12 +75,12 @@ Off-hand
 Communication:
 * Enter - Text chat/chat with NPC/make noise (pointing at ally, Enter "You are X" to name them; To have just one ally do something, Enter "name" enter, then X or V; Also, just accepts one word commands, Stop, Ambush, Patrol, Go, Go fast / Sprint, Follow / Follow me / With me)
 * X and V are good for Stop and Go hand signals, too, optionally
- ** X - stop
- ** X (twice) - stop and setup ambush nearby expecting from pointed direction
- ** X (held) - draw patrol path
- ** V - go stealthily there, pointing at enemy, is sneak kill if undetected, kill if detected
- ** V (twice) - go dynamically there, pointing at enemy is kill
- ** V (held) - follow me
+* * X - stop
+* * X (twice) - stop and setup ambush nearby expecting from pointed direction
+* * X (held) - draw patrol path
+* * V - go stealthily there, pointing at enemy, is sneak kill if undetected, kill if detected
+* * V (twice) - go dynamically there, pointing at enemy is kill
+* * V (held) - follow me
 G (held) - gestures menu, like smile, salute, flip the bird, DS stuff
 G - for last gesture
 * Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
