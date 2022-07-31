@@ -72,13 +72,23 @@ Off-hand
 * Q (held) - swap items between hands
 * V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode)
 
+Communication:
+* Enter - Text chat/chat with NPC/make noise (pointing at ally, Enter "You are X" to name them; To have just one ally do something, Enter "name" enter, then X or V; Also, just accepts one word commands, Stop, Ambush, Patrol, Go, Go fast / Sprint, Follow / Follow me / With me)
+* X and V are good for Stop and Go hand signals, too, optionally
+* * X - stop
+* * X (twice) - stop and setup ambush nearby expecting from pointed direction
+* * X (held) - draw patrol path
+* * V - go stealthily there, pointing at enemy, is sneak kill if undetected, kill if detected
+* * V (twice) - go dynamically there, pointing at enemy is kill
+* * V (held) - follow me
+G (held) - gestures menu, like smile, salute, flip the bird, DS stuff
+G - for last gesture
+* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
+
 Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if empty, in first free slot
 * Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) - scrolls live here too, not in an inventory slot
 * X - change selected spell?
-* X and V are good for Stop and Go hand signals, too, optionally
-* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
-* Enter - Text chat/chat with NPC/make noise
 * M - map
 * J - journal, found documents, etc
 * Esc - menu (no pause unless local game?)
