@@ -13,9 +13,9 @@ Feats add options too. Feats are gained when finding a safe room or perhaps when
 Ammo should be kept minimal to keep survival horror feel. Player should never be OP.
 
 CARRYOVER OF STUFF AFTER PLAYER DEATH
-main carryover is world knowledge and player skill
-should be cosmetic or change the game in an interesting way but not be 'unlock to win'
-Binding of Issac okay, FTL okay, Rogue Legacy and Dead Cells not okay in this respect
+* main carryover is world knowledge and player skill
+* should be cosmetic or change the game in an interesting way but not be 'unlock to win'
+* Binding of Issac okay, FTL okay, Rogue Legacy and Dead Cells not okay in this respect
 
 
 ### 3.1.2. MISSION/CHALLENGE STRUCTURE
@@ -31,11 +31,11 @@ IDENTIFICATION OF UNKNOWN ITEMS
 have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
 TRAPS
-Some traps including spike pits and chutes to lower levels. How to make these interesting and fair instead of annoying? Can certainly affect enemies as well and the smart player uses them to their advantage. Some intelligent enemies would know about them (as they may have set them).
-Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and flood traps. If you know where they are, you can trigger them from a distance by tossing an item onto their pressure plates."
-Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
-ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
-Blasting charges and other explosives can cause cave-in.
+* Some traps including spike pits and chutes to lower levels. How to make these interesting and fair instead of annoying? Can certainly affect enemies as well and the smart player uses them to their advantage. Some intelligent enemies would know about them (as they may have set them).
+* Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and flood traps. If you know where they are, you can trigger them from a distance by tossing an item onto their pressure plates."
+* Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
+* ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
+* Blasting charges and other explosives can cause cave-in.
 
 
 ### 3.1.4. OBJECTIVES
@@ -268,7 +268,7 @@ Most commonly a hand will be required to hold a lightsource. The two best vision
 
 enemies should be able to see light sources of player, hear sounds - respond like Thief
 
-matches, candle always available?
+matches always available? if so, how do you just light and hold one?
 
 Some enemies carry light sources if they need them?
 * candleabra
@@ -287,8 +287,7 @@ actually visible darkness like some games
 https://docs.google.com/document/d/e/2PACX-1vRyFxem6pxh07mu-rXQ0N5i73cgBz-IMRMlfz3Put9tOzYqSMfoBwRLTg6XQiuF2oFuuxUkzjfEiVzx/pub
 
 Common tactic could be to throw a torch into a room or at enemy before engaging? annoying/repetitive?
-
-dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces
+Dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces. Longer the candle, the more breaks off if dropped.
 
 torch estimate:
 * 2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
@@ -296,7 +295,6 @@ torch estimate:
 candelabra is 15’?
 * torch - medium quality (loosely wrapped naphtha or tallow or bee's wax dipped cloth) : 15-25 mins (5 or 10 even) - 30’
 * remember Lindybeige on torches
-
 * have ancient oil lamps present to light?
 * braziers too - 30’, oil or coals, can’t carry
 
@@ -310,29 +308,25 @@ https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
 Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
 Occasional dungeon breeze can blow out open candle. Protected by having a lantern.
 
-Longer the candle, the more breaks off if dropped.
-
 Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, short lifespan
     is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting 
 
 LIGHT SOURCES FOUND IN WORLD:
-match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
-Bio luminescent spores in caves and can get a lantern of them
-fireflies
-other VotE lamps
-magma
+*match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
+*Bio luminescent spores in caves and can get a lantern of them
+*fireflies
+*other VotE lamps
+*magma
 
 dark lanterns can hang from belt, but swing wildly
 
 dark makes things more dangerous with traps etc but better stealth?
 
-make noise/talk button (to also avoid having to walk up to people) (maybe hold use button to make noise? mouse over person and hit use?)
-noise markers as shaking question mark sprites, not totally accurate location?
-step on rubble and bones to make noise
+make noise/talk button (to also avoid having to walk up to people and press F) (alternatively, maybe mouse pointed at person and hit use?)
+
+stepping on rubble and bones makes noise; disturbing creatures with sounds like flock of ravens, etc like Hunt
 
 Brogue: "Your stealth range is affected by your armor, invisibility, the local light level, rings of stealth and whether you spent the previous turn resting.
-
-disturbing creatures with sounds like flock of ravens, etc like Hunt
 
 DOORS
 doors can be missing, broken, open, closed, stuck, locked
@@ -340,16 +334,14 @@ Move stuff to block doors, Stake doors
 Allow doors to open both ways? If not, stakes only work on one side. (Too nitty gritty?)
 Doors can be exploded or kicked open to damage and/or stun enemies like Dead Cells or Hotline Miami
 
-Have feelings for levels like some roguelikes
+Have feelings for levels like some roguelikes, voiced by player
 
 
 ### 3.2.8. LOSING & ADVANCEMENT
 
-(clean up this part)
-
 Losing is fun. You knew that, right?
 
-Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You  get little experience for killing enemies...or maybe only in special circumstances?
+Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You  get little experience for killing enemies...or maybe only in special circumstances like bosses?
 
 FEATS
 * uncanny luck - where chance that lethal damage doesn't use up a luck point)
@@ -366,7 +358,7 @@ FEATS
 * whispers from beyond (danger sense, Shivers, etc)
 * martial styles - Wing Chun, Eskrima, military saber, etc
 * fanning - if offhand free, can fire pistols faster
-* levering
+* rapid levering
 * parry/riposte automatically
 * stuff from Infra, DnD
 * try to avoid pure damage increase, make it more interesting
@@ -377,19 +369,19 @@ FEATS
 * CoCthulhu traits, inured to helplessness, violence 
 
 Branch rewards:
-Info
-Dark vision
-VotE lightsource
-Superior gun like dampened spike thrower
-Spells and potions
-Magic weapon
-Garbage, subverting expectations
-Person to save and talk to
+* Darkvision artifact
+* VotE lightsource
+* Superior gun like dampened spike thrower
+* Spells and potions
+* Magic weapon
+* Garbage, subverting expectations
+* Person to save and talk to
+* Pertinent, high-level, clarifying lore
 
-what other forms of advancement?
-    player skill
-    knowledge of story and objectives - progress deeper into what's really going on
-    gear including artifacts
+general other forms of advancement?
+* player skill
+* knowledge of story and objectives - progress deeper into what's really going on
+* gear including artifacts
 
 
 ### 3.3. GAME OPTIONS
@@ -415,12 +407,12 @@ Replayability comes from:
 * each Act adds additional challenge requirements
 
 for save/load:
-only allow autosave on stairs down or saferoom (optional, but recommended like permadeath, otherwise save anywhere)
-when reload, level down stairs is regenerated
-    to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
-        maybe have fewer items (and creatures?) on the level each time until becomes empty
-        maybe literally more scum each time, as a fourth-wall breaking easter egg
-        cursed if load three times
+* only allow autosave on stairs down or saferoom (optional, but recommended like permadeath, otherwise save anywhere)
+* when reload, level down stairs is regenerated
+* *   to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
+* *       maybe have fewer items (and creatures?) on the level each time until becomes empty
+* *       maybe literally more scum each time, as a fourth-wall breaking easter egg
+* *       cursed if load three times
 
 
 ### 3.5. CHEATS AND EASTER EGGS
