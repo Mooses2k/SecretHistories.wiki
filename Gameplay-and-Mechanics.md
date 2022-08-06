@@ -147,41 +147,33 @@ Enter to player chat but also talk with or at least initiate menu chat with NPCs
 (clean up this part)
 
 COMBAT MECHANICS
+
 plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
+
 drop and draw mechanic where can't use stuff if offhand is full; can't stow large/long items
+
 slow down characters when attacking so it's not so floaty, but not annoyingly locked-in like Souls
+
 pretty tight shotgun spreads except the sawed-off, just trail off damage quickly
 
-realistic ballistics are good, but
-only nod would be blood, gore, impact - be a little loose with these
+realistic ballistics are good, but only nod might be blood, gore, impact - be a little loose with these
 
-ways to deal with unlikihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? Some items to recover luck:
-* Lucky Strikes cigarettes
-* Devil's Own Luck brew
-* Vegan Rabbit's Foot
-* Four-leaf clover
-* Lucky penny
-* Ladybug
-* Jade
-* Dreamcatcher
+ways to deal with unlikelihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? 
 
 Gunshots are grazing as long as have luck. 
+
 Luck = plot armor?
 
 Player outclasses almost all opponents, but enemy numbers and their sneakiness can overwhelm. Opponents in multitudes, with traps, and ranged, and magic are especially bad.
 
 How will armor work? Stops or reduces grazes while present? Stops one or more lethal then breaks? In general, Player can't be crit except in extraordinary circumstances?
 
-How to deal with falls? Hang onto edge or reel back, probably. Uses a luck.
+How to deal with falls? Auto-turn and hang onto edge or reel back, probably. Maybe trap fails to spring? Uses a luck.
 
 Meaty hits, high feeling of physicality; fairly lethal combat, yet not too annoying traps
 
-Saber treatise from the 1800s (pg 6 shows lines of attack, with 7 being the thrust): https://swordfight.uk/wp-content/uploads/2018/01/ART-OF-DEFENCE-ON-FOOT-1824-Fourth-Edition.pdf
-
-Cursor right over top of enemy is more likely to be crit and damage is better closer to centerline the hit is; so stuff is grazing if not direct (especially against PC)
-
 Two light rounds or one heavy round to center-mass stops a non-frenzied target;
-four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot
+four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot no matter where hit (2-bore or shotgun all pellets hit)
 
 lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, but character is slowed but still able to react somewhat - but without any further action, character will die, more damage speeds it up
 
@@ -192,12 +184,11 @@ Intelligent enemies
 * runs at you when reloading
 * break morale
 
-For melee, distance matters: hit location will have different effects such as clashing swords, grazing (bleeding), disarm, dis-arm, or lethal
+For melee, stamina affects damage and distance matters: hit location will have different effects such as clashing swords, grazing (bleeding), disarm, dis-arm, or lethal
 
 Or maybe: one lethal versus non-frenzied, one to two versus frenzied, two to four versus reanimated corpses or perhaps animated corpses can only be grazed (cut off limbs) and crit
 
-Slashing doesn't work against armor, 
-armored foes are largely immune to cutting
+Slashing doesn't work against armor, armored foes are largely immune to cutting
 
 For undead, big guns may not terminate them, but they'll knock em down
 
@@ -205,33 +196,27 @@ Ghosts...? must find special method or run away or find way to put them to rest 
 
 Mindless enemy should be able to walk onto point of spear (for a bit less damage)? :)
 
-Interesting offhand and tricky combat stuff should be possible like throwing sand in the eyes
+Interesting off-hand and tricky combat stuff should be possible like throwing sand in the eyes
 
-Any invisible enemies will either have ambient sound like ghost or cackling little jenkins or a visible effect such as bloody hand or footprints on the ground or both
-Invisible enemies are bullshit shenanigans sometimes, so be careful with player fun here
+Any invisible enemies will either have ambient sound like ghost or cackling little jenkins or a visible effect such as bloody hand or footprints on the ground or both. Invisible enemies are bullshit shenanigans sometimes, so be careful with player fun here.
 
 Fewer but better enemies is a good trope ala Monstrum
 
 Should be able to kick over braziers like in IA.
-Can knock enemies down with grab or kick or doorslam or just a big hit then kick or melee can finish, but sometimes it'll swipe at you from the ground, stand on their head side to minimize that
 
-What should be the effect of wounds and ailments? Slow? Low luck max? Noise? Visible blood trail? Blurring vision, fading vision? Shaky aim? Occasionally fall over? Ocassional vomiting.  
+Can knock enemies down with grab or kick or door-slam or just a big hit then kick or melee can finish, but sometimes it'll swipe at you from the ground. Stand near their head side to minimize that.
+
+What should be the effect of wounds and ailments? Slow? Low luck max? Noise? Visible blood trail? Blurring vision, fading vision? Shaky aim? Occasionally fall over? Occasional vomiting.  
 
 Promote consumable use for interestingness
 
 Breach and clear tactics like Hotline Miami and Swat 4.
 
-Falls are grazing, lethal, or critical depending on height? Critical hit acts are two lethals?
+Falls are grazing, lethal, or critical depending on height? Critical hit acts are two lethals? Maybe don't have crits.
 
-One second invulnerability after player is damaged?
+One or 0.5 second invulnerability for player between luck loss?
 
-Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, no manual hammering/levering, easy reload, etc
-
-Wounds, ailments, and other assorted nastiness
-
-Make Spacebar more of a juke or lunge?
-
-Player should be able to hold a lantern/torch in offhand while holding longgun? Can fire less accurately but can’t reload with lantern/torch in that hand? Dunno about this – realism versus fun issue – will have to test
+Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, manual hammering/levering, easy reload, etc
 
 
 ### 3.2.6. ECONOMY – What is the economy of the game?
