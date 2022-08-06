@@ -144,8 +144,6 @@ Enter to player chat but also talk with or at least initiate menu chat with NPCs
 
 ### 3.2.5. COMBAT
 
-(clean up this part)
-
 COMBAT MECHANICS
 
 plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
@@ -221,9 +219,7 @@ Difficulty is number of enemies, alarm rate, frequency of out of depth creatures
 
 ### 3.2.6. ECONOMY – What is the economy of the game?
 
-(expedition planning side of things)
-
-tk
+(much later version maybe have expedition planning side of things, overmap, etc)
 
 
 ### 3.2.7. AUDIO & STEALTH
@@ -233,26 +229,6 @@ tk
 EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
 
 LIGHT/VISIBILITY
-don't allow hooking lantern to belt?
-Common practice to throw a torch into a room or at enemy before engaging? annoying/repetitive?
-matches, candle always available?
-Some enemies carry light sources if they need them?
-* candleabra
-* torch
-* lantern
-* bio-luminescence
-* burning wick on their head? :)
-
-enemies should be able to see light sources of player, hear sounds - respond like Thief
-
-gunshots should light environment and be a little smoky, not to mention loud and attention-grabbing.
-
-totally dark, no prelit crypts; it's BYOLightsource? but you should be able to place candles or light existing ones; throwable torches
-Not all missions in the total dark
-or dark sections like in Infra Arcana, but normally it's not totally black? Tiny light radius around self? Or insist on match, candle, torch, lantern?
-
-light can reflect in eyes of some creatures just outside light radius?
-Have light reflect off reflective surfaces at the higher distance...metal, mirrors, glass,...eyes
 
 Light is the primary resource.
 Never assume sight. Assume dark.
@@ -280,24 +256,49 @@ The darkness is a character. It only wants
 one thing.
 The dark hates you.
 
+lighting environmental light sources as gameplay thing
+    have to push forward and explore into darkness to get to points you can light, but more exposed
+    can throw ahead torches etc at the risk of alerting enemies and burning them down faster
+
+totally dark, no prelit crypts; it's BYOLightsource? but you should be able to place candles or light existing ones; throwable torches.
+
+Not all missions in the total dark, areas inhabited by sighted creatures like the cultists will have candles lit in some places like studies. Dark sections like in Infra Arcana don't really make sense for us. I think it's implied that there's candlelight in those normal areas of IA. So yeah, there can be subtle candle lighting in some rooms, and some hallways.
+
+Most commonly a hand will be required to hold a lightsource. The two best vision items in the game will not require a hand (clipped to belt or worn over eyes).
+
+enemies should be able to see light sources of player, hear sounds - respond like Thief
+
+matches, candle always available?
+
+Some enemies carry light sources if they need them?
+* candleabra
+* torch
+* lantern
+* bio-luminescence
+* burning wick on their head? :)
+
+gunshots should light environment and be a little smoky, not to mention loud and attention-grabbing.
+
+light can reflect in eyes of some creatures just outside light radius?
+Have light reflect off reflective surfaces at the higher distance...metal, mirrors, glass,...eyes
+
 The different kinds of darkness (VotE)
 actually visible darkness like some games
 https://docs.google.com/document/d/e/2PACX-1vRyFxem6pxh07mu-rXQ0N5i73cgBz-IMRMlfz3Put9tOzYqSMfoBwRLTg6XQiuF2oFuuxUkzjfEiVzx/pub
 
+Common tactic could be to throw a torch into a room or at enemy before engaging? annoying/repetitive?
+
 dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces
 
 torch estimate:
-2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
-10’ for candle (half is dim for all the above) - there’s loose candle and candle in holder
+* 2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
+* 10’ for candle (half is dim for all the above) - there’s loose candle and candle in holder
 candelabra is 15’?
-torch - medium quality (loosely wrapped naphtha or tallow or bee's wax dipped cloth) : 15-25 mins (5 or 10 even) - 30’
-remember Lindybeige on torches
-have ancient oil lamps present to light?
-braziers too - 30’, oil or coals, can’t carry
+* torch - medium quality (loosely wrapped naphtha or tallow or bee's wax dipped cloth) : 15-25 mins (5 or 10 even) - 30’
+* remember Lindybeige on torches
 
-lighting environmental light sources as gameplay thing
-    have to push forward and explore into darkness to get to points you can light, but more exposed
-    can throw ahead torches etc at the risk of alerting enemies and burning them down faster
+* have ancient oil lamps present to light?
+* braziers too - 30’, oil or coals, can’t carry
 
 “Sidebar: Shouldn't More Light Lead to More Encounters?
 I can see the logic in that line of reasoning.
@@ -307,12 +308,12 @@ If you follow the philosophy of less light = fewer encounters, then you're encou
 https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
 
 Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
-Occasional dungeon breeze can blow out open candle
-Protected by lantern
+Occasional dungeon breeze can blow out open candle. Protected by having a lantern.
 
-Longer the candle, the more breaks off if dropped
+Longer the candle, the more breaks off if dropped.
+
 Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, short lifespan
-    is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting environmental candles where you explore
+    is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting 
 
 LIGHT SOURCES FOUND IN WORLD:
 match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
