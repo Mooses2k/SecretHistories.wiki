@@ -68,7 +68,7 @@ classic OSR D&D lessons:
 * keep a map
 * carry chalk
 * scout ahead, Dmagic always
-* carry a 10’ pole “don’t stick your hands anywhere you wouldn’t stick your dick” (all your 10ft poles should have hooks on the end or its obviously your first time playing --Arnold Kemp)
+* carry a 10’ pole “don’t stick your hands anywhere you wouldn’t stick your dick” (all your 10ft poles should have hooks on the end or it's obviously your first time playing --Arnold K)
 * watch out for mimics
 * throw or push things/summons ahead of you to trigger traps (The Log/Summoned Rogue)
 * look up
@@ -81,8 +81,8 @@ classic OSR D&D lessons:
 * Locked doors always take time to force open unless by explosives
     stuck doors, if you're not strong enough, eliminates surprise cuz it takes time, otherwise forces open
 * listening at doors, when touching door, sound on other side is heard louder
-* enemies won’t break down locked or spiked doors unless chasing player
-* tactic of, if you know monsters are coming around corner, snuff out lights to get the drop on them
+* enemies won’t break down locked or spiked/stuck doors unless chasing player
+* if you know hostiles are coming around corner, consider snuffing out lights to get the drop on them
 * creatures keep track of whether they know a trap exists; traps can be used against creatures unaware
 * during chase, chance that dropping treasure or food as appropriate cause them to pause to pick it up; also dropping obstacles is a thing, like caltrops
 * award XP by spotting, exploration, treasure, instead of killing promotes different playstyle
