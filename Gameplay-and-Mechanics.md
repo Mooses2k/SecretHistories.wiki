@@ -364,9 +364,12 @@ FEATS
 * try to avoid pure damage increase, make it more interesting
 * Pick up and throw snakes as feat lol
 * chuck one hand bomb, maybe lighting from cigarette. Make that an optional. You can burn a Lucky Strike to slightly reduce stealth but have always light available. Or as a feat?
-* thunderous thighs - doors fly off hinges when kicked, can cause damage, knockdowns; stomps more likely to kill
+* muleborn / leg day - more likely to break doors on first kick, more kick damage to enemies; stomps more likely to kill
+* (upgradable to) thunderous thighs - doors fly off hinges when kicked, can cause damage, knockdowns
 * grappler - moves people more when grabbing
 * CoCthulhu traits, inured to helplessness, violence 
+* more likely to learn spell from scroll upon cast
+* sane / in control - lower shock buildup
 
 Branch rewards:
 * Darkvision artifact
