@@ -33,6 +33,9 @@ Graveyard file shows it too
 
 (accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
 
+(Have metric and imperial choice in menu, settings option to disable PC self-talk)
+
+
 Movement
 * WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
