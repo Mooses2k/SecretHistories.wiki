@@ -315,11 +315,11 @@ Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, sho
     is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting 
 
 LIGHT SOURCES FOUND IN WORLD:
-*match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
-*Bio luminescent spores in caves and can get a lantern of them
-*fireflies
-*other VotE lamps
-*magma
+* match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
+* Bio luminescent spores in caves and can get a lantern of them
+* fireflies
+* other VotE lamps
+* magma
 
 dark lanterns can hang from belt, but swing wildly
 
