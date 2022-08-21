@@ -27,6 +27,9 @@ The game takes place in five Acts, with gradually increasing skill being require
 
 Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys and tools for gating player is okay. 
 
+Provide diverse tools and player should have to make-do with less than the best
+most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
+
 IDENTIFICATION OF UNKNOWN ITEMS
 have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
