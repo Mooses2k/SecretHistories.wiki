@@ -14,96 +14,131 @@ With good textures, low poly doesn't look low poly at all.
 Parallax occlusion and normal mapping work wonders, along with good lightmapping.
 
 
-FIREARMS from the period
 
-* S&W Model 1 revolver
-* S&W Model 10
-* Colt Frontier revolver
-* Sharps rifle
-* Colt Model 1878 Coach Gun
-* Colt Peacemaker, Colt M1892
-* Nagant M1985
-* Mosin-Nagant
-* .577/450 Martini–Henry
-* Lee-Metford
-* Lee-Enfield
-* Lebel 1886 or M93
-* Henry Repeating RIfle
-* LeMat Revolver
-* Maxim gun
-* Borchardt C93
-* Mauser C96
-* Luger Modell 1900 Parabellum
-* Colt Model 1900
-* Winchester 1887 shotgun
-* Winchester 1892 in .44 Win
-* Winchester 1894 in .30-30
-* Browning early pump-actions & Auto-5 (1898)
-* Gehewr (Mauser) 98
-* Colt M1892
-* Spencer pump-action
-* Holland & Holland double-rifle in .450
-* Webley & Scott No. 1 Mk. III flare pistol
+.455 Webley Mk I [11.55×21.7mmR]: Introduced in 1891. 265 grain (17.2 g) solid lead round-nosed bullet propelled by black powder. All subsequent .455 designs used cordite propellant. In 1894 some Mark I cartridges were loaded with cordite (identified by a case cannelure and "C" headstamp) but it was found combustion was more efficient in a shorter case.
 
 
-MELEE WEAPONS/SHIELDS
+Guns:
+Sawed-off double-barrel shotgun
+Double-barrel shotgun
+Martini-Henry in .577/450
+this ridiculous thing in .577/450: https://www.youtube.com/watch?v=zTvxFNRLbiw
 
-(+ means start with these, rest can be bloat)
+Melee:
+Hunting/kitchen knife - might be in the existing props pack
+1845 Infantry Officer Sword - Wrothtyr made it
+Rock (size of a brick) - make a few using the same texture
+Mace - https://sketchfab.com/3d-models/mace-05beae26a9bb46dea8dd888e54b0b74a
+Hatchet - https://sketchfab.com/3d-models/hatchet-7ab71edf94904d6ca08be972ae062c5a
+Pitchfork (bulky item) - https://sketchfab.com/3d-models/pitchfork-24e08392fa484f9b8de902982eded814
+Halberd (bulky item) - https://sketchfab.com/3d-models/halberd-134f4b47e6a54bce923cce9d6c192c29
 
-* +unarmed (Hong Kong style (Wing Chun), Karate, Judo, western boxing)
-* rock
-* sharp rock
-* stick
-* plank
-* club
-* +hammer & stakes (1 inv slot, when stakes empty, hammer still usable for melee)
-* pipe
-* metal bar
-* sharpened bar
-* cudgel/singlestick
-* loaded stick
-* quarterstaff
-* +knife - many types: shiv, boat, hunting, dagger, kris, kukri
-* +machete
-* hatchet
-* +axe
-* poleaxe
-* rapier
-* langmesser
-* cutlass
-* szabla
-* infantry saber
-* +cavalry saber
-* falchion
-* arming sword
-* longsword
-* two-handed sword
-* shovel
-* +pitchfork
-* shortspear
-* halberd/glaive
-* longpole (very long, should get stuck like everywhere)
-* longspear/pike (very long, should get stuck like everywhere)
-* shields - wrapped cloth around arm, barrel lid, buckler, +small shield, tower shield/sputum
+* Martini-Henry obrez in same cartridge
+    shortened, maybe call it a Vodka Martini as an obrez joke? Or a dirty martini or Martini with a twist
 
-THROWN & MISC WEAPONS
-* dynamite
-* dynamite bundle
-* grenade
-* fire bomb
-* smoke bomb
-* poison gas
-* acid
-* rocks
-* entangling/concertina wire
-* throwing knife
-* dart?
-* bola
-* shortbow
-* boomerang
-* atlatl
-* javelin
-* metsubushi
+everything here:
+https://soi.itch.io/medieval-interior-asset-pack
++
+overcoat (1 armor)
+.cultist robes (0 armor)
+.padded jack (2 armor)
+cuirass (3 armor)
++Club/cudgel (improvised weapon that can be broken from furniture procedurally)
++pointy stick (improvised weapon that can be broken from furniture procedurally)
+small hammer (tiny item, used with spikes)
+.mace
+crowbar
+sledgehammer
+pickaxe
+knife
+dagger
+.1892 or 1895 Infantry Sword or Navy Officer's Sword or 1845 "Wilkinson" sword (https://sketchfab.com/3d-models/highland-officers-sword-f957820ce0c645f5a36d0e89350964ef)
++broom (effective versus things on the floor like caltrops, ball bearings)
++staff
+.pitchfork
+wood axe
+.Webley Mk IV revolver & ammo
+.double-barrel shotgun & ammo
+.sawed-off shotgun & ammo
++pump shotgun
+.Martini-Henry & ammo
+.Martini-Henry obrez & ammo
+.Lee-Metford rifle
++two-bore (elephant gun)
+bronze four-spring spike-thrower
+loose candle
+.candle in hand holder
+candelabra (shown in link but not listed)
+torch (not sure if present in pack)
+velum candle lantern
+bullseye candle lantern (dark lantern)
+oil/kerosene lantern
+oil/kerosene bullseye lantern (Crescent Lamp)
+map/compass/thermometer & chalk (special equippable, hold M to bring up)
+medical supplies (equippable, stack)
++rope (stack is length)
+twine? (tiny item)
+block and double tackle (getting complicated here)
+grappling hook
+10 foot pole (occasionally with a hook on the end :) )
+net
++railroad spike
++piton (later, when have ropes)
+dynamite
+cannonball grenade
+firebomb (molotov)
++pot of Greek fire with caltrops inside
++clay pot full of snakes
++caltrops
+bag of ball bearings
+manacles
+bell
+hand mirror
+waterskin/air bladder
+alchemical glue
+alchemical coolant
+alchemical lubricant
+universal solvent
+magnet
+spyglass
+padlock
+key (tiny item)
+skeleton key (instead of thieves tools, the more skeleton keys you have, higher unlock chance?) (tiny item)
+rock & coal
+bundle of supplies
+various foods
+bottle (all bottles/potions are stackable)
+bottle of water
+bottle of wine
+bottle of whiskey (Potion of Liquid Courage)
+bottle of blood
+bottle of kerosene
+pouch of x (sand/bone dust/etc)
+smoking pipe (shows air flow directions to detect secret doors etc)
+bucket
+sack
+bedroll
+boards
+nails
+chair
+
+GRAB AND DRAG BUT NOT EQUIPABLE:
+everything from: https://soi.itch.io/medieval-interior-asset-pack
++
+sarcophagus lid
+metal chest
+lever
+brazier on tripod
+floor-standing candelabra
+altar
+chains hanging from ceiling
+sheets and tapestries hanging, obscuring vision
+crate, small and large
+bin, small and large
+bed
+campfire
++ladder
++raft/rowboat & paddle
 
 MISC INVENTORY AND OTHER STUFF FROM THE ERA
 * matches (or unlimited?)
@@ -113,9 +148,8 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 * Infra Arcana other items
 * Casimir Zeglen silk bullet-resistant vest & late metal cuirasses & 'improvised lobster armor'
 * https://smallwarsjournal.com/jrnl/art/the-history-of-body-armor-from-medieval-times-to-today
-* Japanese ninja eggs filled with pepper and glass etc (metsubushi)
 
-strange devices – spoiler territory
+strange devices (spoiler territory)
 
 rope and grapple
 other OSR stuff?
