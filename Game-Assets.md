@@ -14,9 +14,9 @@ With good textures, low poly doesn't look low poly at all.
 Parallax occlusion and normal mapping work wonders, along with good lightmapping.
 
 
-
 .455 Webley Mk I [11.55×21.7mmR]: Introduced in 1891. 265 grain (17.2 g) solid lead round-nosed bullet propelled by black powder. All subsequent .455 designs used cordite propellant. In 1894 some Mark I cartridges were loaded with cordite (identified by a case cannelure and "C" headstamp) but it was found combustion was more efficient in a shorter case.
 
+In 1890 the UK gunmakers of Purdey developed their first effective single trigger for a double barrel shotgun.
 
 Guns:
 Sawed-off double-barrel shotgun
