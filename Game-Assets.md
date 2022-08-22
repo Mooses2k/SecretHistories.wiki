@@ -154,7 +154,7 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 * rope and grapple
 * other OSR stuff?
 
-Incredibly rare item or boon which grants unlimited luck for short period
+* Incredibly rare item or boon which grants unlimited luck for short period
 
 
 ### 8.2. ANIMATIONS
@@ -217,31 +217,33 @@ for reverse engineering?
 Make extensive use of modular kits, using free assets where possible
 
 modular design:
-    Wall module
-    Pillar
-    Cornice
-    Trim module
-    Floor module
-    Ceiling module
+* Wall module
+* Pillar
+* Cornice
+* Trim module
+* Floor module
+* Ceiling module
 
+1.5m (5ft) and 3m (10ft prefab) standard for D&D compatibility and tight spaces
 
-1.5m (5ft) and 3m (10ft prefab) standard for D&D compatability and tight spaces
 3m tall standard (5m for church?), then ceiling pieces (which can be under/at/over 3m height)
-each wall segment should be 0.15m (1ft = 0.3048m / half for each side)
-floor tiles should never rise above 0, collision should be at 0
 
-common prefab sizes:
-10'x10' closet, bedroom
-10'x20' crypt/tomb/vault
-20'x30' room
-30'x30' room
+Each wall segment should be 0.15m (1ft = 0.3048m / half for each side)
 
-player about 1.8m tall x 0.5m wide?
+Floor tiles should never rise above 0, collision should be at 0
 
+In the dungeon, floors will be 1.5m tall and it blocks of either 1.5m square or 3m square. This leaves 3m of space from floor to ceiling.
+
+Common prefab sizes:
+* 10'x10' closet, bedroom
+* 10'x20' crypt/tomb/vault
+* 20'x30' room
+* 30'x30' room
+
+player about 1.8m tall x 0.3m or 0.5m wide?
 
 45* maximum slope traversable
-Skyrim team recommends 2 character widths as minimum horizontal space
-
+* Skyrim team recommends 2 character widths as minimum horizontal space
 
 mood board and palette choices for each level?
     www.pictaculous.com
