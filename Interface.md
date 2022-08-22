@@ -2,6 +2,10 @@
 
 ### 5.1. VISUAL SYSTEM
 
+
+HUD diagetic
+* how you're moving, bloody, dripping blood, shivering, heavy breathing, etc
+
 minimum of UI (avoid bars, numbers, etc)
 * two small rings around base of player for luck (only shown upon inventory interaction or main menu press, or when losing one
 * heavy breathing for stamina?
@@ -25,30 +29,24 @@ Graveyard file shows it too
 
 (bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) 
 
-(same inventory key pressed again stows item)
-
-(if player tries to pick up item while hands full, item picked up replaces item in offhand if possible (item is one-handed) and if no light-source is active in offhand, otherwise replaces item in main hand. This will auto-drop a bulky item if that's what's in hands at the time.)
-
-(don't be annoying and require free hand to snuff light-source)
-
 (accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
 
-(Have metric and imperial choice in menu, settings option to disable PC self-talk)
+(Have metric and imperial choice in menu, settings option to disable PC self-talk, menu option to drop or not a lit item when reloading a weapon)
 
 
 Movement
 * WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
 * C or LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch)?
-* Space - jump/mantle
+* Space - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
 
 Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
-* 1-0 - wield hotbar item in main hand or, if in hand, emptying numbered item from (main- or off-) hand
+* 1-0 - wield hotbar item in main hand or, if in hand, holsters numbered item from main-hand
 * Mousewheel - change hotbar item selected in main-hand
 * T - offhand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
-* H - holster offhand item
+* H - holster offhand item?
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
@@ -56,18 +54,17 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
-* LCtrl - kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (pommel/butt-strike/bayonet)
+* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet)
 
 Firearm (ready)
 * Left-click - fire
 * Right-click - aim (typically just more accurate and slows movement)
 * Mouse-thumb - pull back hammer (in optional firearm realism mode)
-* R - reloads (or racks pump-shotty or cycles bolt on bolt-action in optional firearm realism mode)
+* R - reloads (or racks pump-shotty or cycles bolt on bolt-action in optional firearm realism mode) - attempts reload of main-hand item first, then offhand? (disallow reloading gun while in left hand or automatically puts main hand item away and reloads?)
 * R (held) - shows other ammo types in a radial menu, shows how many you have, lets you unload as well
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
 
 Off-hand
-(disallow reloading gun while in left hand or automatically puts main hand item away and reloads?)
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes will duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through small items in inventory and sets the item to be in the off-hand
@@ -80,7 +77,7 @@ Communication:
 * * X - stop
 * * X (twice) - stop and setup ambush nearby expecting from pointed direction
 * * X (held) - draw patrol path
-* * V - go stealthily there, pointing at enemy, is sneak kill if undetected, kill if detected
+* * V - go stealthily there; if pointing at enemy, is sneak attack if undetected, attack if detected
 * * V (twice) - go dynamically there, pointing at enemy is kill
 * * V (held) - follow me
 G (held) - gestures menu, like smile, salute, flip the bird, DS stuff
@@ -88,12 +85,12 @@ G - for last gesture
 * Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
 
 Interface & misc
-* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if empty, in first free slot
+* F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) #193 and #194 for more details
 * Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * Z (held) - select spell/scroll?
-* M - chalk
-* M (held) - map
-* J - journal, found documents, etc
+* M - light match
+* M (held) - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
+* J - journal, found documents, feats, tiny items, etc
 * Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * F11 - fullscreen / previous windowed mode toggle
 
