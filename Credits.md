@@ -11,12 +11,18 @@ Programming
 Art
 * Kendarr
 * Wrothtyr
-* itch.io etc artists (add as use)
+* itch.io etc artists (add as download)
 
 Writing
 * Mooses2k
 * BarmyBrad
 * Grimaldi
+
+Voice
+* NoData
+
+Music
+* Braille Beats
 
 Testing
 
