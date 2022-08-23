@@ -160,39 +160,75 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 ### 8.2. ANIMATIONS
 
 (enemy animations will go a long ways towards spooking up the game)
+
 (heads need to be able to pivot to look at player)
+
+TYPES
+* by hand
+* mocap
+* procedural
 
 http://mocap.cs.cmu.edu/motcat.php
 https://www.3dart.it/en/download-150-mocap-moves-library/
 https://mocaputd.com/downloads/
 
-Player:
-* Idle
+General:
+* Idles
+
+Locomotion (ideally all procedural like Overgrowth)
 * walk
-* Run
-* Sidestep
-* Backpedal
-* Aim
-* Interact, Pickup
-* Grab
-* Interact
-* Kick
+* backpedal
+* sidestep
+* crouch
+* crouch walk
+* jog
+* sprint
+* standing jump
+* running jump
+* mantle
+* climb ladder
+* climb rope
 
-Cultist:
-* Idle
-* Walk
-* Run
-* Aim
-* Interact, pickup
-* Kick
+Interaction
+* Swap item
+* Procedurally reach towards item to interact with it like Obra Dinn
+* Pinch
 * Grab
+* Kick
 * Bite
+* Throw pronated
+* Throw medial
+* Drink
+* Empty bag or bottle (like caltrops or ball-bearing)
+* Lock padlock
+* Set padlock
+* Unlock padlock
+* Tie rope
+* Untie rope
 
-melee
+Ranged weapons
+* Aim handgun
+* Shoot handgun
+* Reload reolver
+* Reload sawed-off/double-barrel
+* Reload Vodka Martini
+* Aim longgun
+* Shoot longgun
+* Reload tube-loading pump
+* Reload top-loading Martini-Henry
+* Reload Lee-Metford, single and stripper clip
+* Brandish and examine newly discovered weapon
+
+Melee weapons
+* Sabre guards - prime, tierce, quarte, quinte (long guard the longer the distance) or the 4 hanging guards (strong guard) - should we do Roworth's?
+* Thrust each quadrant and for each, recover to each quadrant
+* Cut each quadrant and for each, recover to each quadrant
+* moulientte cuts 1 and 2
+* 5 and 6 and recover
 * knife 5 6 7
 * club/saber 1 2 7, guards terce, quarte, quinte
-* axe/longsword 1 2 7, guards long, tail, ox
-* all polearms 1 2 7
+* axe 1 2 7, guards long, tail, ox
+* all polearms 1 2 3 4 7
 * kick
 * grab
 * push
@@ -200,17 +236,15 @@ melee
 * bayonet
 * long-gun butt-strike
 
-gun
-* pistol idle/shoot/reload
-* breechloader idle/shoot/reload (depending on zoom, might need both single and double)
-* tube-loader/top-loader idle/shoot/reload
+Offhand
+* Holding things should be procedural IK
+* Light match with each hand
 
 dodges & lunges
-walking normally but when swing melee, lock movement a bit and lunge; if no directional movement, stay in lunge, otherwise, passing step
+*walking normally but when swing melee, lock movement a bit and lunge; if no directional movement, stay in lunge, otherwise, passing step
 
 https://gameassetsfree.com/assets/101692-advanced-arpg-combat-system-v2-4-25-unreal-engine/
 for reverse engineering?
-
 
 ### 8.3. MODULAR KITS
 
