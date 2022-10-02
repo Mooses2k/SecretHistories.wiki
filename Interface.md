@@ -27,13 +27,15 @@ Graveyard file shows it too
 
 (encumbering items slow player slightly for medium-sized (sword, longgun) item he has)
 
-(bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object) 
+(item sizes: 1) tiny (keys, most ammo) - as many as you want, not equippable; 2) small (5 spikes, 3 potions, 1 pistol) - some are stackable, equippable; 3) medium (sword, longgun) - only usable in main hand, slows player and makes more visible the more they have; 4) bulky (spear, chair) - bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object; large (bookcase, table, body, door) - not equippable, just grab and draggable)
 
 (accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
 
 (Have metric and imperial choice in menu, settings option to disable PC self-talk, menu option to drop or not a lit item when reloading a weapon)
 
 (microphone: blowing sound to blow out candles, yell for compliance ala SWAT 4 (also in some games maybe F or Enter for this)
+
+(some keys are changeable for different authors writing different adventures using this system, some are kept open)
 
 
 Movement
@@ -95,6 +97,8 @@ Interface & misc
 * M - light match
 * M (held for one second) - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
 * J - journal, found documents, feats, tiny items, etc
+* I - reserved for bigger inventory and character sheet if other adventure authors want that
+* Tab (Tablet computer) - Reserved for menu or inventory or map, for us, map, journal, other authors' choice
 * Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * F11 - fullscreen / previous windowed mode toggle
 
