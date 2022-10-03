@@ -52,6 +52,13 @@ Inventory
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
 * H - holster offhand item?
 
+Off-hand
+* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
+(E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
+* Q - cycles through small items in inventory and sets the item to be in the off-hand
+* Q (held 1s then released) - swap items between hands
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
+
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
@@ -60,7 +67,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
 * LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet)
 
-Firearm (ready)
+Firearm (main-hand)
 * Left-click - fire
 * Right-click - aim (typically just more accurate and slows movement)
 * Mouse-thumb - pull back hammer (in optional firearm realism mode)
@@ -68,25 +75,18 @@ Firearm (ready)
 * R (held) - shows other ammo types in a radial menu, shows how many you have, lets you unload as well
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
 
-Off-hand
-* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
-(E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
-* Q - cycles through small items in inventory and sets the item to be in the off-hand
-* Q (held) - swap items between hands
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode)
-
 Communication:
 * Enter - Text chat/chat with NPC/make noise (pointing at ally, Enter "You are X" to name them; To have just one ally do something, Enter "name" enter, then X or V; Also, just accepts one word commands, Stop, Ambush, Patrol, Go, Go fast / Sprint, Follow / Follow me / With me)
 * X and V are good for Stop and Go hand signals, too, optionally
 * * X - stop
-* * X (twice) - stop and setup ambush nearby expecting from pointed direction
-* * X (held) - draw patrol path
+* * X (twice) - stop and setup ambush nearby. expecting from direction player is pointing when pressed
+* * X (held then released) - draw looping patrol path
 * * V - go stealthily there; if pointing at enemy, is sneak attack if undetected, attack if detected
 * * V (twice) - go dynamically there, pointing at enemy is kill
-* * V (held) - follow me
-G (held) - gestures menu, like smile, salute, flip the bird, DS stuff
+* * V (held 1s then released) - follow me
+G (held) - radial gestures menu, like smile, salute, flip the bird, DS stuff
 G - for last gesture
-* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled
+* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled (conflicts with main-hand throw)
 
 Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
@@ -95,7 +95,7 @@ Interface & misc
 * N for night vision/darksight
 * B for binocs, spyglass? (Or blindfold and earplugs? maybe P for that?)
 * M - light match
-* M (held for one second) - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
+* M (held 1s then released) - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
 * J - journal, found documents, feats, tiny items, etc
 * I - reserved for bigger inventory and character sheet if other adventure authors want that
 * Tab (Tablet computer) - Reserved for menu or inventory or map, for us, map, journal, other authors' choice
