@@ -98,10 +98,9 @@ Interface & misc
 * Z (held) - select spell/scroll? possibly slowing down time
 * N - night vision/darksight
 * B (option for tap or held) - binocs, spyglass? (Or blindfold and earplugs? maybe P for that?)
-* M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
+* Tab, M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
 * J - journal, found documents, feats, tiny items, etc
 * I - reserved for bigger inventory and character sheet if other adventure authors want that
-* Tab (Tablet computer) - Reserved for menu or inventory or map, for us, map, journal, other authors' choice
 * Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * F11, Alt-Enter - fullscreen / previous windowed mode toggle
 
