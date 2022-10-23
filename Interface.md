@@ -52,7 +52,7 @@ Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield hotbar item in main hand or, if in hand, holsters numbered item from main-hand
 * Mousewheel - change hotbar item selected in main-hand
-* T - offhand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
+* T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita))
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
 * H - holster offhand item?
 
@@ -68,7 +68,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
-* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet)
+* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?)
 * R - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
 
 Firearm (main-hand)
@@ -103,7 +103,7 @@ Interface & misc
 * I - reserved for bigger inventory and character sheet if other adventure authors want that
 * Tab (Tablet computer) - Reserved for menu or inventory or map, for us, map, journal, other authors' choice
 * Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
-* F11 - fullscreen / previous windowed mode toggle
+* F11, Alt-Enter - fullscreen / previous windowed mode toggle
 
 OPTIONAL FIREARM REALISM MODE:
 
