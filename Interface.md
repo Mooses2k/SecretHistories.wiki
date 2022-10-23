@@ -61,7 +61,6 @@ Off-hand
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through small items in inventory and sets the item to be in the off-hand
 * Q (held 1s then released) - swap items between hands
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
@@ -123,6 +122,7 @@ Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option fo
 * R - remove spent shell
 * E - enter new shell
 * Q? Q & F? F? V? - rotate cylinder
+* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
