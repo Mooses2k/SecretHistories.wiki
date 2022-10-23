@@ -66,6 +66,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Right-click - Cut (as above but slashing motions)
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
 * LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet)
+* R - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
 
 Firearm (main-hand)
 * Left-click - fire
