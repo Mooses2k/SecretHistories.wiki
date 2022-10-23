@@ -127,6 +127,10 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * Mouse-far-thumb (held) - when held, gun is tilted into position
 * E - enter new shells
 
+Further info::
+* https://github.com/Mooses2k/SecretHistories/issues/193
+* https://github.com/Mooses2k/SecretHistories/issues/268
+
 
 ### 5.4 HELP SYSTEM
 
