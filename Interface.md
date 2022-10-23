@@ -16,6 +16,8 @@ minimum of UI (avoid bars, numbers, etc)
 have message history like a roguelike?
 Graveyard file shows it too
 
+Default FOV on PC will be a claustrophobic 75*
+
 
 ### 5.2. CONTROL SYSTEM
 
