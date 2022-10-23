@@ -13,6 +13,8 @@ minimum of UI (avoid bars, numbers, etc)
 * remembering/physically checking ammo remaining
 * if do have popouts, keep to sides of screen, not a toolbar on bottom, right-side, left-side slideouts for inv and char? keep center play space more square?
 
+Mundaun auto zoom in on paintings in center of screen and nearby while stationary, with a subtle sound effect
+
 have message history like a roguelike?
 Graveyard file shows it too
 
