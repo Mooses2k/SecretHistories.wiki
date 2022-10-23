@@ -95,10 +95,9 @@ Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
 * Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * Z (held) - select spell/scroll? possibly slowing down time
-* N for night vision/darksight
-* B for binocs, spyglass? (Or blindfold and earplugs? maybe P for that?)
-* M - light match
-* M (held 1s then released) - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
+* N - night vision/darksight
+* B (option for tap or held) - binocs, spyglass? (Or blindfold and earplugs? maybe P for that?)
+* M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
 * J - journal, found documents, feats, tiny items, etc
 * I - reserved for bigger inventory and character sheet if other adventure authors want that
 * Tab (Tablet computer) - Reserved for menu or inventory or map, for us, map, journal, other authors' choice
