@@ -79,19 +79,6 @@ Firearm (main-hand)
 * R (held) - shows other ammo types in a radial menu, shows how many you have, lets you unload as well
 * Right-click - overrides aim for lever-action guns when no round is chambered to chamber next round (in optional firearm realism mode)
 
-Communication:
-* Enter - Text chat/chat with NPC/make noise (pointing at ally, Enter "You are X" to name them; To have just one ally do something, Enter "name" enter, then X or V; Also, just accepts one word commands, Stop, Ambush, Patrol, Go, Go fast / Sprint, Follow / Follow me / With me)
-* X and V are good for Stop and Go hand signals, too, optionally
-* * X - stop
-* * X (twice) - stop and setup ambush nearby. expecting from direction player is pointing when pressed
-* * X (held then released) - draw looping patrol path
-* * V - go stealthily there; if pointing at enemy, is sneak attack if undetected, attack if detected
-* * V (twice) - go dynamically there, pointing at enemy is kill
-* * V (held 1s then released) - follow me
-G (held) - radial gestures menu, like smile, salute, flip the bird, DS stuff
-G - for last gesture
-* Middle-mouse - optionally good for context-aware ping ala Apex Legends, once multiplayer enabled (conflicts with main-hand throw)
-
 Interface & misc
 * F (easily swapped with E if preferred) - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
 * Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
