@@ -2,7 +2,7 @@
 
 ### 2.1. GAME CONCEPT
 
-It takes place in 1894, and begins in the Greenwich Observatory, London, upon the re-discovery of a comet, not seen for 500 some years. A piece supposedly broke off and struck ground in Yorkshire, whereupon and church was built. The clergy dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they gradually were driven mad, and that church lies in ruins today. 
+It takes place in 1894, and begins in the Greenwich Observatory, London, upon the re-discovery of a comet, not seen for 500 some years. A piece supposedly broke off and struck ground in Yorkshire, whereupon a church was built. The clergy dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they gradually were driven mad, and that church lies in ruins today. 
 
 As a knave and professional graverobber, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. It's a first-person roguelite with stealth and combat elements. Realistic light-sources and doors are important parts of the gameplay. 
 
