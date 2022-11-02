@@ -73,7 +73,7 @@ Game is 100% free culture - GPL3 and Creative Commons
 
 ### 2.7. INSPIRATIONS
 
-Top-down realtime action RPG/roguelike (FPS options too)
+Realtime action RPG/roguelite
 * Teleglitch
 * Noct
 * Hotline Miami
@@ -85,13 +85,14 @@ Top-down realtime action RPG/roguelike (FPS options too)
 
 Depth of simulation, procedural
 * CDDA
+* Noita for fire, water, sand, poison, etc
+* Monstrum
+* SCP: Containment Breach
+* STALKER
 * Eldritch
 * Caves of Qud
 * Shadows of Doubt
-* Noita for fire, water, sand, poison, etc
 * Smart Kobold
-* Monstrum
-* STALKER
 * AI Dungeon
 
 Meaty, physical, detailed
@@ -113,7 +114,7 @@ Style: dark, gritty, Souls
 Variety of locations and stories, PC internal monologue
 * different time periods and missions ala Nocturne
 * Thief
-* Secret Histories ala Cultist Simulator
+* Cultist Simulator
 * Dark Pictures Anthology
 * SCP
 
@@ -123,4 +124,3 @@ Co-op
 * GTFO
 * Left4Dead
 * Vermintide
-* Noct
