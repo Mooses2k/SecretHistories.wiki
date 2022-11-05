@@ -55,6 +55,8 @@ Inventory
 * T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita))
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
 * H - holster offhand item?
+* G - (optional) select with empty hand or non-lightsource-carrying hand preferred throwable consumable (G for grenade)
+* G (held) - (optional) set hotbar slot for preferred throwable consumable
 
 Off-hand
 * E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
