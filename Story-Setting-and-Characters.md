@@ -19,6 +19,12 @@ not constantly menacing, sometimes peaceful and beautiful but moments of discomf
 
 This game is primarily an OSR strategy roguelite. This game is secondarily a horror game. (survival horror is more compelling horror; action-horror, ala SBTF or ASw is fine too, but jump-scares alone are weaksauce, cuz:)
 
+targets for horror
+*    alienation
+*    violence
+*    helplessness
+*    the unknown
+
 "All scary things I can think of amount to powerlessness. Here are some things that can make one feel powerless:
 * The unseen. This is one reason why games like Slender or Amnesia (in which looking at the enemy too long damages or kills you) work so well.
 * The surprising. It's an obvious way to go, and kind of cheap, but even so, it's still worth having a few things jump at the player as long as it's not overused. Making them feel utterly unprepared is the best; for example, make an enemy jump out which requires the player to use a certain item to defend themselves against while the player has it stowed away in his inventory so that he has to run and hide to give himself time to pull it back out.
