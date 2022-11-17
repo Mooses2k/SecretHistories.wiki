@@ -41,6 +41,8 @@ Default FOV on PC will be a claustrophobic 75*
 
 (some keys are changeable for different authors writing different adventures using this system, some are kept open)
 
+(we deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) you can still drag a bookcase or something around with one item in each hand)
+
 
 Movement
 * WASD - directional movement
