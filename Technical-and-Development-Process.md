@@ -69,21 +69,25 @@ MSG for PCG
 
 ### 7.6 Blender export
 
-about the export settings for the format we are using
-there is a especific way to do stuff
-This is the correct material standard to export models with materials
+About the export settings for the format we are using:
+
+There is a specific way to do stuff. This is the correct material standard to export models with materials:
+
 ![image1](https://user-images.githubusercontent.com/50756427/204656920-206a095b-1d21-4b8e-896f-8b532d783dda.png)
-We need to compress the ROUGHNESS, METALLIC, and AO into a single image
-it looks like this
+
+We need to compress the ROUGHNESS, METALLIC, and AO into a single image. It looks like this:
+
 ![T_DoorSimple1_RoughMetallicAO](https://user-images.githubusercontent.com/50756427/204657051-036bc775-ca3b-467f-949a-2c1bf654ac8d.png)
-this is the door image, to do this, on gimp, create a new file with the size of the texture, to go color > decompose > rgb
-it will create another file with red green and blue channels
-blue is METALLIC, if the image uses no metalic, keep it black, GREEN is roughness, and RED is AO
-just drag the textures in, and rename then to red green blue, color > compose > rgb
-this image as no metalic, and no AO
+
+This is the door image. To do this, in GIMP, create a new file with the size of the texture, go to color > decompose > rgb. It will create another file with red green and blue channels. Blue is METALLIC. If the image uses no metallic, keep it black. GREEN is roughness and RED is AO. Just drag the textures in, and rename then to red green blue, color > compose > rgb.
+
+In this image as no metalic, and no AO:
+
 ![image](https://user-images.githubusercontent.com/50756427/204657108-432fc87b-a6f1-4d9e-b5b5-7f11c91eb305.png)
-to be fair I don't know if you need to decompose a white image before, maybe just add the layers, and rename then corretcly
-on blender we setup like the image we sent, that especial glTF Settings is just an empty group to plug the AO, the addon will recognize that and export it
-this is the group, literally empty
+
+To be fair we don't know if you need to decompose a white image before, maybe just add the layers, and rename then correctly. In Blender, we setup like the image above, that special glTF Settings is just an empty group to plug the AO. The addon will recognize that and export it.
+
+This is the group, literally empty:
+
 ![image (1)](https://user-images.githubusercontent.com/50756427/204657131-93e63336-a057-4f0b-87ca-3c77e383caeb.png)
 
