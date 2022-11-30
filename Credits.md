@@ -8,7 +8,7 @@ Programming
 * crazyStewie
 * Mooses2k
 * Ayomide Abdulazeez
-* Nielstoop
+* Gairus Niel Legaspi
 
 Art
 * Kendarr
