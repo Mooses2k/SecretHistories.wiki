@@ -2,9 +2,9 @@
 <b>SECRET HISTORIES</b><br>
 Or<br>
 <b>CURIOUS HAPPENINGS SURROUNDING THE SOCIETY OF HEAVENLY KNOWLEDGE CIRCA THE YEAR 1900 AS TOLD BY VARIOUS PARTIES CONTEMPORARY TO SAID EVENTS, VOL I.</b>
-</p>
 <br>
 <i>a completely forgettable game</i>
+</p>
 <br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview>Game Overview</a><br>
