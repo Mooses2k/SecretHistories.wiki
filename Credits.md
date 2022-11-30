@@ -48,7 +48,7 @@ Credits to all inspirational games [here](https://github.com/Mooses2k/SecretHist
 
 
 
-Content relating to the SCP Foundation, including the SCP Foundation logo, is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com/ and its authors. Secret Histories, being derived from this content, is hereby released the compatible license: GPLv3. 
+Content relating to the SCP Foundation, including the SCP Foundation logo, is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com/ and its authors. Secret Histories, being derived from this content, is hereby released under the compatible license: GPLv3. 
 
 Secret Histories, a completely forgettable game
 Copyright (C) 2022  Mooses2k
