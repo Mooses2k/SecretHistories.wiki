@@ -7,7 +7,7 @@ Design
 Programming
 * crazyStewie
 * Mooses2k
-* Ayo's Gaming
+* Ayomide Abdulazeez
 * Nielstoop
 
 Art
