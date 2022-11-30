@@ -33,6 +33,13 @@ most generally useful tools should be the rarest. Give a lot of seemingly situat
 
 Thing is, this is a D&D-style adventure exploration game first, horror second. I want to avoid bullshit horror. Scripted jump-scares for the sake of boo! This game is about systems and I don't want the game to cheat in order to scare the player. Frightening moments will simply arise from the rules and setting of the game. I'm willing to have the game cheat in the player's favor to avoid bullshit perceived unfairness, but I don't want to cheat against the player. It's more fun if it all builds naturally and mostly in a way that can be mastered by a player.
 
+Finding ladders and other ways to unlock paths back would interesting but difficult to design...
+Creating efficient pathways could be a fun part of the game with shortcuts opening up, often DCSS style go down to go up.
+
+Have no fast travel, like DS1, creates feeling of isolation
+
+have the 'toy box' style of puzzles like in escape rooms, very physical
+
 IDENTIFICATION OF UNKNOWN ITEMS
 have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
