@@ -67,7 +67,35 @@ MSG for PCG
         release generative content safely
         visualize generators
 
-### 7.6 Blender export
+### 7.6 Art standards
+
+
+
+I actually don't have the specs on the corner pillars, since they're pretty new and the dev has recently tweaked them. My guess is radius about 0.25m radius
+Walls are 1.5m or 3m wide, and 3m tall (more is acceptable in the Archs, Columns project, if needed
+Floors are 1.5m x 1.5m or 3m x 3m, arranged so the top of the floor where the character would stand is at origin and if there's any depth, it's below origin no more than 0.05 meters
+Walls are 0.15m in from the side of the grid
+Ceilings can be anywhere from 2m above the ground to 2.65 (giving a 0.3m clearance to any floor on a level above it)
+Doors are adjustable in width. Standard is a single doorframe of 2m x 1m, with a door of about 2m x 0.8m (a little less so physics works)
+Those metal grates can just be whatever makes sense when you size it correctly.
+Player height is 1.7m
+0.3m radius
+
+Oh, for style...
+Eventually, most of the dungeon will be made out of the 3x3 sections,  with 1.5m sections being for narrow, smaller corridors, mainly.
+Almost every room will be built in 3x3m blocks, so the random gen will basically make sure rooms have an even amount of tiles 1.5m tiles.
+Rooms may have pillars in the middle or not, but will always have pillars if >= 9m on at least one side
+Just some style info.
+
+so the material idea is something like this: atlas the modular part of the place, generic materials for anything else, and specific textures for specific assets like NPCs or hero assets
+if this is it, probably naming it like generic_material
+or asset_name
+so, generic_darkwood1
+generic_rustymetal2
+asset_vodkapistol
+asset_torch
+
+### 7.6.1 Blender export
 
 About the export settings for the format we are using:
 
