@@ -4,7 +4,7 @@ Or<br>
 <b>CURIOUS HAPPENINGS SURROUNDING THE SOCIETY OF HEAVENLY KNOWLEDGE CIRCA THE YEAR 1900 AS TOLD BY VARIOUS PARTIES CONTEMPORARY TO SAID EVENTS, VOL I.</b>
 </p>
 <br>
-_a completely forgettable game_
+<i>a completely forgettable game</i>
 <br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview>Game Overview</a><br>
