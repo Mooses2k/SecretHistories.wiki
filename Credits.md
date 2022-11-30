@@ -8,7 +8,8 @@ Design
 Programming
 * crazyStewie
 * Mooses2k
-* AlektheSixth
+* Ayo's Gaming
+* Nielstoop
 
 Art
 * Kendarr
@@ -22,28 +23,29 @@ Writing
 
 Voice
 * NoData
+* shawksworth
+* supercrazymark
+* simonjacksonvo
+* deanbrignell
+* dylanb_vo
+* michaelhaj
+* jpwrightvoice
+* daniel_fordvo
 
 Music
 * Braille Beats
+* "Dark Shadows" - Music used from https://www.FesliyanStudios.com
 
 Testing
 
 
 
 
-"Dark Shadows"
-Music used from https://www.FesliyanStudios.com
 
 
 Fog texture by freepik
 
-Credits to all inspirational games [here](https://github.com/Mooses2k/HotlineCthulhu/wiki/Game-Overview).
-
-(eventually) Most gun models courtesy https://sketchfab.com/TastyTony/
-Animations added
+Credits to all inspirational games [here](https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview).
 
 
 
-
-
-We can use CC0 and CC-BY, but everything we make is CC-BY-SA
