@@ -84,6 +84,8 @@ The conditions that Ruin imposes in the Trophy Dark are really good
 * see masks on others' faces
 * time jumps
 
+Awareness that the games is trying to scare you (cutscenes, painstakingly timed jumpscares) is unscary. Systems that can generate scary circumstances are less predictable and scarier.
+
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
 
@@ -116,8 +118,6 @@ lots of good random gen in Mork Borg and Maze Rats etc
 secret doors
 * wall looks funny, hinges or rotates or is pushed back on sliders
 * can be stone or wooden (breakable)
-
-bricked up doorway is option
 
 use Cogmind style tunneling, but start with 3m wide corridors and key map pieces, allow room places symmetrically on top of corridor flagged crossroads or grand halls and more like to be perpendicular major corridors
 * make 3-5 long 3m wide corridors (with chance of bend or just shorter 3m corridors?)
