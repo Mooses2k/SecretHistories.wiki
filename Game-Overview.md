@@ -12,6 +12,8 @@ Simulationist dungeon delving
 
 Just pre-1900 Cthulhu Mythos- and SCP-inspired FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. Eventually broken into a number of different stories with different player characters with an overarching plot about a millennialist cult operating in London and its surroundings.
 
+Cosmic horror with absolutely no tentacles.
+
 
 ### 2.2. GENRE
 
