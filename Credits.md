@@ -42,7 +42,6 @@ Testing
 
 
 
-Fog texture by freepik
 
 Credits to some of the many, great inspirational games [here](https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview).
 
