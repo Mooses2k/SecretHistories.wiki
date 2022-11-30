@@ -44,8 +44,10 @@ Testing
 
 Fog texture by freepik
 
-Credits to all inspirational games [here](https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview).
+Credits to some of the many, great inspirational games [here](https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview).
 
+
+***
 
 
 Content relating to the SCP Foundation, including the SCP Foundation logo, is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com/ and its authors. Secret Histories, being derived from this content, is hereby released under the compatible license: GPLv3. 
