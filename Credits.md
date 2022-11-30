@@ -14,6 +14,7 @@ Art
 * Kendarr
 * Wrothtyr
 * itch.io etc artists (add as download)
+* Sketchfab models licenses found in resources folder
 
 Writing
 * Mooses2k
