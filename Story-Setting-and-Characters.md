@@ -54,6 +54,11 @@ fewer and fewer 'people' as game goes on through the intro (finally a glimpse or
 
 alone, trapped, stalked
 
+"You can't make a horror game if you don't have any fear." --Tokura Fujiwara
+
+no excessive jumpscare, they reduce the tension that's built up, best have only 1, or rare and unexpected
+
+coop in a horror game doesn't work well
 "Keep jump scares to a minimum
 A survival horror game’s goal is to unsettle the player and make him/her feel vulnerable as he/she is traversing the game environment, wondering what lurks in the shadows. This fear of the unknown is something that atmospheric tension can provide and sustain over the course of the entire experience. This is why jump scares, quite possibly the most overused scaring method in horror history, need to be used sparingly, if at all. Not only is it a terrible idea to rely solely on them, but jump scares lose their edge when used constantly. This can potentially result in the immersion being broken since the player will know what to expect when it comes to being scared."
 
