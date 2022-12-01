@@ -90,7 +90,68 @@ The conditions that Ruin imposes in the Trophy Dark are really good
 * time jumps
 
 Awareness that the games is trying to scare you (cutscenes, painstakingly timed jumpscares) is unscary. Systems that can generate scary circumstances are less predictable and scarier.
+avoid monster design where fighting or getting past that will take dozens of tries to complete
 
+horror symbolism, deal with the character's and the viewer's secret shame
+    use it in character, enemy, and world design
+    uncanny is similar to us or what's expected, but not quite enough
+    very Maple County
+    
+fear of Cthluhu Mythos is fear of lack of control, isolation
+show late in the game how meaningless and inconsequential their decisions have been
+just wins in just this one world
+most think you mad if you bring it up
+follow your curiousity to its inevitable end
+
+
+remove combat if possible (for many enemies)
+don't reveal what the danger is
+make the objective and the level unclear, confuse the player
+have the monster one-shot the player
+have the main character have a weakness - amnesia at the very least
+
+6 scientific ways to trigger fear and anxiety
+    infrasound & low frequencies
+        low thumping & beating sounds
+    inhibiting coping mechanisms of the player
+        "It's important that you don't speak while playing this game." (loadscreen)
+        barricading doors behind them, crouching to stay quiet, stay still to listen for odd noises, some make noise or yell loud, some pretend inanimate objects have a personality, some leave and take a break in a more peaceful environment
+        "If you crouch and walk quietly, you make it easier for them to catch you."
+        have mic detect when player's making sound
+            options menu button for 'keep you honest'
+    develop fear in the player with specific cues
+        sound of moaning is distance, specific theme that plays when it spawns, 
+    fear generalization
+        mob mentality, other people telling you they're scared, ticket seller "why in god's name go up there?", maybe on the train, maybe the cab driver "watch your step", "step lively now"
+    fear of the unknown
+    darkness
+    
+character in survival horror
+    change through the story
+    give a severe flaw
+        amnesia
+        anarchist
+        MAD, DoA
+    make player sympathize with character
+    let the player make the final choice
+    
+    
+
+
+rearrange objects in areas player has to return to
+    after saferoom
+    on ascent
+    effects that very much rearrange levels, a certain monser or spell effect causes you to 'forget', aka level layout changes
+    
+silent protagonist is scarier perhaps and lets you process the story at your own pace
+    optional from menu broken down by type
+        story
+        warnings
+        flavor
+
+creepy erratic animations
+    Lost in Vivo, Silent Hill, Cry of Fear
+    
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
 
