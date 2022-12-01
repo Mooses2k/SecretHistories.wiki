@@ -40,6 +40,14 @@ Have no fast travel, like DS1, creates feeling of isolation
 
 have the 'toy box' style of puzzles like in escape rooms, very physical
 
+puzzles - don't use as locks typically unless testing for something like cleverness
+
+for locks
+* keys required
+* magic
+* padlocks can be broken by gun, hammer, maul
+* many doors can be kicked or burned down or blown open
+
 IDENTIFICATION OF UNKNOWN ITEMS
 have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
