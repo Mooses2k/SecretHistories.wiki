@@ -279,6 +279,8 @@ player about 1.8m tall x 0.3m or 0.5m wide?
 45* maximum slope traversable
 * Skyrim team recommends 2 character widths as minimum horizontal space
 
+To prevent weapon clipping, a meshinstances.gd script should be attached to any mesh instance of an equippable object. This uses the separate FPS viewport.
+
 mood board and palette choices for each level?
     www.pictaculous.com
 
