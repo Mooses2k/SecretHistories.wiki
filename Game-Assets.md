@@ -159,7 +159,7 @@ MISC INVENTORY AND OTHER STUFF FROM THE ERA
 
 ### 8.2. ANIMATIONS
 
-(enemy animations will go a long ways towards spooking up the game)
+(believable animations will go a long ways towards prettying up the game)
 
 (heads need to be able to pivot to look at player)
 
