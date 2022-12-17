@@ -162,6 +162,34 @@ From lecture hall in an observatory to train-station, then train to hansom cab t
 
 ### 4.2.3. LEVEL GEN
 
+
+### LEVEL DESIGN GOALS
+
+teach player
+* teach player with small bits at first then add it together
+* use skill gates
+
+transmit story
+
+guide
+* small to big, thin hallways connecting to bigger rooms
+* dark to light
+* opposites of those, of course
+* signpointing, landmarks
+* color draws attention
+* light directs the player
+* physical symbols, show someone falling for a trap before you face it
+* writing, scratches, engravings on walls
+	
+signs
+* mimic chain tail from DS as example
+
+checklist
+* functional - how does this fulfill requirements?
+* feel - exciting? easy to use? surprised too much? get lost?
+* fun
+
+
 Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike).
 
 Make some vaults per area in an easy format like CDDA. JSON or similar data-driven as much as possible.
