@@ -26,11 +26,11 @@ The game takes place in five Acts, with gradually increasing skill being require
 ### 3.1.3. PUZZLE STRUCTURE
 
 survival horror puzzles = OSR challenges (therefor no illogical bullshit)
-	avoid having one solution
-	make systems that allow emergent solutions to be found; physics, consumables, faction interactions, etc
+* avoid having one solution
+* make systems that allow emergent solutions to be found; physics, consumables, faction interactions, etc
 some puzzles should apparently require disquieting or painful solutions, digging the player's moral grave
-    torture
-    perhaps in the end, the PC is almost unrecognizable as a moral and normal human given what they're done; they've become a monster of sorts, and it was for a greater good that only they know about
+* torture
+* perhaps in the end, the PC is almost unrecognizable as a moral and normal human given what they're done; they've become a monster of sorts, and it was for a greater good that only they know about
 with puzzles, you're not really outsmarting the forces of evil, you're not figuring these things out against their will. You're playing into their hands, they know you're here and what you're doing, and enjoying watching you try.
 
 for OSR style, restrict:
