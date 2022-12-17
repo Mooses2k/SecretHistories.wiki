@@ -25,6 +25,28 @@ The game takes place in five Acts, with gradually increasing skill being require
 
 ### 3.1.3. PUZZLE STRUCTURE
 
+survival horror puzzles = OSR challenges (therefor no illogical bullshit)
+	avoid having one solution
+	make systems that allow emergent solutions to be found; physics, consumables, faction interactions, etc
+some puzzles should apparently require disquieting or painful solutions, digging the player's moral grave
+    torture
+    perhaps in the end, the PC is almost unrecognizable as a moral and normal human given what they're done; they've become a monster of sorts, and it was for a greater good that only they know about
+with puzzles, you're not really outsmarting the forces of evil, you're not figuring these things out against their will. You're playing into their hands, they know you're here and what you're doing, and enjoying watching you try.
+
+for OSR style, restrict:
+* flight
+* darkvision
+* tele
+* clairvoyance
+* no free light sources, torches go out underwater
+* no waterbreathing
+
+Must allow dead-ending self by not having grapple, rope, pitons, climbing claws, crampons, etc - be prepared
+
+"No quest logs, no maps and cryptic background, you unravel the story based on your observation of the environment and items description."
+There is a 'figuring out how to play the game' element to this like Inscryption or Cultist Simulator or DS
+Game does NOT hold your hand. Deadly, confusing, diagetic, unpredictable.
+
 Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys and tools for gating player is okay. 
 
 Provide diverse tools and player should have to make-do with less than the best
