@@ -62,16 +62,20 @@ Want to achieve the wonder and interestingness of exploring a Dark Souls level; 
 
 Game is 100% free culture - GPL3 and Creative Commons
 
-* The past is not dead, it lies dormant
+* The darkness is alive and it hates you
+* The past is not dead, it's not even past
 * We weren't the first, but we may be the last
-* There are other histories where events occur differently
+* There are other histories where events occur differently; history is malleable in both directions
 * Grit, cunning, & putting the pieces together win the day
 * Science is in its infancy, dark corners of the earth are yet unexplored
 * There is no eternal victory, only eternal vigilance; this is a holding action against the abyss
-* Crab mentality and short-sightedness is common and a persistent threat
+* Concepts are real things with real power
+* Cognitohazards and basilisks - Burn Before Reading is sometimes the best policy
+* Crab mentality and short-sightedness is a common and persistent threat
 * Teach heuristics and biases, ways societies fail
 * Colonialism/independence/racism/sexism; don't idealize nor whitewash the past, it was nasty and we’ve come a long ways
-
+* The danger of active SETI
+* Danger of super-intelligence - being out-thought and out-planned by an entity dramatically more capable than you
 
 ### 2.7. INSPIRATIONS
 
