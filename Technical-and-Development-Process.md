@@ -71,7 +71,7 @@ MSG for PCG
 
 ### 7.6 Art standards
 
-
+2k or 4k textures are okay
 
 I actually don't have the specs on the corner pillars, since they're pretty new and the dev has recently tweaked them. My guess is radius about 0.25m radius
 Walls are 1.5m or 3m wide, and 3m tall (more is acceptable in the Archs, Columns project, if needed
