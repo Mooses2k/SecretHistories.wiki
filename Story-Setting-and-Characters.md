@@ -218,4 +218,33 @@ Taught throughout intro, starting with movement, interaction, item use, slteah.
 
 ### 4.3 CHARACTERS
 
+## 4.3.1 CHARACTER DESIGN
+
+
+### CHARACTER DESIGN
+
+perceptional uniqueness for characters:
+
+build orthogonally
+* different axes to make a story volume along lines like extraversion, imagination, etc
+* avoid arbitrary limits, just use the space
+
+create higher-order meaning
+* ensure coherence with various themes in game
+
+surface meaning
+* emphasize the surface meaning first
+* posture
+* maybe have just the meaning of the conversation without the words
+* when re-meeting the character, immediate thing is what has changed since last time
+* next is reminder about what unique trait is (just one at first, like NPC improv)
+* then if player sticks around for 10-30, mood, activity, situation, problem
+* then opt-in detail: common attributes, hbits, relations, knowledge, memories, opinions
+* so, if going to write a bunch of greetings, make mostly about changes
+* occasionally allow a rare exception for something very odd
+ 
+iterate with co-authors
+
+### 4.3.2 CHARACTERS IN THIS STORY
+
 (very spoilery as it is somewhat a horror game. Though some inspirations are Monstrum, Slenderman, Infra Arcana, SCP)
