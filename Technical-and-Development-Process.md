@@ -27,6 +27,8 @@ Should tag some Github issues good for first timer
 
 ### 7.5 Procedural generation
 
+variety is the objective, not pure random (10,000 bowls of oatmeal problem)
+
 additive methods
     tiles
     grammars
