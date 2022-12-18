@@ -22,6 +22,17 @@ CARRYOVER OF STUFF AFTER PLAYER DEATH
 
 The game takes place in five Acts, with gradually increasing skill being required. Firstly, basic skills are learned and the requirements to complete the first Act are fairly straightforward. Act II unlocks most of the rest of the game. Act III and IV build are similar to Act II except each adds additional challenges. Act V is a timed challenge section with a boss arena.
 
+Game design first - If it's not fun, then it's only for the story.
+
+What are the elements of fun?
+* It's like a CDDA or IA or Delver
+playing with doors, strategy for controlling the space
+* progressing through levels by lighting your way
+*:exploring the realistically generated rooms and the stories they tell
+* reaction rolls and NPC communication with voice recognitiona and GPT-3 lol
+* great stealth and tactical combat
+* really fucking scary at times
+
 
 ### 3.1.3. PUZZLE STRUCTURE
 
@@ -469,19 +480,6 @@ Collaborators only.
 
 ### 3.6 UNSORTED
 
-### FUN
-
-game design first
-if it's not fun, then it's only for the story
-
-what are the elements of fun?
-It's like a CDDA or IA or Delver
-playing with doors, strategy for controlling the space
-progressing through levels by lighting your way
-exploring the realistically generated rooms and the stories they tell
-reaction rolls and NPC communication with voice recognitiona and GPT-3 lol
-great stealth and tactical combat
-really fucking scary at times
 
 
 
@@ -573,45 +571,42 @@ Many levels will have just one creature, to make the encounter more like Monstru
 
 mix the pillars of gameplay to change up pacing
 
-Ico - Design by Subtraction
-    find the core, ruthlessly prune the rest
-        exploration and curiosity
-        stealth and fleeing from things you can't defeat
-        mastering your environment
-    Knave's design of you are (and can do) what you have, no skills etc is
-    no crafting, minimal inventory, side missions (other than discovering what's really going on)
+Ico - Design by Subtraction:
+
+find the core, ruthlessly prune the rest
+* exploration and curiosity
+* stealth and fleeing from things you can't defeat
+* mastering your environment
+Knave's design of you are (and can do) what you have, no skills etc is
+* no crafting, minimal inventory, side missions (other than discovering what's really going on)
 
 
 
-embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well)
+Embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well).
 
-in general, sense of direction is 'downwards' and when in doubt about where to go, it's explore branches and move downwards
+In general, sense of direction is 'downwards' and when in doubt about where to go, it's explore branches and move downwards.
 
 
 do more with invisible choices - https://www.youtube.com/watch?v=6HZuSzlN2eI
-    options ambiguous
-    unequal options
-    fine-grained choices
-    surprising outcomes (later on)
+* options ambiguous
+* unequal options
+* fine-grained choices
+* surprising outcomes (later on)
 
 
+Story should organically emerge, not be heavily handedly plotted
 
-story should organically emerge, not be heavily handedly plotted
-
-optimize for shenanigans
+Optimize for shenanigans
 
 
-countdowns and escalations
-    sanity, alert levels,
+countdowns and escalations: sanity, AI alert levels
 
 side quests like item in parts to put together
-    adds more motivation to look around
-    can be new info about an area, causing them to backtrack or see something new there next time
+* adds more motivation to look around
+* can be new info about an area, causing them to backtrack or see something new there next time
 
 
-
-Tactics and situations should favor player, game's hard enough as it is, especially with permadeath
-
+Tactics and situations should favor player, game's hard enough as it is, especially with permadeath.
 
 
 "In the works of many OSR writers, though, I've noticed that ruin tends to be something which operates on every level: not just in the boringly literal form of physically ruined buildings, but also biological ruins (decaying corpses, malfunctioning ecosystems, unstable mutations, degenerate bloodlines), social ruins (fallen empires, disintegrating social orders, lost knowledge, dying traditions), moral ruins (madness, perversion, fanaticism, corruption), and so on. Their works are full of broken machines that no longer function, lost knowledge which no-one understands, degenerate clans sinking into feral barbarism, once-brilliant minds declining into madness, and scavengers living among the corpses of giants. Their preferred fauna are vermin and scavengers: frogs, snakes, rats, toads, insects, and spiders. Their preferred flora are usually mushrooms and fungi. Frequently-used motifs include rust, cannibalism, insanity, mutation, disintegration, mutilation, and biological decay. Rather than a perfectly healthy tribe of orcs practicing perfectly functional evil magic, their ruin-settings are more likely to be inhabited by clans of mad and degenerate morlocks practicing weird semi-functional cargo-cult sorcery based on badly-misunderstood fragments of ancient knowledge that they found scratched onto the dungeon walls. They don't just live in ruins: they have ruined bodies, ruined minds, ruined societies, and sometimes even ruined souls, as well.
@@ -619,22 +614,15 @@ Tactics and situations should favor player, game's hard enough as it is, especia
 'pathetic aesthetic' - using 'pathetic' in the old sense of the word, as something capable of arousing feelings of pity or pathos in its audience. But that's only half of it. The fear and vulnerability of its protagonists - and of many of its antagonists, come to that - can and should arouse pathos, although it can also be played for comedy value. But the immense mismatch between their fragile, mortal lives and their huge and ancient surroundings also inspires feelings of awe and grandeur: the aesthetic which used to be known as 'the sublime'. A man bleeding to death in a gutter is pathetic. A man bleeding to death in a gutter in the middle of a pre-human city of mile-high spires combines pathos with sublimity.
 
 (The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"
+-- http://udan-adan.blogspot.com/2016/09/osr-aesthetics-of-ruin.html?m=1
 
 
-teach history of the period
-
-
-
-player can succeed while their character fails - mainly by the learning meta
-
-
+Player can succeed while their character fails - mainly by the learning meta
 
 
 "Deny the urge to take inventory items away from the player without a legitimate reason."
 * on damage, drop it
 * magpie take it, can be recovered
-
-
 
 
 
@@ -644,24 +632,12 @@ competing objectives and strategic commitment
 * can leverage an ambiguous future
 
 
-
-is there a way we can increase the mastery loop for this skill?
-
-
-question of where's the locus of control?
-    at some point, player controls other characters, and even the state of the world with their new narrative power (fortress mode)
+Is there a way we can increase the mastery loop for this skill?
 
 
+Sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat area. Cue music and everything...then...no threat
 
-
-
-sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat areas
-	cue music and everything then...no threat
-
-something in the world should appear at times it should not
-    including one single breach of saferoom ettiquette, towrads the end
-
-
+Something in the world should appear at times it should not, including maybe one single breach of saferoom ettiquette, towrads the end.
 
 
 "As for ecology, a megadungeon should have a certain amount of
@@ -682,10 +658,12 @@ be used. Torches, lanterns, and magic swords will illuminate the way,
 but they also allow monsters to "see" the users so that monsters will
 never be surprised unless coming through a door. Also, torches can be
 blown out by a strong gust of wind. Monsters are assumed to have
-permanent infravision as long as they are not serving some character.
+permanent infravision as long as they are not serving some character."
+--http://www.philotomy.net/musing/mythic_underworld/
 
 TLDR: It's a way of seeing megadungeons as mythical places, that is, highly symbolic spaces that are unexplained (and unexplainable) where things are wholly different than the overworld both in scope and how reality unfolds. The more you delve into them, the more the mystery and mythical aspect thickens.
 Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."
+-- https://www.reddit.com/user/Hispalensis/
 
 https://en.wikipedia.org/wiki/Katabasis#Trip_into_the_underworld
 https://en.wikipedia.org/wiki/Underworld
@@ -701,13 +679,7 @@ The concept even explains why a living dungeon might offer adventurers clues to 
 Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
 
 For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."
+--DMDavid
 
 Darkness is hateful, sticking doors etc to make it difficult for you to progress
-
-
-
-KENDARR:
-I like the AI idea but 1 thing annoys me - "you can't do anything but restart".
-Every encounter should feel impossible, but beatable. If I can't help but kill my self or just, ESC, Restart, I think that will ruin a lot. Not saying people won't do that, but that being the only way is kinda dull IMO.
-
 
