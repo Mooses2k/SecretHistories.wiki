@@ -466,3 +466,248 @@ for save/load:
 ### 3.5. CHEATS AND EASTER EGGS
 
 Collaborators only.
+
+### 3.6 UNSORTED
+
+### FUN
+
+game design first
+if it's not fun, then it's only for the story
+
+what are the elements of fun?
+It's like a CDDA or IA or Delver
+playing with doors, strategy for controlling the space
+progressing through levels by lighting your way
+exploring the realistically generated rooms and the stories they tell
+reaction rolls and NPC communication with voice recognitiona and GPT-3 lol
+great stealth and tactical combat
+really fucking scary at times
+
+
+
+
+
+
+
+### DETECTIVE GAMEPLAY
+detective game
+    gather information
+        find clues
+        question people
+    expose lies
+    follow leads
+    find connections
+    make deductions
+    make accusation
+
+Grimoire is good example or literally allow any topics
+Ace Attorney for objections
+give the tools to point out contradictions and connections
+    Contradiction does it well
+Papers Please system might work really well in murder mystery game
+    ability to choose any two pieces of text or pictures
+Discworld Noir - any two notes can be connected, but still gives away answer with what it considers important
+require player type stuff in?
+    Her Story is best detective game maybe
+    typing in terms leads to new connections
+    type new search terms of places in find address to visit
+scanning through newspapers for relevant articles (GPT-3 generation of the rest of the stories)
+    Sherlock Holmes: Consulting Detective
+make an accusation - pick out most important pieces of evidence or put in the killer, the method, the tool like Obra Dinn, motivation, status (Unknown, Alive, Killed, Suicide)
+
+
+
+
+
+
+
+
+### STOPPING GRINDING/SQUIRRELING/CACHEING/UNFUN STRATEGIC OPTIMA
+Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference?
+	Maybe promote the idea that behind secret passages is good.
+Maybe want to force no ascension til done by insisting on not going up stairs
+	Maybe a "I Can't Escape" moment early? Corny
+AB test Tendency to squirrel if don’t enforce that
+    stress timer for anti-hoarding
+    No overall mission timer (that the player doesn't set), stressful, there should be moments of calm
+have the player voice and even enemy behavior react to hoarding. Like, ideally, player stores the crystal for later pickup on ascension, but enemies could find it first
+
+
+
+
+
+
+## SOME DESIGN GOALS - probably to wiki
+'cursed' problems
+    unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game
+        of experiences during game and objectives/driving forces
+    what are the core player promises in my game?
+        ...
+    solutions:
+        barriers - make stuff impossible if don't want player to do it
+        gates - hide bad states behind challenge
+        carrots - incentivize avoiding the bad states
+        s'mores - make it fun
+    consider World Impact
+        can a system overtake the world?
+        can a system become extinct?
+        how does this impact my narrative?
+
+
+
+be light handed setting explicit goals for the player; sense of curiosity, exploration, and wonder (and horror) is the goal
+    a goal you set yourself is way more powerful than a goal someone sets for you
+    let the player walk out, warning them that this will end the game, basically, but allow it
+    exploration and creative puzzle solving
+    better to use large, overarching goals players can complete however they want
+    focus on personal bests, scoring afterwards
+    rewards that are a surprise, low value, and intrinsicly tied to the action are the best (and intermittent)
+    make secrets good enough and rewarding, usually magic and maybe important info
+    provide high level of agency
+
+
+like the hunter and hunted with the great bear from The Long Dark
+Many levels will have just one creature, to make the encounter more like Monstrum. More tense (hunter levels...or rather, hunted levels)
+
+
+
+mix the pillars of gameplay to change up pacing
+
+Ico - Design by Subtraction
+    find the core, ruthlessly prune the rest
+        exploration and curiosity
+        stealth and fleeing from things you can't defeat
+        mastering your environment
+    Knave's design of you are (and can do) what you have, no skills etc is
+    no crafting, minimal inventory, side missions (other than discovering what's really going on)
+
+
+
+embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well)
+
+in general, sense of direction is 'downwards' and when in doubt about where to go, it's explore branches and move downwards
+
+
+do more with invisible choices - https://www.youtube.com/watch?v=6HZuSzlN2eI
+    options ambiguous
+    unequal options
+    fine-grained choices
+    surprising outcomes (later on)
+
+
+
+story should organically emerge, not be heavily handedly plotted
+
+optimize for shenanigans
+
+
+countdowns and escalations
+    sanity, alert levels,
+
+side quests like item in parts to put together
+    adds more motivation to look around
+    can be new info about an area, causing them to backtrack or see something new there next time
+
+
+
+Tactics and situations should favor player, game's hard enough as it is, especially with permadeath
+
+
+
+"In the works of many OSR writers, though, I've noticed that ruin tends to be something which operates on every level: not just in the boringly literal form of physically ruined buildings, but also biological ruins (decaying corpses, malfunctioning ecosystems, unstable mutations, degenerate bloodlines), social ruins (fallen empires, disintegrating social orders, lost knowledge, dying traditions), moral ruins (madness, perversion, fanaticism, corruption), and so on. Their works are full of broken machines that no longer function, lost knowledge which no-one understands, degenerate clans sinking into feral barbarism, once-brilliant minds declining into madness, and scavengers living among the corpses of giants. Their preferred fauna are vermin and scavengers: frogs, snakes, rats, toads, insects, and spiders. Their preferred flora are usually mushrooms and fungi. Frequently-used motifs include rust, cannibalism, insanity, mutation, disintegration, mutilation, and biological decay. Rather than a perfectly healthy tribe of orcs practicing perfectly functional evil magic, their ruin-settings are more likely to be inhabited by clans of mad and degenerate morlocks practicing weird semi-functional cargo-cult sorcery based on badly-misunderstood fragments of ancient knowledge that they found scratched onto the dungeon walls. They don't just live in ruins: they have ruined bodies, ruined minds, ruined societies, and sometimes even ruined souls, as well.
+
+'pathetic aesthetic' - using 'pathetic' in the old sense of the word, as something capable of arousing feelings of pity or pathos in its audience. But that's only half of it. The fear and vulnerability of its protagonists - and of many of its antagonists, come to that - can and should arouse pathos, although it can also be played for comedy value. But the immense mismatch between their fragile, mortal lives and their huge and ancient surroundings also inspires feelings of awe and grandeur: the aesthetic which used to be known as 'the sublime'. A man bleeding to death in a gutter is pathetic. A man bleeding to death in a gutter in the middle of a pre-human city of mile-high spires combines pathos with sublimity.
+
+(The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"
+
+
+teach history of the period
+
+
+
+player can succeed while their character fails - mainly by the learning meta
+
+
+
+
+"Deny the urge to take inventory items away from the player without a legitimate reason."
+* on damage, drop it
+* magpie take it, can be recovered
+
+
+
+
+
+competing objectives and strategic commitment
+* clarify tradeoffs
+* ensure a balance of goals
+* can leverage an ambiguous future
+
+
+
+is there a way we can increase the mastery loop for this skill?
+
+
+question of where's the locus of control?
+    at some point, player controls other characters, and even the state of the world with their new narrative power (fortress mode)
+
+
+
+
+
+sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat areas
+	cue music and everything then...no threat
+
+something in the world should appear at times it should not
+    including one single breach of saferoom ettiquette, towrads the end
+
+
+
+
+"As for ecology, a megadungeon should have a certain amount of
+verisimilitude and internal consistency, but it is an underworld: a place where the normal laws of reality may not apply, and may be bent,
+warped, or broken. Not merely an underground site or a lair, not sane,
+the underworld gnaws on the physical world like some chaotic cancer.
+It is inimical to men; the dungeon, itself, opposes and obstructs the
+adventurers brave enough to explore it. For example, consider the
+OD&D approach to doors and to vision in the underworld:
+Generally, doors will not open by turning the handle or by a push.
+Doors must be forced open by strength...Most doors will automatically
+close, despite the difficulty in opening them. Doors will automatically
+open for monsters, unless they are held shut against them by
+characters. Doors can be wedged open by means of spikes, but there
+is a one-third chance (die 5-6) that the spike will slip and the door will
+shut...In the underworld some light source or an infravision spell must
+be used. Torches, lanterns, and magic swords will illuminate the way,
+but they also allow monsters to "see" the users so that monsters will
+never be surprised unless coming through a door. Also, torches can be
+blown out by a strong gust of wind. Monsters are assumed to have
+permanent infravision as long as they are not serving some character.
+
+TLDR: It's a way of seeing megadungeons as mythical places, that is, highly symbolic spaces that are unexplained (and unexplainable) where things are wholly different than the overworld both in scope and how reality unfolds. The more you delve into them, the more the mystery and mythical aspect thickens.
+Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."
+
+https://en.wikipedia.org/wiki/Katabasis#Trip_into_the_underworld
+https://en.wikipedia.org/wiki/Underworld
+
+"Dungeons had one-way doors and gently sloping corridors that lured prey deeper and closer to their deaths. Did the architects of these dungeons aim to foil explorers, or do the walls themselves bend to snare them? Was the door you went through earlier one-way or just gone now.
+
+Other special dungeons, known as ‘living dungeons,’ rise spontaneously from beneath the underworld, moving upward steadily toward the surface as they spiral across the map. Living dungeons don’t follow any logic; they’re bizarre expressions of malignant magic.
+
+The game charges heroic adventurers with the goal of slaying living dungeons. “Some living dungeons can be slain by eliminating all their monsters. Others have actual crystalline hearts, and can be slain by specific magic rituals whose components and clues can be found among their corridors and chests.”
+
+The concept even explains why a living dungeon might offer adventurers clues to its secrets. “More than one party of adventurers has observed that most living dungeons have some form of a death wish.”
+
+Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
+
+For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."
+
+Darkness is hateful, sticking doors etc to make it difficult for you to progress
+
+
+
+KENDARR:
+I like the AI idea but 1 thing annoys me - "you can't do anything but restart".
+Every encounter should feel impossible, but beatable. If I can't help but kill my self or just, ESC, Restart, I think that will ruin a lot. Not saying people won't do that, but that being the only way is kinda dull IMO.
+
+
