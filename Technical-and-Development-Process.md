@@ -69,6 +69,13 @@ MSG for PCG
         release generative content safely
         visualize generators
 
+WFC is not magic, it needs input. You might find it very helpful to:
+* Draft, on paper, 10-15 different configurations that you're happy with. Or look from other games
+* Have a careful look of the patterns and identify rules in the configurations that you created. E.g. "nothing is blocking the door", or "two columns should not be touching each other"
+* Figure out and write up the algorithm that applies those rules/patterns
+* Run algorithm. If not happy enough, goto 2 and refine further
+
+
 ### 7.6 Art standards
 
 2k or 4k textures are okay
