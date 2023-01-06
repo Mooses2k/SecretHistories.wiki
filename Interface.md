@@ -47,7 +47,7 @@ Default FOV on PC will be a claustrophobic 75*
 Movement
 * WASD - directional movement
 * Shift - sprint/dodge (loud, reduces stamina)
-* C or LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch)?
+* C or LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
 * Space - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
 
 Inventory
