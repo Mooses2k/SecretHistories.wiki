@@ -54,8 +54,8 @@ Inventory
 * I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield hotbar item in main hand or, if in hand, holsters numbered item from main-hand
 * Mousewheel - change hotbar item selected in main-hand
-* T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita))
-* Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita)
+* T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
+* Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
 * H - holster offhand item?
 * G - (optional) select with empty hand or non-lightsource-carrying hand preferred throwable consumable (G for grenade)
 * G (held) - (optional) set hotbar slot for preferred throwable consumable
