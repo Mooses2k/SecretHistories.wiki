@@ -2,15 +2,13 @@
 
 ### 2.1. GAME CONCEPT
 
-It takes place in 1894, and begins in the Greenwich Observatory, London, upon the re-discovery of a comet, not seen for 500 some years. A piece supposedly broke off and struck ground in Yorkshire, whereupon a church was built. The clergy dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they gradually were driven mad, and that church lies in ruins today. 
+It is 1894 in Greenwich, England. A comet not seen for some 500 years has been rediscovered. During its last visit, a piece broke off and struck ground in Yorkshire near Ribblehead, whereupon a church was built. The clergy there dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they were gradually driven mad by what they found, and that church lies in ruins today. 
 
-As a knave and professional graverobber, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. It's a first-person roguelite with stealth and combat elements. Realistic light-sources and doors are important parts of the gameplay. 
+As a knave and professional graverobber, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. This is a first-person roguelite with stealth and combat elements. You must light your way through the underground and use the environment to your advantage if you hope to succeed.
 
-It uses the SCP Foundation mythos. It will initially be single player, though I hope to eventually do a rewrite to Godot version 4 that includes coop multiplayer, down the road.
+This game builds on the SCP Foundation mythos. It will initially be single player, though with a Godot 4 rewrite, it will eventually include co-op multiplayer down the road. I hope this game serves as a system for other authors to make their own adventures in the OSR D&D and other dark fantasy and sci-fi roleplaying genre. 
 
-Simulationist dungeon delving
-
-Just pre-1900 Cthulhu Mythos- and SCP-inspired FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. Eventually broken into a number of different stories with different player characters with an overarching plot about a millennialist cult operating in London and its surroundings.
+Simulationist dungeon delving - Victorian era, SCP-inspired FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. 
 
 Cosmic horror with absolutely no tentacles.
 
@@ -148,6 +146,8 @@ Table-top RPGs & other fiction
 * Death Frost Doom
 * Call of Cthulhu
 * Delta Green
+* Eclipse Phase
+* Mothership
 * Mork Borg
 * Stygian Library
 
