@@ -13,8 +13,7 @@ Programming
 Art
 * Kendarr
 * Wrothtyr
-* itch.io etc artists (add as download)
-* Sketchfab models licenses found in resources folder
+* itch.io, Sketchfab, etc models licenses found in resources folder
 
 Writing
 * Mooses2k
@@ -53,7 +52,7 @@ Credits to some of the many, great inspirational games [here](https://github.com
 Content relating to the SCP Foundation, including the SCP Foundation logo, is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com/ and its authors. Secret Histories, being derived from this content, is hereby released under the compatible license: GPLv3. 
 
 Secret Histories, a completely forgettable game
-Copyright (C) 2022  Mooses2k
+Copyright (C) 2023  Mooses2k
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
