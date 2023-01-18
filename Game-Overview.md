@@ -82,12 +82,12 @@ Game is 100% free culture - GPL3 and Creative Commons
 Realtime action RPG/roguelite
 * Teleglitch
 * Noct
-* Hotline Miami
 * Hades
 * Curse Of The Dead Gods
 * Unexplored
 * Heat Signature
 * Delver
+* Void Bastards
 
 Depth of simulation, procedural
 * CDDA
@@ -97,9 +97,11 @@ Depth of simulation, procedural
 * STALKER
 * Eldritch
 * Caves of Qud
+* DCSS
 * Shadows of Doubt
 * Smart Kobold
 * AI Dungeon
+* The Long Dark
 
 Meaty, physical, detailed
 * Receiver
@@ -107,22 +109,29 @@ Meaty, physical, detailed
 * Dead Cells
 * Hunt: Showdown
 * Return of the Obra Dinn
+* Control
 
-Style: dark, gritty, Souls
+Style: dark, gritty, Soulsy
+* Pathways Into Darkness
 * Dark Souls
+* Mortal Shell
 * Amnesia
 * Infra Arcana
-* Call of Cthulhu
-* Katana Zero
-* The Forest
+* Kairo
+* NaissencE 
 * I Can't Escape
+* Blood
+* Hotline Miami
+* Katana Zero
+* Ring of Pain
+* The Forest
 
-Variety of locations and stories, PC internal monologue
-* different time periods and missions ala Nocturne
+Variety of locations, time periods, and stories, PC internal monologue
 * Thief
 * Cultist Simulator
+* Nocturne
 * Dark Pictures Anthology
-* SCP
+* Kentucky Route Zero
 
 Co-op
 * Alien Swarm
@@ -130,3 +139,23 @@ Co-op
 * GTFO
 * Left4Dead
 * Vermintide
+
+Table-top RPGs & other fiction
+* SCP Foundation
+* Veins of the Earth
+* Tomb of Horrors
+* Deep Carbon Observatory
+* Death Frost Doom
+* Call of Cthulhu
+* Delta Green
+* Mork Borg
+* Stygian Library
+
+Videos
+* Pontypool
+* Kairo
+* Local58
+* Gemini Home Entertainment
+* The Mandela Catalogue
+* Bird Box
+* It Follows
