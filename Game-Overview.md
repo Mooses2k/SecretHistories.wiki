@@ -72,40 +72,38 @@ Game is 100% free culture - GPL3 and Creative Commons
 * Crab mentality and short-sightedness is a common and persistent threat
 * Teach heuristics and biases, ways societies fail
 * Colonialism/independence/racism/sexism; don't idealize nor whitewash the past, it was nasty and we’ve come a long ways
-* The danger of active SETI
+* Danger of active SETI
 * Danger of super-intelligence - being out-thought and out-planned by an entity dramatically more capable than you
 
 ### 2.7. INSPIRATIONS
 
 Realtime action RPG/roguelite
 * Teleglitch
-* Noct
-* Hades
-* Curse Of The Dead Gods
-* Unexplored
+* Eldritch
 * Heat Signature
 * Delver
 * Void Bastards
+* Unexplored
+* Noct
+* Hades
 
 Depth of simulation, procedural
 * CDDA
-* Noita for fire, water, sand, poison, etc
+* Noita
 * Monstrum
 * SCP: Containment Breach
 * STALKER
-* Eldritch
 * Caves of Qud
-* DCSS
-* Shadows of Doubt
 * Smart Kobold
 * AI Dungeon
 * The Long Dark
+* DCSS
+* Shadows of Doubt
 
 Meaty, physical, detailed
 * Receiver
 * Hellish Quart
 * Dead Cells
-* Hunt: Showdown
 * Return of the Obra Dinn
 * Control
 
