@@ -140,6 +140,7 @@ Table-top RPGs & other fiction
 * SCP Foundation
 * Veins of the Earth
 * Tomb of Horrors
+* Lair of the Lamb
 * Deep Carbon Observatory
 * Death Frost Doom
 * Call of Cthulhu
