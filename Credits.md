@@ -1,6 +1,3 @@
-Secret Histories is based on "Antimemetics Division" by "qntm": https://scp-wiki.wikidot.com/antimemetics-division-hub
-
-
 Design
 * Mooses2k
 
@@ -17,6 +14,7 @@ Art
 
 Writing
 * Mooses2k
+* Secret Histories is based on "Antimemetics Division" by "qntm": https://scp-wiki.wikidot.com/antimemetics-division-hub
 * BarmyBrad
 * Grimaldi
 
@@ -36,7 +34,7 @@ Music
 * "Dark Shadows" - Music used from https://www.FesliyanStudios.com
 
 Testing
-
+* 
 
 
 
