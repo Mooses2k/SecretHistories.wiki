@@ -65,6 +65,7 @@ Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, re
 Provide diverse tools and player should have to make-do with less than the best
 most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
 
+https://goblinpunch.blogspot.com/2023/01/puzzle-dos-and-donts-some-examples.html
 
 Thing is, this is a D&D-style adventure exploration game first, horror second. I want to avoid bullshit horror. Scripted jump-scares for the sake of boo! This game is about systems and I don't want the game to cheat in order to scare the player. Frightening moments will simply arise from the rules and setting of the game. I'm willing to have the game cheat in the player's favor to avoid bullshit perceived unfairness, but I don't want to cheat against the player. It's more fun if it all builds naturally and mostly in a way that can be mastered by a player.
 
