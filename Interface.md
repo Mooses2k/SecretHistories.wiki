@@ -72,7 +72,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
-* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?)
+* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick
 * R - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
 
 Firearm (main-hand)
