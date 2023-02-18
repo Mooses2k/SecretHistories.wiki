@@ -88,7 +88,7 @@ Realtime action RPG/roguelite
 * Hades
 
 Depth of simulation, procedural
-* CDDA
+* Cataclysm: Dark Days Ahead
 * Noita
 * Monstrum
 * SCP: Containment Breach
@@ -97,7 +97,7 @@ Depth of simulation, procedural
 * Smart Kobold
 * AI Dungeon
 * The Long Dark
-* DCSS
+* Dungeon Crawl: Stone Soup
 * Shadows of Doubt
 
 Meaty, physical, detailed
@@ -107,7 +107,7 @@ Meaty, physical, detailed
 * Return of the Obra Dinn
 * Control
 
-Style: dark, gritty, Soulsy
+Style: dark, gritty, weird, Soulsy
 * Pathways Into Darkness
 * Dark Souls
 * Mortal Shell
@@ -121,6 +121,7 @@ Style: dark, gritty, Soulsy
 * Katana Zero
 * Ring of Pain
 * The Forest
+* Rusty Lake
 
 Variety of locations, time periods, and stories, PC internal monologue
 * Thief
