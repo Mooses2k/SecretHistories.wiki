@@ -1,6 +1,27 @@
-### 8. ART ASSETS
+## 8. ART 
 
-We can use CC0, CC-BY, and CC-BY-SA, but everything we make is CC-BY-SA
+We can use CC0, CC-BY, and CC-BY-SA, but everything we make is GPLv3.
+
+### 8.0 ART STYLE
+
+Many styles have been considered, but for the horror elements, realistic was chosen.
+Dark Souls would be the most obvious touchstone. Others that were considered:
+* pixely like Noct, Noita, and Replaced? (https://www.dailymotion.com/video/x81xo6b)
+* art style could be lowpoly PSX with a pixel-art filter: https://twitter.com/malitschek/status/1408884731492581378
+
+vision obscuring and claustrophobia
+    camera shrinks closer when in tight areas
+    fog, blizzard, darkness, dusty haze, overgrowth, infestation
+
+No pictures when talking like Hotline, more like just text floating on the void like Noct
+or at very least, don't show player character
+
+It’s important that the tone is not entirely and always oppressive. It’s a game, and even for gritty games, some levity and surfacing to the shallows is needed. Hotline Miami’s or Katana Zero’s interludes are a good example. Also, not every level will be pitch black. There will be trains, ships, graveyards, mansions, etc, where you are not X number of geological strata beneath the earth.
+
+Half-Life style prefer not to take player control away during cutscenes
+
+Want to achieve the wonder and interestingness of exploring a Dark Souls level; would be nice to have a some grand set pieces, fantastic locations.
+
 
 ### 8.1. MODELS
 
