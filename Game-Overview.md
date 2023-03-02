@@ -6,11 +6,11 @@ It is 1894 in Greenwich, England. A comet not seen for some 500 years has been r
 
 As a professional treasure-hunter, grave-robber, and knave, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. This is a first-person roguelite with stealth and combat elements. You must light your way through the underground and use the environment to your advantage if you hope to succeed.
 
-This game builds on the SCP Foundation mythos. It will initially be single player, though with a Godot 4 rewrite, it will eventually include co-op multiplayer down the road. I hope this game serves as a system for other authors to make their own adventures in the OSR D&D and other dark fantasy and sci-fi roleplaying genre. 
+This game's story and some gameplay elements are based on the Antimemetics Division by qntm of the SCP Foundation mythos. It will initially be single player, though with a Godot 4 rewrite, it will eventually include co-op multiplayer down the road. I hope this game eventually serves as a system for other authors to make their own adventures in the OSR D&D and other fantasy and sci-fi roleplaying genres. 
 
 Simulationist dungeon delving - Victorian era, SCP-inspired FPS exploration, stealth, combat roguelite. Initially a single dungeon similar to Infra Arcana, but eventually having randomly generated mansions, caves, trains, ships, etc environments. 
 
-Cosmic horror with absolutely no tentacles.
+_Cosmic horror with absolutely no tentacles._
 
 
 ### 2.2. GENRE
