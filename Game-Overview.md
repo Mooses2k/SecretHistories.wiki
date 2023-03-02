@@ -34,19 +34,19 @@ Foci are combat, exploration, story, and conversation. Others are interesting ta
 
 ### 2.6. THEMES
 
-Game is 100% free culture - GPL3 and Creative Commons
+Game is 100% free culture - GPLv3 license
 
 * The darkness is alive and it hates you
 * The past is not dead, it's not even past
 * We weren't the first, but we may be the last
 * There are other histories where events occur differently; history is malleable in both directions
-* Grit, cunning, & putting the pieces together win the day
+* Grit, cunning, & understanding connections and secrets win the day
 * Science is in its infancy, dark corners of the earth are yet unexplored
 * There is no eternal victory, only eternal vigilance; this is a holding action against the abyss
 * Concepts are real things with real power
-* Cognitohazards and basilisks - Burn Before Reading is sometimes the best policy
+* Cognitohazards and basilisk attacks - Burn Before Reading is sometimes the best policy
 * Crab mentality and short-sightedness is a common and persistent threat
-* Teach heuristics and biases, ways societies fail
+* Teach heuristics and biases
 * Colonialism/independence/racism/sexism; don't idealize nor whitewash the past, it was nasty and we’ve come a long ways
 * Danger of active SETI
 * Danger of super-intelligence - being out-thought and out-planned by an entity dramatically more capable than you
