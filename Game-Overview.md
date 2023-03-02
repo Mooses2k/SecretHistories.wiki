@@ -4,7 +4,7 @@
 
 It is 1894 in Greenwich, England. A comet not seen for some 500 years has been rediscovered. During its last visit, a piece broke off and struck ground in Yorkshire near Ribblehead, whereupon a church was built. The clergy there dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they were gradually driven mad by what they found, and that church lies in ruins today. 
 
-As a knave and professional graverobber, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. This is a first-person roguelite with stealth and combat elements. You must light your way through the underground and use the environment to your advantage if you hope to succeed.
+As a professional treasure-hunter, grave-robber, and knave, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. This is a first-person roguelite with stealth and combat elements. You must light your way through the underground and use the environment to your advantage if you hope to succeed.
 
 This game builds on the SCP Foundation mythos. It will initially be single player, though with a Godot 4 rewrite, it will eventually include co-op multiplayer down the road. I hope this game serves as a system for other authors to make their own adventures in the OSR D&D and other dark fantasy and sci-fi roleplaying genre. 
 
@@ -29,31 +29,7 @@ FPS, enter the procedurally generated dungeon/mansion/graveyard/town/train/ship 
 
 Things that lurk can hear noise the player makes, and see spill-over from the player's light-source. They will flank or lay in ambush and run to gather reinforcements. Different factions will move through the level with their own objectives and reactions to other factions.
 
-Eventually:
-Vignettes between missions like Hotline Miami whereby player learns about lore and a prompt for something that needs to be done in the world. Planning for an expedition, maybe buying from an interesting supplier NPC with conversation. Overland map with random encounters based on resources and people brought along. Can upgrade character with equipment and feats.
-
 Foci are combat, exploration, story, and conversation. Others are interesting tactics, character development/item-use strategy, exploration strategy. Development of player skill rather than character skill, e.g. numbers going up.
-
-
-### 2.5. ART STYLE
-
-Many styles have been considered, but for the horror elements, realistic was chosen.
-Dark Souls would be the most obvious touchstone. Others that were considered:
-* pixely like Noct, Noita, and Replaced? (https://www.dailymotion.com/video/x81xo6b)
-* art style could be lowpoly PSX with a pixel-art filter: https://twitter.com/malitschek/status/1408884731492581378
-
-vision obscuring and claustrophobia
-    camera shrinks closer when in tight areas
-    fog, blizzard, darkness, dusty haze, overgrowth, infestation
-
-No pictures when talking like Hotline, more like just text floating on the void like Noct
-or at very least, don't show player character
-
-It’s important that the tone is not entirely and always oppressive. It’s a game, and even for gritty games, some levity and surfacing to the shallows is needed. Hotline Miami’s or Katana Zero’s interludes are a good example. Also, not every level will be pitch black. There will be trains, ships, graveyards, mansions, etc, where you are not X number of geological strata beneath the earth.
-
-Half-Life style prefer not to take player control away during cutscenes
-
-Want to achieve the wonder and interestingness of exploring a Dark Souls level; would be nice to have a some grand set pieces, fantastic locations.
 
 
 ### 2.6. THEMES
