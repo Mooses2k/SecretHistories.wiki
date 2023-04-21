@@ -98,6 +98,7 @@ Style: dark, gritty, weird, Soulsy
 * Ring of Pain
 * The Forest
 * Rusty Lake
+* Mundaun
 
 Variety of locations, time periods, and stories, PC internal monologue
 * Thief
