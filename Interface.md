@@ -23,25 +23,27 @@ Default FOV on PC will be a claustrophobic 75*
 
 ### 5.2. CONTROL SYSTEM
 
-(The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds)
+The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
 
-(better to have fewer keys, overloaded uses rather than TOO MANY KEYS)
+Better to have fewer keys, overloaded uses rather than TOO MANY KEYS!
 
-(have somebody else think up gamepad controls)
+Be able to do everything you can do in Amnesia
+    take pictures off walls, pull open drawers and cabinet doors
+    actually have to grab and pull, not single-press interact key alone
+    
+Encumbering items slow player slightly for medium-sized (sword, longgun) item he has.
 
-(encumbering items slow player slightly for medium-sized (sword, longgun) item he has)
+Item sizes: 1) tiny (keys, most ammo) - as many as you want, not equippable; 2) small (5 spikes, 3 potions, 1 pistol) - some are stackable, equippable; 3) medium (sword, longgun) - only usable in main hand, slows player and makes more visible the more they have; 4) bulky (spear, chair) - bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object; large (bookcase, table, body, door) - not equippable, just grab and draggable.
 
-(item sizes: 1) tiny (keys, most ammo) - as many as you want, not equippable; 2) small (5 spikes, 3 potions, 1 pistol) - some are stackable, equippable; 3) medium (sword, longgun) - only usable in main hand, slows player and makes more visible the more they have; 4) bulky (spear, chair) - bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object; large (bookcase, table, body, door) - not equippable, just grab and draggable)
+Accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?)
 
-(accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?))
+Have metric and imperial choice in menu, settings option to disable PC self-talk, menu option to drop or not a lit item when reloading a weapon.
 
-(Have metric and imperial choice in menu, settings option to disable PC self-talk, menu option to drop or not a lit item when reloading a weapon)
+Microphone: blowing sound to blow out candles, yell for compliance ala SWAT 4 (also in some games maybe F or Enter for this.
 
-(microphone: blowing sound to blow out candles, yell for compliance ala SWAT 4 (also in some games maybe F or Enter for this)
+Some keys are changeable for different authors writing different adventures using this system, some are kept open.
 
-(some keys are changeable for different authors writing different adventures using this system, some are kept open)
-
-(we deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) you can still drag a bookcase or something around with one item in each hand)
+We deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) IRL, you could still drag a bookcase or something around with one item in each hand.
 
 
 Movement
