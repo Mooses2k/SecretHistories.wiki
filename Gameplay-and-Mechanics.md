@@ -502,16 +502,17 @@ detective game
 Grimoire is good example or literally allow any topics
 Ace Attorney for objections
 give the tools to point out contradictions and connections
-    Contradiction does it well
+* Contradiction does it well
 Papers Please system might work really well in murder mystery game
-    ability to choose any two pieces of text or pictures
+* ability to choose any two pieces of text or pictures
 Discworld Noir - any two notes can be connected, but still gives away answer with what it considers important
 require player type stuff in?
-    Her Story is best detective game maybe
-    typing in terms leads to new connections
-    type new search terms of places in find address to visit
-scanning through newspapers for relevant articles (GPT-3 generation of the rest of the stories)
-    Sherlock Holmes: Consulting Detective
+* Her Story is best detective game maybe
+* typing in terms leads to new connections
+* type new search terms of places in find address to visit
+
+scanning through newspapers for relevant articles (GPT-3 generation of the rest of the stories), Sherlock Holmes: Consulting Detective
+
 make an accusation - pick out most important pieces of evidence or put in the killer, the method, the tool like Obra Dinn, motivation, status (Unknown, Alive, Killed, Suicide)
 
 
@@ -522,13 +523,13 @@ make an accusation - pick out most important pieces of evidence or put in the ki
 
 
 ### STOPPING GRINDING/SQUIRRELING/CACHEING/UNFUN STRATEGIC OPTIMA
-Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference?
-	Maybe promote the idea that behind secret passages is good.
-Maybe want to force no ascension til done by insisting on not going up stairs
-	Maybe a "I Can't Escape" moment early? Corny
+Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference? Maybe promote the idea that behind secret passages is good.
+
+Maybe want to force no ascension til done by insisting on not going up stairs - Maybe a "I Can't Escape" moment early? Corny
+
 AB test Tendency to squirrel if don’t enforce that
-    stress timer for anti-hoarding
-    No overall mission timer (that the player doesn't set), stressful, there should be moments of calm
+* stress timer for anti-hoarding
+* No overall mission timer (that the player doesn't set), stressful, there should be moments of calm
 have the player voice and even enemy behavior react to hoarding. Like, ideally, player stores the crystal for later pickup on ascension, but enemies could find it first
 
 
@@ -538,15 +539,19 @@ have the player voice and even enemy behavior react to hoarding. Like, ideally, 
 
 ## SOME DESIGN GOALS - probably to wiki
 'cursed' problems
+
     unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game
         of experiences during game and objectives/driving forces
+
     what are the core player promises in my game?
         ...
+
     solutions:
         barriers - make stuff impossible if don't want player to do it
         gates - hide bad states behind challenge
         carrots - incentivize avoiding the bad states
         s'mores - make it fun
+
     consider World Impact
         can a system overtake the world?
         can a system become extinct?
@@ -555,14 +560,14 @@ have the player voice and even enemy behavior react to hoarding. Like, ideally, 
 
 
 be light handed setting explicit goals for the player; sense of curiosity, exploration, and wonder (and horror) is the goal
-    a goal you set yourself is way more powerful than a goal someone sets for you
-    let the player walk out, warning them that this will end the game, basically, but allow it
-    exploration and creative puzzle solving
-    better to use large, overarching goals players can complete however they want
-    focus on personal bests, scoring afterwards
-    rewards that are a surprise, low value, and intrinsicly tied to the action are the best (and intermittent)
-    make secrets good enough and rewarding, usually magic and maybe important info
-    provide high level of agency
+* a goal you set yourself is way more powerful than a goal someone sets for you
+* let the player walk out, warning them that this will end the game, basically, but allow it
+* exploration and creative puzzle solving
+* better to use large, overarching goals players can complete however they want
+* focus on personal bests, scoring afterwards
+* rewards that are a surprise, low value, and intrinsicly tied to the action are the best (and intermittent)
+* make secrets good enough and rewarding, usually magic and maybe important info
+* provide high level of agency
 
 
 like the hunter and hunted with the great bear from The Long Dark
