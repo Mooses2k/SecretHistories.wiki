@@ -26,6 +26,8 @@ Start here-^<br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Credits>Credits</a><br>
 
+There's not enough great open-source games out there. Let's make one to remember.
+
 ![dungeon1](https://github.com/Mooses2k/SecretHistories/assets/50756427/944a73ce-ce51-4c89-8b48-43486de100d6)
 ![dungeon2](https://github.com/Mooses2k/SecretHistories/assets/50756427/558a9493-e714-452b-85f3-d985b8e85138)
 ![dungeon3](https://github.com/Mooses2k/SecretHistories/assets/50756427/aa846d59-68b3-482b-ae6b-82db059fa879)
