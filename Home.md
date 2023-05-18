@@ -34,4 +34,6 @@ Start here-^<br>
 ![pope3](https://github.com/Mooses2k/SecretHistories/assets/50756427/9258f46d-3ab2-4553-9239-673c1d2737d3)
 ![zealot](https://github.com/Mooses2k/SecretHistories/assets/50756427/028ef32c-7baf-4190-bdc1-89d9190737c1)
 
+### [Voice acting example](https://github.com/Mooses2k/SecretHistories/tree/voice_idle/resources/sounds/voices/cultists/neophyte/dylanb_vo)
+
 https://github.com/Mooses2k/SecretHistories/assets/50756427/68a4c6b2-d3f6-491d-9f6f-0aa650d4b371
