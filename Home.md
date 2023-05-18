@@ -20,7 +20,7 @@ Start here-^<br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Technical-and-Development-Process>Technical & Development Process</a><br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Assets>Game Assets</a><br>
 <br>
-<a href=https://github.com/Mooses2k/SecretHistories/wiki/Where's-the-Fun%3F>Where's the Fun?</a><br>
+[Where's the Fun?](https://github.com/Mooses2k/SecretHistories/wiki/Where's-the-Fun%3F)<br>
 <br>
 <a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
 <br>
