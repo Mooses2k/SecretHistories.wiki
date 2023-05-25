@@ -128,3 +128,6 @@ This is the group, literally empty:
 
 ![image (1)](https://user-images.githubusercontent.com/50756427/204657131-93e63336-a057-4f0b-87ca-3c77e383caeb.png)
 
+
+### How to add loot
+https://github.com/Mooses2k/SecretHistories/issues/406#issuecomment-1562871508
