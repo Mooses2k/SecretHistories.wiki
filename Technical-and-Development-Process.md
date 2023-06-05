@@ -76,6 +76,17 @@ WFC is not magic, it needs input. You might find it very helpful to:
 * Run algorithm. If not happy enough, goto 2 and refine further
 
 
+
+### PR process - how to contribute
+Here is a checklist before PRing, please record this, it's good general practice for any git project:
+* Is my code well-commented?
+* Did I name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? (when in doubt, look at how other similar things are named)
+* Did I use spaces between operators?
+* Did I put two newlines between class_name/extends and signals/consts/vars, those are funcs, and between each func, and a single newline at the end?
+* Did I prune my PR of changes I didn't intend to push?
+* Did I update my local dev from origin and merge dev into my branch and push that before PRing? 
+
+
 ### 7.6 Art standards
 
 2k or 4k textures are okay
