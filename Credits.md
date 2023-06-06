@@ -6,6 +6,7 @@ Programming
 * Mooses2k
 * Ayomide Abdulazeez
 * Gairus Niel Legaspi
+* eh_jogos
 
 Art
 * Kendarr
