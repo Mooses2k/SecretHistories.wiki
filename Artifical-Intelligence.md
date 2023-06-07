@@ -2,13 +2,29 @@
 
 ### 6.1. OPPONENT AI
 
+main job is managing player perception of our AI
+    not breaking immersion
+
+with higher fidelity models, higher expectation of AI fidelity
+    maybe have all the cultists have a rictus grin to force uncanny valley instead of trying to fake it
+
+for AI, start with the simplest behavior and such that makes sense
+
 Enemies may wait and aim at where they last saw you
 
-Factions for interesting dynamics in dungeon, with different attitudes to other factions
+Factions for interesting dynamics in dungeon, with different dispositions to other factions
 * Aggressive
 * Ignore
 * Avoid
 * Hunt
+* Friendly
+* Neutral
+* Hungry
+* Defender
+* Territorial
+* Flighty
+* Malevolent
+* Trapper
 * etc
 
 States for enemies
@@ -19,6 +35,23 @@ States for enemies
 * Positioning - Flanking/Ambushing
 * Attacking
 * Fleeing
+
+SENSES:
+Implemented senses:
+* Direct player sight
+* Footstep and object hearing
+* Touch
+
+Other ideas:
+* Tremorsense
+* Echolocation
+* Scent
+* Temperature
+* Witchsight
+* Scry/Locate Creature
+* Heartbeat sensor
+* Terahertz radar
+
 
 "How about not charging somebody with a melee weapon when they're lighting you up with a minigun from down range? God, melee AI is the absolute worst in almost every game.
 
@@ -41,6 +74,7 @@ I want the last member of the squad, with a bullet in his gut, to wait laying sl
 
 Enter to initiate chat at first, standard RPG convo menu or IF-style text parsing? Needs more design thought.
 
+OSR-style reaction rolls - not every cultist attacks on sight
 
 ### 6.3. SUPPORT AI
 
