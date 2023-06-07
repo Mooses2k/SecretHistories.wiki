@@ -60,7 +60,6 @@ Realtime action RPG/roguelite
 * Delver
 * Void Bastards
 * Unexplored
-* Noct
 * Hades
 
 Depth of simulation, procedural
@@ -100,6 +99,7 @@ Style: dark, gritty, weird, Soulsy
 * The Forest
 * Rusty Lake
 * Mundaun
+* Lost in Vivo
 
 Variety of locations, time periods, and stories, PC internal monologue
 * Thief
