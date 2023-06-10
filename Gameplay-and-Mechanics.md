@@ -532,6 +532,11 @@ AB test Tendency to squirrel if don’t enforce that
 * No overall mission timer (that the player doesn't set), stressful, there should be moments of calm
 have the player voice and even enemy behavior react to hoarding. Like, ideally, player stores the crystal for later pickup on ascension, but enemies could find it first
 
+Does cacheing make sense ever for the game progression I have planned?
+Why? For ascent, maybe - what about weapons with other ammo to come back for when exhaust others?
+
+Carrying a loot sack?
+* extra weapons and equipment and the cost of noise, speed, and inability to carry it past many obstacles...we don't want to boor people by having them take each item out individually, ferry it across, and put it back in the sack, though...
 
 
 
@@ -699,3 +704,6 @@ For me, I think the mythic underworld resonates when it feels less alive and mor
 
 Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
+
+
+Exhaustion mechanic? Stamina related? Or maybe limiting max stamina? Rest after climbing, moving through cold water (fire or rest cures), polluted air (rest cures), hot air (water or rest cures), 
