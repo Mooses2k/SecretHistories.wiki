@@ -586,6 +586,16 @@ find the core, ruthlessly prune the rest
 Knave's design of you are (and can do) what you have, no skills etc is
 * no crafting, minimal inventory, side missions (other than discovering what's really going on)
 
+Combat should still be considered somewhat of a fail state, ala Thief and OSR
+"combat is a fail state" or accurately, “combat is the near inevitable and dangerous result of player risk taking, lack of perfect knowledge, excessive caution or incaution.” 
+ 
+Character skills and mechanics must remain secondary to player ingenuity and problem solving 
+
+Supplies and equipment depletion should remain a threat and part of players’ risk v. reward calculations. 
+
+No social skills.  No Investigate, Perception, Investigation, or Trap Finding. 
+https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
+Personally, I'd say no INT, WIS, CHA too.
 
 
 Embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well).
