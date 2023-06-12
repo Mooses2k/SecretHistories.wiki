@@ -236,6 +236,50 @@ for rooms, have original purpose, and current purpose making some interesting mi
 
 floor clutter deco and other furniture should be usually placed away from walkways as defined by lines drawn between entrances to a room after required furniture placements
 
+"Orienteering challenges are the way this process of planning investigation and risk taking becomes play, and while rarely described this way are a well known part of classic dungeon crawl design. Primarily they take the form of maxims and techniques of map design, often described with the shorthand “Jaquaying the Dungeon”, after Jennell Jaquays, one of the more talented early adventure designers, and author of the excellent Caverns of Thracia. One can perhaps think of these techniques as a Dungeon Ergonomics, and like the architectural discipline, their goal is to make moving through and interacting with the dungeon more efficient.
+In a series of essays, The Alexandrian blog details these methods: non-linear dungeon design, the use of looping corridors/rooms, multiple entrances, landmarks, and the sort of vertical connectivity referred to in Underworld and Wilderness Adventures. The Alexandrian lays out an exhaustive list of these techniques, but it’s worth thinking more about why one would use them and what they accomplish while noting the ways they interact with other classic dungeon design strategies."
+-- https://thealexandrian.net/wordpress/13103/roleplaying-games/jaquaying-the-dungeon-part-2-the-jaquays-techniques
+
+Landmarks that are also highly vertical?
+Maybe for at least dungeon level [REDACTED], there's a vertical vault that takes up the whole [REDACTED] sub-level vertical, with an entrance on a random level
+Multiple entrances
+* church, secret way to get into [REDACTED] which then goes below with elevator (maybe even exotic material and the elevator goes all the way down to the top of the [REDACTED] entrance, or maybe it goes straight down the the reliquary, oh shit, and reliquary is a tower climb like Noita. Even that [REDACTED] as a secret side wall room with a [REDACTED] to an even more secret entrance, shit, maybe there's a whole 'nuther sub-dungeon that curls around the one normally available, that has only [REDACTED] stuff, no cultists
+* loose mossy ceiling somewhere outside church
+* mausoleum in graveyard?
+* closed mineshaft
+* (multiple) cave entrances
+* stream that trickles into a hill
+many different secret or non-typical ways to next level (ever having just one makes a chokepoint, which should maybe only happen at branch connections if ever); some discontinuous transitions that don't go where you expect or go more than one level down
+-- https://thealexandrian.net/wordpress/13141/roleplaying-games/jaquaying-the-dungeon-addendum-dungeon-level-connections
+* Pit
+* Pit slide
+* Trapdoor
+* Rope ladder
+* Rope tie-off point
+* Elevator & basket and pulley
+* Scree slope
+* Collapsed floor
+* Bricked up or plastered over door
+* Teleporter (trap, active, coded)
+* Transport by NPC
+* Ladder
+* Underwater (sump, redistributing water including flooding a lower level)
+* [REDACTED] tunnel
+* Swallowed and deposited by a [REDACTED] (magic required to survive)
+* Rope bridges that cross caverns that can also be explored from below.
+* A sump, a submerged bypass connecting two seemingly unrelated lakes.
+* Myst books as demiplanes
+* Combo platter - Elevators that lead to underground rivers or Ladders that take you through imperceptible teleportation effects ([REDACTED])
+* "ONE CONNECTOR, MULTIPLE LEVELS: An elevator can stop at several floors. A flight of stairs can provide exits to many different levels. A single room might contain multiple teleportation devices, or a single teleportation device might lead to different locations at different times of the day."
+* "MISLEADING STAIRS: Connectors which initially look as if they’ll take you in one direction before actually heading in the opposite direction. For example, a flight of stairs that go up one level to a sloping passage that goes back down two levels."
+* "ONE-WAY PATHS: Teleportation devices are perhaps the most common example of one-way paths, but more mundane traps and hazards can also have the same result. For example, a flight of stairs that turns into a slide. Or an underground river that sweeps PCs away in a torrential current."
+* "REMOTE ACTIVATION: A path that only becomes available once it has been activated from some remote location. For example, a lever which opens a stone panel and provides access to a staircase. Or a teleportation system which must be properly aligned. Remote activation also implies the possibility for remote deactivation, either stranding the PCs with no possibility of retreat or removing familiar paths that were taken in the past."
+divided levels/nested dungeons
+* maybe split levels
+* maybe a have-to-go-up-to-go-down part
+* see above, elevator - [REDACTED] to [REDACTED]
+minor elevation shifts (this would really help verticality)
+
 
 ### 4.2.4 TRAINING LEVEL
 
