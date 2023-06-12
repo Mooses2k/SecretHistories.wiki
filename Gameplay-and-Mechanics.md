@@ -542,7 +542,7 @@ Carrying a loot sack?
 
 
 
-## SOME DESIGN GOALS - probably to wiki
+## SOME DESIGN GOALS 
 'cursed' problems
 
     unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game
@@ -707,3 +707,10 @@ Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
 
 Exhaustion mechanic? Stamina related? Or maybe limiting max stamina? Rest after climbing, moving through cold water (fire or rest cures), polluted air (rest cures), hot air (water or rest cures), 
+
+
+
+SECRETS
+* Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
+* 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
+* "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
