@@ -18,7 +18,22 @@ Mundaun auto zoom in on paintings in center of screen and nearby while stationar
 have message history like a roguelike?
 Graveyard file shows it too
 
-Default FOV on PC will be a claustrophobic 75*
+Default FOV on PC will be a claustrophobic 70-75*
+
+
+Metro Exodus as example of all in-world UI, Red Dead Redemption 2
+Quest marker on compass strapped to wrist.
+Map attached to leather binder - manually have to find maps in world, doesn't tell you where you are on it.
+Have to find compass item too.
+Manually have to clean up and fix your stuff and yourself, manually pump or pull back springs on spike gun.
+Metro:
+* all interactions physical, tactile, in-world
+* it asks you to be aware of your situation by maintaining your equipment and scouting ahead
+* it withholds info about underlying systems to keep the mystery
+* it reacts to you and your playstyle by remembering and rewarding your actions
+Will not tell you the name of the place like in Souls or many other games
+don't tell them what to do, let player do whatever. It would actually be kind of weird to put various dungeon branch names on the screen. Player wouldn't know what it was unless told in notes or by a plaster on the screen. Maybe don't say where you are. Leave that info hidden in notes and such though.
+
 
 
 ### 5.2. CONTROL SYSTEM
@@ -46,7 +61,6 @@ Some keys are changeable for different authors writing different adventures usin
 We deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) IRL, you could still drag a bookcase or something around with one item in each hand.
 
 There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attack and can be used for firing, thrusting a weapon, thrusting forward a light-source or container to fill. RMB is manipulate/rotate so it's for aiming, cutting, moving to ADS, pickup up and dragging, rotating the wrist with some items in hands like to see the back of a photograph or pour or drink from a container. MMB is drop/throw. 4 and 5 buttons reserved for realistic reloading and weapon stuff like pull back the hammer, magazine eject, or whatever else since it can't be assumed everybody has those.
-
 
 
 Movement
@@ -127,6 +141,72 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
 * https://github.com/Mooses2k/SecretHistories/issues/268
+
+#### 5.2.1 SOME OTHER IDEAS
+
+Uses of interact button:
+* pickup item
+* hold to grab and drag including furniture, characters, dead bodies, and doors
+* context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
+
+
+Throwing knives are still E or L-Click to stab, for consistency and because you can realistically stab with them?
+
+
+Shorter grab/pickup range? Does it remove the ability to 'lean over a table to grab something?
+Much shorter and you can't pick stuff off the ground without crouching, which is, of course, realistic.
+
+
+Being grabbed and thrown or falling a certain distance can make the target rotate, including player's viewport. Press space to stand if grounded.
+
+
+Have light sources automatically pointed towards or held up to important things; enemies, writing, lever, etc?
+Auto zoom in on paintings thing can also hear what's going on in them very quietly, like Mundaun.
+
+
+Shadow/blink dodge when enabled as spell with probably space+direction, similar to what we might do for lunging in melee
+
+
+LClick melee, RClick held ADS gun - neat but too limiting for our offhand thing (Dream Cycle)
+
+
+What about: RClick is rotation, LClick is thrust or action - swing like Die by the Sword but with lock-on and remove lock-on when letting go? even with lock-on helping, Die by the Sword was so jank...
+
+
+Space aiming low for context-kick at doors and folks? Frees up LCtrl.
+Ctrl for ADS/manipulate offhand? I mean...nobody wants to have to manage much more than movement with WASD hand, but this would probably be the best key due to the pinky not affecting WASD to give the ability to rotate offhand items to pour etc
+Ctrl (held) for close eyes?
+
+
+Tab to draw and holster weapons?
+Right-click to draw item?
+LClick to interact with empty hand then? Context sensitive for punch and knock, of course.
+Left click punch/knock or push door; knock on wall to test for secret, probably F better for this
+
+
+Z (zap spell) context dependant? If falling more than ten feet, Z is always Feather Fall if you have it?
+Or maybe FeatherFall is cast ahead of time and gives an amount of on-demand low-thrust SPACE levitate
+
+
+Some inventory ideas:
+* Gloomwood and The Forest's inventory?
+* VR-style backpack?
+* Looking down at various holster/scabbard/pouch positions and F or R-click to put in appropriate hand or store it there if that slot is open. Great for VR, but yeah, probably annoying, especially for trying to look at the over-the-shoulder slots.
+* What about mousewheel for right hand items, guns...but should allow gun in left... Numbers for left hand items. But this isweird and requires mousewheel (not a big requirement?)
+
+
+PROBABLY NOT:
+Grab requires an open hand? Puts away non light source hand?, na, you can manipulate some stuff with some stuff in hand
+F is pull or take with left hand
+E is push or put in? (or punch)
+Hold Q puts away instead of swaps hands?
+
+ALT INTERACTION IDEA, basically no F key, Left-click is right-hand use
+* alt-use could be grab when context sensitive and empty hand?
+* E and R could be like L-Click and R-Click for mouse...
+* L-Click and E thrust, R-Click and R are tap to take, hold to grab
+* I think it's easier to just not do that, since it's messy to have to hold R to aim and E to shoot, for instance, but would allow more options for rotating things and melee thrust and swing
+* think more on this, main reason is reload is an important life-or-death action and we probably want the offhand automatically put away if possible to do this (having lightsource out is also life or death)
 
 
 ### 5.4 HELP SYSTEM
