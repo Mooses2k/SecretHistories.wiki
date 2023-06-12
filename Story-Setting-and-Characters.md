@@ -69,7 +69,7 @@ A survival horror game’s goal is to unsettle the player and make him/her feel 
 "When a player encounters an enemy enough times, movement patterns and such will quickly get established and the creature will become a familiar gameplay object instead of an unknown, lurking horror."
 
 "You need to allow room for the player to feel safe or experience relief in order to deliver the next startle or scare."
-* In Vivo's rest places (safe rooms)
+* Lost In Vivo's rest places (safe rooms)
 
 relatively slow pacing until few moments of great tension and franticness, usually when you have already failed to control your environment, OSR-style - plans not surviving encounter with the enemy
 
@@ -272,4 +272,4 @@ iterate with co-authors
 
 #### 4.3.2 CHARACTERS IN THIS STORY
 
-(very spoilery as it is somewhat a horror game. Though some inspirations are Monstrum, Slenderman, Infra Arcana, SCP)
+(very spoilery as it is somewhat a horror game. Though some inspirations are Monstrum, Lost In Vivo, Inscryption, Infra Arcana, SCP)
