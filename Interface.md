@@ -109,7 +109,7 @@ Interface & misc
 * **F11** and **Alt-Enter** - fullscreen / previous windowed mode toggle
 
 Map & journal interface
-(Map & journal book always in main-hand; we need to keep a hand free for a light-source)
+(Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
 * **Left-click (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on wall; then book quickly comes back to hand
 * **Left-click (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point; then book quickly comes back to hand
 * **Right-click (held)** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes, then maps in the back with latest map being last
