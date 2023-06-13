@@ -70,6 +70,94 @@ I want to shoot someone in the leg and see him fall, not dead but incapacitated.
 I want the last member of the squad, with a bullet in his gut, to wait laying slumped against some rubble, maybe even playing dead among the dead bodies, and wait for me to round the corner to collect loot. I want him to curse at me to get my attention, and when I meet his eyes, he laughs and releases the grenade spoon he'd been holding, sending us both to hell."<br>
 -- https://www.reddit.com/r/Games/comments/2r3dug/the_state_of_ai_fear_is_now_ten_years_old_its_ai/
 
+#### AI BEHAVIORS - FOR EFFECTIVENESS AND VERSIMILITUDE
+
+in traditional OSR pursuit rules: most pursue to the range of their senses (vision, hearing, scent)
+
+AI tactics:
+* flank
+* if player in light, they're in dark other than thrown torch, take thrown torch and remove from play or throw back
+* throw consumables
+* hide around corners and wait, sometimes until receive more sensory info
+* fall back to defenses and barricade door
+* Some monsters will be scared and cautious and will retreat if think they're seen, then loop around or wait for opportunity
+* Cultist can throw in bomb and close door and even spike it to kill with smoke
+Some enemies fear or avoid light, some, open flame (torch not candle)
+some characters can open doors
+
+
+feint, cut more likely to land, but opens player up for longer
+
+
+some games make enemy's first attack have no chance to hit?
+only a few enemies allowed to shoot at you at once
+
+notice changes in environment like new lights, doors in different states, furniture moved or destroyed, items gone
+AI should (usually) be predictable
+should kick away bombs, pick up weapons in environment if needed
+have the game adapt to player strategy to force changes periodically so it doesn't get boring
+* if sneaky, set more noise traps
+* if gunner, set more cover and ambushes
+
+
+have enemies listen for types of damage and react accordingly (fire makes them act differently than melee damage)
+
+simple reaction time for humans: 200ms
+go/no go reaction time for humans: 400ms
+if modeling distracted, hard to identify, complex reaction action, add more
+aiming adds time
+
+
+monsters can often open doors even if stuck, but not if blocked or barred or staked
+
+someone throwing his pistol to momentarily confuse the opponent into thinking it's a flash bang, then use that second of confusion to attack. 
+ 
+Boss cultists can kill fleeing cultists
+
+
+It'd be a lot of camping, laying in a corner, ambushing, hiding behind cover, and storming your position en masse. You know, like real players would. That might be cool from a technological perspective, but how fun will it be to play against that kind of AI. Obviously that depends on the player, but I reckon too much of a challenge takes away from the enjoyment.
+
+Think about a level where the AI just spams grenades at you while you're hiding in a building. Very lame, but smart from a human perspective. In real combat I imagine soldiers don't want to go into a room where they know there are enemies either.
+
+
+For example, you have mission to take out bandits camp in deep dark dungeon of industrial factory. Whenever enemy spot/hear you, they're turning off their flashlights and sitting quite in cover or dark corners til you make the first step. If you wait long enough, one of them will check your position, silently. And others will cover scout.
+
+Another situation, outdoor fights. Enemy will try to surround you. If you focus too much on one guy, then his mates will flank you and kill, obviously. Or simply throw couple of grenades in you (if it's safe for them), you won't survive in 90% cases. So, you have to check your back to prevent flanking.
+
+Also, NPC's AI related to their ranks and faction. High rank Military and Mercs more organized, more aggresive, they prefer to use suppressive fire when working in group.
+
+Mutants got different AI, but it's depends on the specific type of mutant. Like dogs and pseudo-dogs. Big pack of dogs always'll try to swarm you and pseudo-dogs trying to take you out in 1-2 leaps from behind or sides. When you fighting with them, you must pull back, hold dogs and keep pseudo-dogs in sight, otherwise you gonna die very quickly.
+
+
+
+Area denial and resource denial strategies
+
+Enemy chases, starts breaking down door, player can stab through
+
+[REDACTED] flee or stay at edge of light if you have a pinklight lantern
+
+NPCs can block off players or chase them to where you want them to be
+	agressively keep player away from the alt stair in borehole with the elk?
+
+Fog low to ground, sometimes cultists/etc crouch and sneak (player partially hidden in it too)
+
+
+#### AI BEHAVIORS - FOR HORROR
+(many of these tricks should be used only once per run to avoid over-familiarity)
+(things (rarely) moving quickly just at edge of vision (one of the types of VotE Darkness?))
+(Have enemy that peeks around the corner at you)
+
+Sometimes when possessed, Enemy marionettes around, slamming into stuff
+
+if the player stays in the same place for about 45 seconds, someone on the level or the one below begins moving towards them
+or maybe
+It Follows style enemy, even comes into safe room? maybe the third time
+    the [REDACTED], it's head waiting right outside the saferoom rarely
+
+have cultists/etc sometimes standing and waiting in creepy places like behind where a door would open to, or under a table or in a wardrobe
+    zombies behind grate doors
+
+
 ### 6.2. NON-COMBAT AND FRIENDLY CHARACTERS
 
 Enter to initiate chat at first, standard RPG convo menu or IF-style text parsing? Needs more design thought.
