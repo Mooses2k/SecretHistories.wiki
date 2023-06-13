@@ -102,11 +102,18 @@ Interface & misc
 * **N (tap)** - open/close hood of belt-attached lantern
 * **N (held briefly)** - toggle night-vision/darksight
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
-* **Tab (maybe) and M** - map & chalk (chalk draws with L-click, pressing Enter here will write on wall) (maybe R-click zooms in on map?)
-* **J** - journal, found documents, feats, stats, armor, tiny items, etc
+* **Tab (maybe) and M** - map & chalk (always main-hand)
+* **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
 * **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
 * **Esc** - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * **F11** and **Alt-Enter** - fullscreen / previous windowed mode toggle
+
+Map & journal interface
+* **Left-click (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on wall; then book quickly comes back to hand
+* **Left-click (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point; then book quickly comes back to hand
+* **Right-click (held)** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes, then maps in the back with latest map being last
+* **Enter** - write note on/beside page/map if possible?
+* **Tab (maybe) and M and Middle-click** - put book away and take out previous item in main-hand
 
 OPTIONAL FIREARM REALISM MODE:
 
