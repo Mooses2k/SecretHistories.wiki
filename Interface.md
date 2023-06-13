@@ -65,13 +65,14 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 
 Movement
 * WASD - directional movement
-* Shift - sprint/dodge (loud, reduces stamina); maybe kick if released without moving or holding a movement key?
+* Shift - sprint/dodge (loud, reduces stamina); maybe kick if released without moving or holding forward movement key?
 * C or LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
 * Space - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
 
 Inventory
-* I or TAB - inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
+* I or TAB - maybe holster/unholster weapon(s), maybe inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield hotbar item in main hand or, if in hand, holsters numbered item from main-hand
+Minus and Equals - maybe remove armor, remove helmet, cycle through scrolls
 * Mousewheel - change hotbar item selected in main-hand
 * T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
