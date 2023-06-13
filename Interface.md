@@ -84,6 +84,7 @@ Off-hand
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * Q - cycles through small items in inventory and sets the item to be in the off-hand
 * Q (held 1s then released) - swap items between hands
+* Ctrl - Optionally, this could be the secondary-use for offhand, allowing rotation, slashing, and even ADS
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
