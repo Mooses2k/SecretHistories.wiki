@@ -2,17 +2,11 @@
 
 ### 6.1. OPPONENT AI
 
-main job is managing player perception of our AI
-    not breaking immersion
+Main job is managing player perception of our AI - not breaking immersion
 
-with higher fidelity models, higher expectation of AI fidelity
-    maybe have all the cultists have a rictus grin to force uncanny valley instead of trying to fake it
+With higher fidelity models, higher expectation of AI fidelity - maybe have all the cultists have a rictus grin to force uncanny valley instead of trying to fake it; for now it's the perpetual shadow of their hood or masks
 
-for AI, start with the simplest behavior and such that makes sense
-
-Enemies may wait and aim at where they last saw you
-
-Factions for interesting dynamics in dungeon, with different dispositions to other factions
+FACTIONS (for interesting dynamics in dungeon, with different dispositions to other factions)
 * Aggressive
 * Ignore
 * Avoid
@@ -27,7 +21,7 @@ Factions for interesting dynamics in dungeon, with different dispositions to oth
 * Trapper
 * etc
 
-States for enemies
+BEHAVIOR STATES:
 * Idle
 * Wandering
 * Alert/Investigating
@@ -53,6 +47,8 @@ Other ideas:
 * Terahertz radar
 
 
+#### AI BEHAVIORS - FOR EFFECTIVENESS AND VERSIMILITUDE
+
 "How about not charging somebody with a melee weapon when they're lighting you up with a minigun from down range? God, melee AI is the absolute worst in almost every game.
 
 I want my suppressive anti-personnel weapons to demoralize the enemy. Make them freak out and dive behind cover, maybe even panic and drop their weapon. Maybe run away entirely if I'm far too high level for them. I want their commanding officer to shoot them in the back as they run.
@@ -70,9 +66,9 @@ I want to shoot someone in the leg and see him fall, not dead but incapacitated.
 I want the last member of the squad, with a bullet in his gut, to wait laying slumped against some rubble, maybe even playing dead among the dead bodies, and wait for me to round the corner to collect loot. I want him to curse at me to get my attention, and when I meet his eyes, he laughs and releases the grenade spoon he'd been holding, sending us both to hell."<br>
 -- https://www.reddit.com/r/Games/comments/2r3dug/the_state_of_ai_fear_is_now_ten_years_old_its_ai/
 
-#### AI BEHAVIORS - FOR EFFECTIVENESS AND VERSIMILITUDE
+Enemies may wait and aim at where they last saw you
 
-in traditional OSR pursuit rules: most pursue to the range of their senses (vision, hearing, scent)
+In traditional OSR pursuit rules: most pursue to the range of their senses (vision, hearing, scent)
 
 AI tactics:
 * flank
@@ -114,8 +110,7 @@ someone throwing his pistol to momentarily confuse the opponent into thinking it
  
 Boss cultists can kill fleeing cultists
 
-"
-It'd be a lot of camping, laying in a corner, ambushing, hiding behind cover, and storming your position en masse. You know, like real players would. That might be cool from a technological perspective, but how fun will it be to play against that kind of AI. Obviously that depends on the player, but I reckon too much of a challenge takes away from the enjoyment.
+"It'd be a lot of camping, laying in a corner, ambushing, hiding behind cover, and storming your position en masse. You know, like real players would. That might be cool from a technological perspective, but how fun will it be to play against that kind of AI. Obviously that depends on the player, but I reckon too much of a challenge takes away from the enjoyment.
 
 Think about a level where the AI just spams grenades at you while you're hiding in a building. Very lame, but smart from a human perspective. In real combat I imagine soldiers don't want to go into a room where they know there are enemies either.
 
@@ -162,6 +157,7 @@ have cultists/etc sometimes standing and waiting in creepy places like behind wh
 Enter to initiate chat at first, standard RPG convo menu or IF-style text parsing? Needs more design thought.
 
 OSR-style reaction rolls - not every cultist attacks on sight
+
 
 ### 6.3. SUPPORT AI
 
