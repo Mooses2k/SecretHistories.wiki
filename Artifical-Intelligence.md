@@ -49,6 +49,12 @@ Other ideas:
 
 #### AI BEHAVIORS - FOR EFFECTIVENESS AND VERSIMILITUDE
 
+Every encounter/opponent type will be balanced in some way. Some will be utterly and instantly lethal but have large weakness or tell such as loud or slow or, in the case of traps, for not being annoying, the more deadly the trap, the more obvious it will be made. There will still be a feeling of skill in avoiding or working around them, but we want to avoid 'unfair deaths' as much as possible, of course, especially since it's a permadeath game.
+
+Many monstrosities are hunters and are only to be avoided, not defeated; how to telegraph this?
+
+Each character remembers what they've heard and said; also, have probability weights for various things like 'enemies nearby', 'enemy is player', 'player is tough', etc
+
 "How about not charging somebody with a melee weapon when they're lighting you up with a minigun from down range? God, melee AI is the absolute worst in almost every game.
 
 I want my suppressive anti-personnel weapons to demoralize the enemy. Make them freak out and dive behind cover, maybe even panic and drop their weapon. Maybe run away entirely if I'm far too high level for them. I want their commanding officer to shoot them in the back as they run.
@@ -98,15 +104,15 @@ have the game adapt to player strategy to force changes periodically so it doesn
 
 have enemies listen for types of damage and react accordingly (fire makes them act differently than melee damage)
 
-simple reaction time for humans: 200ms
-go/no go reaction time for humans: 400ms
-if modeling distracted, hard to identify, complex reaction action, add more
-aiming adds time
+Simple reaction time for humans: 200ms. Go/no go reaction time for humans: 400ms. If modeling distracted, hard to identify, complex reaction action, add more. Aiming adds time.
 
+DF potential, fleeing and tricking enemies and surviving can be much more exciting
 
-monsters can often open doors even if stuck, but not if blocked or barred or staked
+Blocking monsters off should be a big tactic
 
-someone throwing his pistol to momentarily confuse the opponent into thinking it's a flash bang, then use that second of confusion to attack. 
+Monsters can often open doors even if stuck, but not if blocked or barred or staked
+
+Someone throwing his pistol to momentarily confuse the opponent into thinking it's a flash bang, then use that second of confusion to attack. 
  
 Boss cultists can kill fleeing cultists
 
@@ -170,6 +176,7 @@ Some traits, I think from IA and elsewhere:
 * Hover
 * Bloated
 * Resistant to b/p/s (like worm masses resist piercing which means ineffective backstabs in IA)
+* Deadened (can't feel pain)
 
 
 Track time spent searching and give up, but don't go back to idle
@@ -189,6 +196,10 @@ It Follows style enemy, even comes into safe room? maybe the third time; the [RE
 Have cultists/etc sometimes standing and waiting in creepy places like behind where a door would open to, or under a table or in a wardrobe; zombies behind grate doors
     
 Don't be predictable, don't spawn enemy right after player picks up item. Or, conversely, have a hugely signposted set piece thing and you get sniped or turned to stone as you touch it (signposted being skeletons or broken statues bits lying all around the base
+
+Upon encountering some enemies, go to 2 frames a second, camera shutter sound,  daguerrotype border, maybe color fades away
+
+An enemy you should have to look at the ground near them. Vision blanks if look at directly - one of the floating eye enemies
 
 
 ### 6.2. NON-COMBAT AND FRIENDLY CHARACTERS
