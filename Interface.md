@@ -147,6 +147,7 @@ Further info::
 Uses of interact button:
 * pickup item
 * hold to grab and drag including furniture, characters, dead bodies, and doors
+* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-Click when empty hand?)
 * context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
 
 
