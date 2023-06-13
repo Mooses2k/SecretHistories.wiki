@@ -114,11 +114,10 @@ someone throwing his pistol to momentarily confuse the opponent into thinking it
  
 Boss cultists can kill fleeing cultists
 
-
+"
 It'd be a lot of camping, laying in a corner, ambushing, hiding behind cover, and storming your position en masse. You know, like real players would. That might be cool from a technological perspective, but how fun will it be to play against that kind of AI. Obviously that depends on the player, but I reckon too much of a challenge takes away from the enjoyment.
 
 Think about a level where the AI just spams grenades at you while you're hiding in a building. Very lame, but smart from a human perspective. In real combat I imagine soldiers don't want to go into a room where they know there are enemies either.
-
 
 For example, you have mission to take out bandits camp in deep dark dungeon of industrial factory. Whenever enemy spot/hear you, they're turning off their flashlights and sitting quite in cover or dark corners til you make the first step. If you wait long enough, one of them will check your position, silently. And others will cover scout.
 
@@ -126,8 +125,8 @@ Another situation, outdoor fights. Enemy will try to surround you. If you focus 
 
 Also, NPC's AI related to their ranks and faction. High rank Military and Mercs more organized, more aggresive, they prefer to use suppressive fire when working in group.
 
-Mutants got different AI, but it's depends on the specific type of mutant. Like dogs and pseudo-dogs. Big pack of dogs always'll try to swarm you and pseudo-dogs trying to take you out in 1-2 leaps from behind or sides. When you fighting with them, you must pull back, hold dogs and keep pseudo-dogs in sight, otherwise you gonna die very quickly.
-
+Mutants got different AI, but it's depends on the specific type of mutant. Like dogs and pseudo-dogs. Big pack of dogs always'll try to swarm you and pseudo-dogs trying to take you out in 1-2 leaps from behind or sides. When you fighting with them, you must pull back, hold dogs and keep pseudo-dogs in sight, otherwise you gonna die very quickly."
+-- https://www.reddit.com/r/Games/comments/2r3dug/the_state_of_ai_fear_is_now_ten_years_old_its_ai/
 
 
 Area denial and resource denial strategies
