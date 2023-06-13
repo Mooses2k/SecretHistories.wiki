@@ -2,7 +2,7 @@
 
 ### 5.1. VISUAL SYSTEM
 
-minimum of UI (avoid bars, numbers, etc), HUD diagetic - how you're moving, bloody, dripping blood, shivering, heavy breathing, etc
+Minimum of UI (avoid bars, numbers, etc), HUD diagetic - how you're moving, bloody, dripping blood, shivering, heavy breathing, etc
 * heavy breathing for stamina?
 * bleeding and favoring limbs/wobbling for injury; shrinking, red vision
 * remembering/physically checking ammo remaining
@@ -11,7 +11,7 @@ minimum of UI (avoid bars, numbers, etc), HUD diagetic - how you're moving, bloo
 
 Mundaun auto zoom in on paintings in center of screen and nearby while stationary, with a subtle sound effect
 
-have message history like a roguelike?
+Hhave message history like a roguelike?
 Graveyard file shows it too
 
 Default FOV on PC will be a claustrophobic 70-75*
@@ -30,10 +30,9 @@ Will not tell you the name of the place like in Souls or many other games
 don't tell them what to do, let player do whatever. It would actually be kind of weird to put various dungeon branch names on the screen. Player wouldn't know what it was unless told in notes or by a plaster on the screen. Maybe don't say where you are. Leave that info hidden in notes and such though.
 
 
-
 ### 5.2. CONTROL SYSTEM
 
-The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-Click to shoot, Left-Click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
+The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-click to shoot, Left-click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
 
 Better to have fewer keys, overloaded uses rather than TOO MANY KEYS!
 
@@ -49,9 +48,9 @@ Accessible, have left-hand mouse bind as well; what else? options to not hold ke
 
 Have metric and imperial choice in menu, settings option to disable PC self-talk, menu option to drop or not a lit item when reloading a weapon.
 
-Microphone: blowing sound to blow out candles, yell for compliance ala SWAT 4 (also in some games maybe F or Enter for this.
+Microphone: blowing sound to blow out candles, yell for compliance ala SWAT 4, eventually talk to NPCs. Enter for text chat. Enter Enter for make noise/yell.
 
-Some keys are changeable for different authors writing different adventures using this system, some are kept open.
+Some keys are changeable/kept open for different authors writing different adventures using this system.
 
 We deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) IRL, you could still drag a bookcase or something around with one item in each hand.
 
@@ -59,82 +58,82 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 
 
 Movement
-* WASD - directional movement
-* Shift - sprint/dodge (loud, reduces stamina); maybe kick if released holding forward movement key?
-* C and LAlt - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
-* Space - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
+* **WASD** - directional movement
+* **Shift** - sprint/dodge (loud, reduces stamina); maybe kick if released holding forward movement key?
+* **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
+* **Space** - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
 
 Inventory
-* 1-0 - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
-* Mousewheel - change hotbar item in main-hand; when reach end of list, empty hand
-* T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
-* Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
-* TAB - maybe weild/holster main-hand item (or maybe both weapons if weapon in both hands)
-* H - holster offhand item
-* G - (optional) throw consumable in lowest numbered slot; hand used to throw prefers an open hand, then a hand that isn't holding a lit light-source, then the main-hand
+* **1**-**0** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
+* **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
+* **T** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
+* **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
+* **TAB** - (optional) weild/holster main-hand item (or maybe both weapons if weapon in both hands)
+* **H** - (optional) holster offhand item
+* **G** - (optional) throw consumable in lowest numbered slot; hand used to throw prefers an open hand, then a hand that isn't holding a lit light-source, then the main-hand
 
 Off-hand
-* E - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
+* **E** - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
-* Q - cycles through small items in inventory and sets the item to be in the off-hand
-* Q (held half a second then released) - swap items between hands if possible
-* Ctrl - Optionally, this could be the secondary-use for offhand, allowing rotation, slashing, and even ADS, or kept free for push to talk (though we eventually want always on mic for gameplay)
+* **Q** - cycles through small items in inventory and sets the item to be in the off-hand
+* **Q (held half a second then released)** - swap items between hands if possible
+* **Ctrl** - Optionally, this could be the secondary-use for offhand, allowing rotation, slashing, and even ADS, or kept free for push to talk (though we eventually want always on mic for gameplay)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
-* Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
-* Right-click - Cut (as above but slashing motions)
-* Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
-* LCtrl - maybe if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick; also see LCtrl above in the Inventory section (undecided purpose)
-* R - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
+* **Left-click** - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
+* **Right-click** - Cut (as above but slashing motions)
+* **Right-click (held, quickly press Left-click)** - reversing curve-around-the-guard thrust
+* **LCtrl** - maybe if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick; also see LCtrl above in the Inventory section (undecided purpose)
+* **R** - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
 
 Firearm (main-hand)
-* Left-click - fire
-* Right-click - aim (typically just more accurate, slight zoom, slows movement)
-* R - reloads - attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving gun to main-hand, reloading, then moving gun back to off-hand, and taking out main-hand item
-* R (held) - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
-* B (tap) - switches sights if more than one set
+* **Left-click** - fire
+* **Right-click** - aim (typically just more accurate, slight zoom, slows movement)
+* **R** - reloads - attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving gun to main-hand, reloading, then moving gun back to off-hand, and taking out main-hand item
+* **R (held)** - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
+* **B (tap)** - switches sights if more than one set
 
 Interface & misc
-* F (easily swapped with E if preferred) & Right-click when aiming at interactable at close range - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
-* Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
-* Z (held) - select spell/scroll? possibly slowing down time
-* N (tap) - open/close hood of belt-attached lantern
-* N (held briefly) - toggle night-vision/darksight
-* B (held briefly) - binocs, spyglass? 
-* Tab (maybe) and M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
-* J - journal, found documents, feats, stats, armor, tiny items, etc
-* I - not used; reserved for bigger inventory and character sheet if other adventure authors want that
-* Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
-* F11, Alt-Enter - fullscreen / previous windowed mode toggle
+* **F (easily swapped with E if preferred) & Right-click when aiming at interactable at close range** - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
+* **Z (tap)** - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
+* **Z (held)** - select spell/scroll? possibly slowing down time
+* **N (tap)** - open/close hood of belt-attached lantern
+* **N (held briefly)** - toggle night-vision/darksight
+* **B (held briefly)** - binocs, spyglass? 
+* **Tab (maybe) and M** - map & chalk (chalk draws with L-click, pressing Enter here will write on wall) (maybe R-click zooms in on map?)
+* **J** - journal, found documents, feats, stats, armor, tiny items, etc
+* **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
+* **Esc** - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
+* **F11** and **Alt-Enter** - fullscreen / previous windowed mode toggle
 
 OPTIONAL FIREARM REALISM MODE:
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
-* Mouse-thumb - pull back hammer
-* Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
-* R - remove spent shells/ejector rod
-* E - enter new shells (with speedloader if available) (feat to do two at a time)
+* **Mouse-thumb** - pull back hammer
+* **Mouse-far-thumb** – open or close shotgun/cylinder swing out and in/magazine eject
+* **R** - remove spent shells/ejector rod
+* **E** - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Bolt-action/stripper-clip reloading (option for easy reloading with R)
-* R - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
-* E - set stripper-clip in grooves
-* Mouse-far-thumb (held) - when held, presses rounds from stripper-clip into magazine
+* **R** - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
+* **E** - set stripper-clip in grooves
+* **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
 Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option for easy reloading with R)
-* Mouse-thumb - pull back hammer
-* Mouse-far-thumb – open/close loading cover
-* R - remove spent shell
-* E - enter new shell
-* Q? Q & F? F? V? - rotate cylinder
-* V for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
+* **Mouse-thumb** - pull back hammer
+* **Mouse-far-thumb** – open/close loading cover
+* **R** - remove spent shell
+* **E** - enter new shell
+* **Q**? **Q** & **F**? **F**? **V**? - rotate cylinder
+* **V** for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
-* Mouse-far-thumb (held) - when held, gun is tilted into position
-* E - enter new shells
-* R - racks shotgun
-* Right-click - overrides aim for lever-action guns when no round is chambered in order to chamber next round
+* **Mouse-far-thumb (held)** - when held, gun is tilted into position
+* **E** - enter new shells
+* **R** - racks shotgun
+* **Right-click** - overrides aim for lever-action guns when no round is chambered in order to chamber next round
 
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
@@ -145,11 +144,11 @@ Further info::
 Uses of interact button:
 * pickup item
 * hold to grab and drag including furniture, characters, dead bodies, and doors
-* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-Click when empty hand since it kinda conflicts with the below use)
+* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-click when empty hand since it kinda conflicts with the below use)
 * context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
 
 
-Throwing knives are still E or L-Click to stab, for consistency and because you can realistically stab with them?
+Throwing knives are still E or L-click to stab, for consistency and because you can realistically stab with them?
 
 
 Shorter grab/pickup range? Does it remove the ability to 'lean over a table to grab something?
@@ -166,10 +165,10 @@ Auto zoom in on paintings thing can also hear what's going on in them very quiet
 Shadow/blink dodge when enabled as spell with probably space+direction, similar to what we might do for lunging in melee
 
 
-LClick melee, RClick held ADS gun - neat but too limiting for our offhand thing (Dream Cycle)
+L-click melee, R-click held ADS gun - neat but too limiting for our offhand thing (Dream Cycle)
 
 
-What about: RClick is rotation, LClick is thrust or action - swing like Die by the Sword but with lock-on and remove lock-on when letting go? even with lock-on helping, Die by the Sword was so jank...
+What about: R-click is rotation, L-click is thrust or action - swing like Die by the Sword but with lock-on and remove lock-on when letting go? even with lock-on helping, Die by the Sword was so jank...
 
 
 Space aiming low for context-kick at doors and folks? Frees up LCtrl.
@@ -179,8 +178,8 @@ Ctrl (held) for close eyes?
 
 Tab to draw and holster weapons?
 Right-click to draw item?
-LClick to interact with empty hand then? Context sensitive for punch and knock, of course.
-Left click punch/knock or push door; knock on wall to test for secret, probably F better for this
+L-click to interact with empty hand then? Context sensitive for punch and knock, of course.
+Left-click punch/knock or push door; knock on wall to test for secret, probably F better for this
 
 
 Z (zap spell) context dependant? If falling more than ten feet, Z is always Feather Fall if you have it?
@@ -204,8 +203,8 @@ Hold Q puts away instead of swaps hands?
 
 ALT INTERACTION IDEA, basically no F key, Left-click is right-hand use
 * alt-use could be grab when context sensitive and empty hand?
-* E and R could be like L-Click and R-Click for mouse...
-* L-Click and E thrust, R-Click and R are tap to take, hold to grab
+* E and R could be like L-click and R-click for mouse...
+* L-click and E thrust, R-click and R are tap to take, hold to grab
 * I think it's easier to just not do that, since it's messy to have to hold R to aim and E to shoot, for instance, but would allow more options for rotating things and melee thrust and swing
 * think more on this, main reason is reload is an important life-or-death action and we probably want the offhand automatically put away if possible to do this (having lightsource out is also life or death)
 
