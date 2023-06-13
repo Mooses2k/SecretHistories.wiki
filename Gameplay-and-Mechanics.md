@@ -94,6 +94,21 @@ TRAPS
 * ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
 * Blasting charges and other explosives can cause cave-in.
 
+Spying opportunities:
+* listen at doors
+* sneak and follow enemies, listen to them
+* mirror under door or around corner?
+* notes and journals left around
+* interrogation
+* galleries and overlooks
+* crawlspaces, catwalks, and bridges
+* asking other factions
+* spells and items
+* portcullises
+* large, echoy rooms
+* one-way mirrors
+* speaking tubes
+
 
 ### 3.1.4. OBJECTIVES
 
