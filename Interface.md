@@ -60,7 +60,7 @@ Some keys are changeable for different authors writing different adventures usin
 
 We deliberately choose to allow grabbing items and also picking up items and blowing out candles etc while hands are full. Two reasons: 1) less annoying, 2) IRL, you could still drag a bookcase or something around with one item in each hand.
 
-There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attack and can be used for firing, thrusting a weapon, thrusting forward a light-source or container to fill. RMB is manipulate/rotate so it's for aiming, cutting, moving to ADS, pickup up and dragging, rotating the wrist with some items in hands like to see the back of a photograph or pour or drink from a container. MMB is drop/throw. 4 and 5 buttons reserved for realistic reloading and weapon stuff like pull back the hammer, magazine eject, or whatever else since it can't be assumed everybody has those.
+There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attack and can be used for firing, thrusting a weapon, thrusting forward a light-source or container to fill. RMB is manipulate/rotate so it's for aiming, cutting, pickup and dragging, rotating the wrist with some items in hands like to see the back of a photograph or pour or drink from a container. MMB is drop/throw. 4 and 5 buttons reserved for realistic reloading and weapon stuff like pull back the hammer, magazine eject, or whatever else since it can't be assumed everybody has those.
 
 
 Movement
@@ -70,12 +70,12 @@ Movement
 * Space - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
 
 Inventory
-* I or TAB - maybe holster/unholster weapon(s), maybe inventory (and char sheet?) (if just have toolbar, is this even needed? track feats?) (maybe just have this one ESC menu to reduce keys?)
 * 1-0 - wield hotbar item in main hand or, if in hand, holsters numbered item from main-hand
 Minus and Equals - maybe remove armor, remove helmet, cycle through scrolls
 * Mousewheel - change hotbar item selected in main-hand
 * T - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * Middle-click - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
+TAB - maybe holster/unholster weapon(s)
 * H - holster offhand item
 * G - (optional) select with empty hand or non-lightsource-carrying hand preferred throwable consumable (G for grenade)
 * G (held) - (optional) set hotbar slot for preferred throwable consumable
@@ -93,7 +93,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * Left-click - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * Right-click - Cut (as above but slashing motions)
 * Right-click held, quickly press Left-click - reversing curve-around-the-guard thrust
-* LCtrl - if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick
+* LCtrl - maybe if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick
 * R - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
 
 Firearm (main-hand)
@@ -109,11 +109,11 @@ Interface & misc
 * Z - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * Z (held) - select spell/scroll? possibly slowing down time
 * N (tap) - open/close hood of belt-attached lantern
-* N (held) - night-vision/darksight
+* N (held briefly) - toggle night-vision/darksight
 * B (option for tap or held) - binocs, spyglass? (Or blindfold and earplugs? maybe P for that?)
-* Tab, M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
-* J - journal, found documents, feats, tiny items, etc
-* I - reserved for bigger inventory and character sheet if other adventure authors want that
+* Tab (maybe) and M - map & chalk (chalk draws with L-Click, pressing Enter here will write on wall) (maybe R-Click zooms in on map?)
+* J - journal, found documents, feats, stats, armor, tiny items, etc
+* I - not used; reserved for bigger inventory and character sheet if other adventure authors want that
 * Esc - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * F11, Alt-Enter - fullscreen / previous windowed mode toggle
 
@@ -122,7 +122,7 @@ OPTIONAL FIREARM REALISM MODE:
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * Mouse-far-thumb – open or close shotgun/cylinder swing out and in/magazine eject
 * R - remove spent shells/ejector rod
-* E - enter new shells (with speedloader if have) (feat to do two at a time)
+* E - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Stripper-clip Reloading (option for easy reloading with R)
 * R - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
@@ -149,7 +149,7 @@ Further info::
 Uses of interact button:
 * pickup item
 * hold to grab and drag including furniture, characters, dead bodies, and doors
-* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-Click when empty hand?)
+* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-Click when empty hand since it kinda conflicts with the below use)
 * context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
 
 
