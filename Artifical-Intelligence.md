@@ -136,6 +136,23 @@ NPCs can block off players or chase them to where you want them to be
 Fog low to ground, sometimes cultists/etc crouch and sneak (player partially hidden in it too)
 
 
+The most important part of personalities for entities encountered are: goals, allies, enemies, and plans. Whatever it takes to place them into the fabric of the setting as entities with agency.
+
+Some more behaviors
+* Standing look around
+* Melee weapon choose
+* Melee attack
+* Sprint
+* We're lit up, get out of the light
+* Ambush
+* Throw light
+* Flee
+* Wait dying
+* Flank
+
+Track time spent searching and give up, but don't go back to idle
+
+
 #### AI BEHAVIORS - FOR HORROR
 (many of these tricks should be used only once per run to avoid over-familiarity)
 (things (rarely) moving quickly just at edge of vision (one of the types of VotE Darkness?))
@@ -143,13 +160,13 @@ Fog low to ground, sometimes cultists/etc crouch and sneak (player partially hid
 
 Sometimes when possessed, Enemy marionettes around, slamming into stuff
 
-if the player stays in the same place for about 45 seconds, someone on the level or the one below begins moving towards them
+If the player stays in the same place for about 45 seconds, someone on the level or the one below begins moving towards them
 or maybe
-It Follows style enemy, even comes into safe room? maybe the third time
-    the [REDACTED], it's head waiting right outside the saferoom rarely
+It Follows style enemy, even comes into safe room? maybe the third time; the [REDACTED], it's head waiting right outside the saferoom rarely
 
-have cultists/etc sometimes standing and waiting in creepy places like behind where a door would open to, or under a table or in a wardrobe
-    zombies behind grate doors
+Have cultists/etc sometimes standing and waiting in creepy places like behind where a door would open to, or under a table or in a wardrobe; zombies behind grate doors
+    
+Don't be predictable, don't spawn enemy right after player picks up item. Or, conversely, have a hugely signposted set piece thing and you get sniped or turned to stone as you touch it (signposted being skeletons or broken statues bits lying all around the base
 
 
 ### 6.2. NON-COMBAT AND FRIENDLY CHARACTERS
