@@ -149,6 +149,28 @@ Some more behaviors
 * Flee
 * Wait dying
 * Flank
+Some traits, I think from IA and elsewhere:
+* Can open doors or probably just ‘has hands’
+* Will try to break doors when chasing
+* Tries to stay at range
+* Fears light
+* Pack tactics
+* Can try to flank
+* Can throw consumable
+* Ambusher
+* Spellcaster
+* Hosting adult parasite
+* Hive Hosting
+* spirit
+* No shadow
+* Invisible
+* Spider climb
+* Levitate
+* Fly
+* Hover
+* Bloated
+* Resistant to b/p/s (like worm masses resist piercing which means ineffective backstabs in IA)
+
 
 Track time spent searching and give up, but don't go back to idle
 
