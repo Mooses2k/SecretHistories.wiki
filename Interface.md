@@ -101,7 +101,7 @@ Interface & misc
 * **Z (held)** - select spell/scroll? possibly slowing down time
 * **N (tap)** - open/close hood of belt-attached lantern
 * **N (held briefly)** - toggle night-vision/darksight
-* **B (held briefly)** - option to have this switch to binocs, spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
+* **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
 * **Tab (maybe) and M** - map & chalk (chalk draws with L-click, pressing Enter here will write on wall) (maybe R-click zooms in on map?)
 * **J** - journal, found documents, feats, stats, armor, tiny items, etc
 * **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
