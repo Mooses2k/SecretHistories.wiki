@@ -32,7 +32,7 @@ don't tell them what to do, let player do whatever. It would actually be kind of
 
 ### 5.2. CONTROL SYSTEM
 
-The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real gun used in that hand - has the fiddliness of Receiver's guns that make them feel 'real' rather than the Left-click to shoot, Left-click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of guns have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Guns didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
+The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real firearm used in that hand - has the fiddliness of Receiver's firearms that make them feel 'real' rather than the Left-click to shoot, Left-click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of firearms have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Firearms didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
 
 Better to have fewer keys, overloaded uses rather than TOO MANY KEYS!
 
@@ -91,7 +91,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 Firearm (main-hand)
 * **Left-click** - fire
 * **Right-click** - aim (typically just more accurate, slight zoom, slows movement)
-* **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving gun to main-hand, reloading, then moving gun back to off-hand, and taking out main-hand item
+* **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving firearm to main-hand, reloading, then moving firearm back to off-hand, and taking out main-hand item
 * **R (held)** - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
 * **B (tap)** - switches sights if more than one set
 
@@ -130,7 +130,7 @@ Bolt-action/stripper-clip reloading (option for easy reloading with R)
 * **E** - set stripper-clip in grooves
 * **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
-Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option for easy reloading with R)
+Pre-swing-out-cylinder revolver reloading like the Single Action Army (option for easy reloading with R)
 * **Mouse-thumb** - pull back hammer
 * **Mouse-far-thumb** – open/close loading cover
 * **R** - remove spent shell
@@ -139,10 +139,10 @@ Pre-swing-out-cylinder Revolver Reloading like the Single Action Army (option fo
 * **V** for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
-* **Mouse-far-thumb (held)** - when held, gun is tilted into position
+* **Mouse-far-thumb (held)** - when held, firearm is tilted into position
 * **E** - enter new shells
 * **R** - racks shotgun
-* **Right-click** - overrides aim for lever-action guns when no round is chambered in order to chamber next round
+* **Right-click** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
 
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
@@ -174,7 +174,7 @@ Auto zoom in on paintings thing can also hear what's going on in them very quiet
 Shadow/blink dodge when enabled as spell with probably space+direction, similar to what we might do for lunging in melee
 
 
-L-click melee, R-click held ADS gun - neat but too limiting for our offhand thing (Dream Cycle)
+L-click melee, R-click held ADS firearm - neat but too limiting for our offhand thing (Dream Cycle)
 
 
 What about: R-click is rotation, L-click is thrust or action - swing like Die by the Sword but with lock-on and remove lock-on when letting go? even with lock-on helping, Die by the Sword was so jank...
@@ -200,7 +200,7 @@ Some inventory ideas:
 * Gloomwood and The Forest's inventory?
 * VR-style backpack?
 * Looking down at various holster/scabbard/pouch positions and F or R-click to put in appropriate hand or store it there if that slot is open. Great for VR, but yeah, probably annoying, especially for trying to look at the over-the-shoulder slots.
-* What about mousewheel for right hand items, guns...but should allow gun in left... Numbers for left hand items. But this isweird and requires mousewheel (not a big requirement?)
+* What about mousewheel for right hand items, firearms...but should allow firearm in left... Numbers for left hand items. But this isweird and requires mousewheel (not a big requirement?)
 * Minus and Equals - maybe remove armor, remove helmet, cycle through scrolls
 
 
