@@ -91,7 +91,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 Firearm (main-hand)
 * **Left-click** - fire
 * **Right-click** - aim (typically just more accurate, slight zoom, slows movement)
-* **R** - reloads - attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving gun to main-hand, reloading, then moving gun back to off-hand, and taking out main-hand item
+* **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving gun to main-hand, reloading, then moving gun back to off-hand, and taking out main-hand item
 * **R (held)** - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
 * **B (tap)** - switches sights if more than one set
 
