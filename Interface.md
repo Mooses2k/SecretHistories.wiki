@@ -115,7 +115,7 @@ Map & journal interface
 * **Right-click (held)** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end)
 * **Enter** - write note on/beside page/map if possible?
 * **Tab (maybe) and M and Middle-click** - put book away and take out previous item in main-hand
-* **B** - zoom in, book taking up whole screen to read journal writing and maps better
+* **B** and **Mouse-thumb** - zoom in, book taking up whole screen to read journal writing and maps better
 
 OPTIONAL FIREARM REALISM MODE:
 
