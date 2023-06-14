@@ -178,8 +178,9 @@ Some traits, I think from IA and elsewhere:
 * Resistant to b/p/s (like worm masses resist piercing which means ineffective backstabs in IA)
 * Deadened (can't feel pain)
 
-
 Track time spent searching and give up, but don't go back to idle
+
+https://www.lancaster.ac.uk/stor-i-student-sites/tamas-papp/2020/04/23/fear-shortest-path-for-challenging-ai/
 
 
 #### AI BEHAVIORS - FOR HORROR
