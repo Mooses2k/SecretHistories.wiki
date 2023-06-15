@@ -2,7 +2,7 @@
 
 ### 7.1. TARGET HARDWARE
 
-* Low-end gaming computer
+Low-end gaming computer
 
 
 ### 7.2. DEVELOPMENT HARDWARE AND SOFTWARE
@@ -29,13 +29,13 @@ If you're a beginner with git, feel free to [join our Discord server](https://di
 If you'd like to make a one-off art contribution, like a model, sound effect, or piece of music, feel free to just post it to our Discord server with a license file. Compatible art licenses for us are CC0, CC-BY, and CC-BY-SA and their equivalents.
 
 If you'd like to work with the project on a deeper level, you will use need to use git (there are many good GUIs for it) and download the project's files to your computer. This is a pretty good guide on [how this works](https://dev.to/codesphere/how-to-start-contributing-to-open-source-projects-on-github-534n). Here's an overview of the steps:
-* Fork the project
-* Clone to your computer
-* Checkout dev
-* Create a new branch named after the issue or feature you're working on
-* Make awesome stuff
-* Test it
-* Test any related things you might have affected
+* Fork the project.
+* Clone to your computer.
+* Checkout dev.
+* Create a new branch named after the issue or feature you're working on.
+* Make awesome stuff.
+* Test it.
+* No really...test it. Test any related things you might have affected.
 * Is your code well-commented?
 * Did you name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? When in doubt, look at how other similar things are named in the project. It's especially important to use snake_case and no capitals or special characters in filenames.
 * Did you use spaces between operators (a + b not a+b)?
@@ -54,58 +54,14 @@ The crypts dungeon is based on work by [Vazgriz](https://vazgriz.com/119/procedu
 
 We will be doing procedural room decoration too. Some examples of software that do this are Dungeon Alchemist, Houdini, and Shadows of Doubt.
 
-Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We want to avoid art fatigue.
-
-additive methods
-    tiles
-    grammars
-        templating systems for text
-        L-Systems for geometry
-        replacement grammars (Unexplored)
-    distribution
-        large stuff often has smaller stuff near it
-        footing - when two things intersect, there's some evidence, like dirt at base of tree, trim on walls to ceiling or floor
-        'greebling' - adding a bunch of texture or other stuff to stuff
-        often just just use a grid and offset a bit
-    parametric
-    interpretive
-    simulations
-
-subtractive
-    consider using seeded algorithm and whitelisting/blacklisting
-    if you can write an alg to judge quality (rank, don't just throwaway or might never reach acceptable)
-    def test for brokenness/connectivity
-    have 'search'
-        brute force
-        hill-climbing (works best with parametric)
-            (try to find maps with interesting features like double-stairs, really long stairs, etc)
-    answer set solving (Potassco Clingo)
-        don't ever try to write a solver for this, just brute force
-
-avoid the 10000 bowls of oatmeal problem
-    background can be filler and repetitive
-    important stuff has to be characterful, unique (would someone write a fanfic for this generated item?)
-
-MSG for PCG
-    allow players to name content like History's name and designation (the seed actually, of the world!); maybe individual rooms, levels, runs
-    screenshot tool
-    map export tool shows map of what player has seen maybe with annotations
-    data structures
-        everything is JSON
-        A/B test generators
-        release generative content safely
-        visualize generators
-
-WFC is not magic, it needs input. You might find it very helpful to:
-* Draft, on paper, 10-15 different configurations that you're happy with. Or look from other games
-* Have a careful look of the patterns and identify rules in the configurations that you created. E.g. "nothing is blocking the door", or "two columns should not be touching each other"
-* Figure out and write up the algorithm that applies those rules/patterns
-* Run algorithm. If not happy enough, goto 2 and refine further
+Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We want to avoid art fatigue. Background can be filler and repetitive, but important stuff has to be characterful, unique (would someone write a fanfic for this generated item?).
 
 
 ### 7.6 Art standards
 
-2k or 4k textures are okay
+Realistic and photogrammetry are good for this.
+
+2k or 4k textures are okay.
 
 I actually don't have the specs on the corner pillars, since they're pretty new and the dev has recently tweaked them. My guess is radius about 0.25m radius
 Walls are 1.5m or 3m wide, and 3m tall (more is acceptable in the Archs, Columns project, if needed
