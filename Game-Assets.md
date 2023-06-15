@@ -1,13 +1,12 @@
 ## 8. ART 
 
-We can use CC0, CC-BY, and CC-BY-SA, but everything we make is GPLv3.
+All art we use needs to be CC0, CC-BY, or CC-BY-SA
+Everything we make is CC-BY-SA 4.0 (the code is GPLv3)
+
 
 ### 8.0 ART STYLE
 
-Many styles have been considered, but for the horror elements, realistic was chosen.
-Dark Souls would be the most obvious touchstone. Others that were considered:
-* pixely like Noct, Noita, and Replaced? (https://www.dailymotion.com/video/x81xo6b)
-* art style could be lowpoly PSX with a pixel-art filter: https://twitter.com/malitschek/status/1408884731492581378
+Many styles have been considered, but for the horror elements, realistic was chosen. From here, we can use shaders and screen filters to alter art styles. Other gridmaps and models could be added by other contributors who'd like a different art style at a later time.
 
 vision obscuring and claustrophobia
     camera shrinks closer when in tight areas
@@ -33,7 +32,6 @@ You can hide the low polyness of a 3d model very easily with high quality textur
 With good textures, low poly doesn't look low poly at all.
 
 Parallax occlusion and normal mapping work wonders, along with good lightmapping.
-
 
 .455 Webley Mk I [11.55×21.7mmR]: Introduced in 1891. 265 grain (17.2 g) solid lead round-nosed bullet propelled by black powder. All subsequent .455 designs used cordite propellant. In 1894 some Mark I cartridges were loaded with cordite (identified by a case cannelure and "C" headstamp) but it was found combustion was more efficient in a shorter case.
 
@@ -269,7 +267,7 @@ for reverse engineering?
 
 ### 8.3. MODULAR KITS
 
-Make extensive use of modular kits, using free assets where possible
+We make extensive use of modular kits to procedurally build our world.
 
 modular design:
 * Wall module
@@ -279,13 +277,14 @@ modular design:
 * Floor module
 * Ceiling module
 
+The standard unit of gridspace is the 1.5m (5') cube. Two of these vertically is the usual game space, with one more above (and below) for ceiling/floor. This is appropriate for underground spaces, but can be avoided for wooden constructions with thinner floors.
+
 1.5m (5ft) and 3m (10ft prefab) standard for D&D compatibility and tight spaces
 
-3m tall standard (5m for church?), then ceiling pieces (which can be under/at/over 3m height)
 
-Each wall segment should be 0.15m (1ft = 0.3048m / half for each side)
+Each wall segment should be 0.15m (1ft = 0.3048m / half for each side). This means that with two of these 0.15m segments back to back, walls are typically 0.3m deep.
 
-Floor tiles should never rise above 0, collision should be at 0
+Floor tile meshes should never rise much above 0, collision should be at 0.
 
 In the dungeon, floors will be 1.5m tall and it blocks of either 1.5m square or 3m square. This leaves 3m of space from floor to ceiling.
 
@@ -295,7 +294,7 @@ Common prefab sizes:
 * 20'x30' room
 * 30'x30' room
 
-player about 1.8m tall x 0.3m or 0.5m wide?
+player about 1.7m tall x 0.3m wide
 
 45* maximum slope traversable
 * Skyrim team recommends 2 character widths as minimum horizontal space
@@ -310,25 +309,15 @@ mood board and palette choices for each level?
 
 ### 8.4. SOUND
 
-noise as game mechanic (detailed below)
+Like the Thief games, among others, hearing your enemies before you see them is very helpful. Both making noise and moving stealthily are useful tactics.
 
-freesound.org
+freesound.org provides many of our sound effects.
 
-https://www.kenney.nl/assets?q=audio
-
-have other links, plenty of free assets, will likely not be doing any audio creation of our own
-
-Friends will be doing voice acting
+We have many fine voice actors who've provided lines for the cultists found in the underworld.
 
 
 ### 8.5. MUSIC
 
-music?
-* ambient mostly
-* really light mood music sometimes
-* for important scene, maybe something dramatic
-* could have specific music signalling a few different enemies as a warning that the player could learn
+Music is reserved for menus, long periods of lower interaction, and for 'hunter' levels, where there is just one creature to avoid.
 
-Clocktower music was really good in Dead Cells
-
-Have a friend doing some music
+Otherwise, ambient sounds for the various dungeon branches is preferred.
