@@ -49,6 +49,11 @@ If you'd like to work with the project on a deeper level, you will use need to u
 * You'll either see your PR accepted and merged or we'll come back at ya with any changes we'd like to see before we can merge it. It's a discussion, so if you have reasons why you think the way you did it is better, tell us.
 * If you're on our Discord and this is your first contribution, let us know and we'll give you Contributor status and put you in the [Credits](https://github.com/Mooses2k/SecretHistories/wiki/Credits). You're part of the team! :) Let's make some memories...
 
+Some helpful hints:
+* Keep your main and dev branches clean. This means you can easily pull changes made to this repository into yours.
+* Create a new branch for each new feature or set of related bug fixes.
+* Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
+
 
 ### 7.5 Procedural generation
 
