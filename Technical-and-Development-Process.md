@@ -7,27 +7,54 @@
 
 ### 7.2. DEVELOPMENT HARDWARE AND SOFTWARE
 
-Godot, GDScript, GDNative in Rust is planned
+Godot, GDScript, GDNative in Rust is planned, specifically for Rapier Physics integration.
+
+Game is currently on Godot 3.5 and will move to Godot 4 after a pre-alpha demo release.
 
 
 ### 7.3. NETWORK REQUIREMENTS
 
-Will later be rebuilt with network code during a refactor to Godot 4.
+Will later be rebuilt with network code during or after a refactor to Godot 4.
 
 
 ### 7.4. DEVELOPMENT PROCESS
 
-Using Issues tracker in Github
-Could use Github Projects board, break into two-week milestones...but it didn't end up like that, Milestones are rough orders of operation.
+Story, enemies, and some secret design done in text files and released as we build it. Most of the design notes in the Github wiki (that you're reading) and using Issues by Milestone here in Github. The milestones are most like projects and we could use Github Projects board...but it didn't end up like that. Milestones are currently the rough order of progress.
 
-"We don't use a monolithic GDD that evolves during development, but rather a document that can be used by the team to get up to speed. Then, a few corrections are made to reflect the feedback or ideas of the team during the Game Design phase.
-"Once production has started, we no longer update the GDD, all new ideas go straight into the board, some of them prioritized (Priority 1 to 3, being 1 a Must do, 2 a Will do, and 3 a nice to have) and some of them into an "Ideas" column to be evaluated at a later time."
+#### Pull Request process - how to contribute
+Here is a checklist before PRing. Please take note of this, it's good general practice for any git project.
 
-Should tag some Github issues good for first timer
+If you're a beginner with git, feel free to [join our Discord server](https://discord.gg/5SWfAWd3rg) to get help.
+
+If you'd like to make a one-off art contribution, like a model, sound effect, or piece of music, feel free to just post it to our Discord server with a license file. Compatible art licenses for us are CC0, CC-BY, and CC-BY-SA and their equivalents.
+
+If you'd like to work with the project on a deeper level, you will use need to use git (there are many good GUIs for it) and download the project's files to your computer. This is a pretty good guide on [how this works](https://dev.to/codesphere/how-to-start-contributing-to-open-source-projects-on-github-534n). Here's an overview of the steps:
+* Fork the project
+* Clone to your computer
+* Checkout dev
+* Create a new branch named after the issue or feature you're working on
+* Make awesome stuff
+* Test it
+* Test any related things you might have affected
+* Is your code well-commented?
+* Did you name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? When in doubt, look at how other similar things are named in the project. It's especially important to use snake_case and no capitals or special characters in filenames.
+* Did you use spaces between operators (a + b not a+b)?
+* Did you put two newlines between class_name/extend and signals/consts/vars? How about two newlines between those and funcs, and between each func, and a single newline at the end?
+* Did you prune each of your commits of unwanted changes before committing so you don't end up PRing changes you didn't intend to make?
+* Did you update your local dev from origin and merge dev into your branch and push that before PRing? 
+* Great! Pull Request when you have a draft or think you're done. Someone with merge permissions will review it shortly. If you like, you can [join our Discord](https://discord.gg/5SWfAWd3rg) and let us know you've made a PR as well.
+* That's it for now! Take a break or start on another improvement.
+* You'll either see your PR accepted and merged or we'll come back at ya with any changes we'd like to see before we can merge it. It's a discussion, so if you have reasons why you think the way you did it is better, tell us.
+* If you're on our Discord and this is your first contribution, let us know and we'll give you Contributor status. You're part of the team! :) Let's make some memories...
+
 
 ### 7.5 Procedural generation
 
-variety is the objective, not pure random (10,000 bowls of oatmeal problem)
+The crypts dungeon is based on work by [Vazgriz](https://vazgriz.com/119/procedurally-generated-dungeons/). We intend to use other algorithms as well in the future for dungeon gen.
+
+We will be doing procedural room decoration too. Some examples of software that do this are Dungeon Alchemist, Houdini, and Shadows of Doubt.
+
+Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We want to avoid art fatigue.
 
 additive methods
     tiles
@@ -76,17 +103,6 @@ WFC is not magic, it needs input. You might find it very helpful to:
 * Run algorithm. If not happy enough, goto 2 and refine further
 
 
-
-### PR process - how to contribute
-Here is a checklist before PRing, please record this, it's good general practice for any git project:
-* Is my code well-commented?
-* Did I name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? (when in doubt, look at how other similar things are named)
-* Did I use spaces between operators?
-* Did I put two newlines between class_name/extends and signals/consts/vars, those are funcs, and between each func, and a single newline at the end?
-* Did I prune my PR of changes I didn't intend to push?
-* Did I update my local dev from origin and merge dev into my branch and push that before PRing? 
-
-
 ### 7.6 Art standards
 
 2k or 4k textures are okay
@@ -114,6 +130,7 @@ so, generic_darkwood1
 generic_rustymetal2
 asset_vodkapistol
 asset_torch
+
 
 ### 7.6.1 Blender export
 
