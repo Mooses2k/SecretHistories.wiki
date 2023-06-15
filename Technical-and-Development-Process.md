@@ -47,7 +47,7 @@ If you'd like to work with the project on a deeper level, you will use need to u
 * Great! Pull Request when you have a draft or think you're done. Someone with merge permissions will review it shortly. If you like, you can [join our Discord](https://discord.gg/5SWfAWd3rg) and let us know you've made a PR as well.
 * That's it for now! Take a break or start on another improvement.
 * You'll either see your PR accepted and merged or we'll come back at ya with any changes we'd like to see before we can merge it. It's a discussion, so if you have reasons why you think the way you did it is better, tell us.
-* If you're on our Discord and this is your first contribution, let us know and we'll give you Contributor status and put you in the Credits. You're part of the team! :) Let's make some memories...
+* If you're on our Discord and this is your first contribution, let us know and we'll give you Contributor status and put you in the [Credits](https://github.com/Mooses2k/SecretHistories/wiki/Credits). You're part of the team! :) Let's make some memories...
 
 
 ### 7.5 Procedural generation
