@@ -28,7 +28,7 @@ Start here-^<br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Credits>Credits</a><br>
 
-There's not enough great open-source games out there. Let's make some memories...
+Welcome. There's not enough great open-source games out there. Let's make some memories...
 <br>
 <br>
 Demo intro video:
