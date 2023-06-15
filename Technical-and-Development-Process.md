@@ -21,8 +21,10 @@ Will later be rebuilt with network code during or after a refactor to Godot 4.
 
 Story, enemies, and some secret design done in text files and released as we build it. Most of the design notes in the Github wiki (that you're reading) and using Issues by Milestone here in Github. The milestones are most like projects and we could use Github Projects board...but it didn't end up like that. Milestones are currently the rough order of progress.
 
-#### Pull Request process - how to contribute
+#### How to contribute
 Here is a checklist before PRing. Please take note of this, it's good general practice for any git project.
+
+Found a bug? Have a cool feature idea? Make or comment on an [Issue](https://github.com/Mooses2k/SecretHistories/issues).
 
 If you're a beginner with git, feel free to [join our Discord server](https://discord.gg/5SWfAWd3rg) to get help.
 
