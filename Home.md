@@ -46,3 +46,5 @@ https://github.com/Mooses2k/SecretHistories/assets/50756427/e31a2318-ac4f-4f8f-8
 ### [Voice acting example](https://github.com/Mooses2k/SecretHistories/tree/dev/resources/sounds/voices/cultists/neophyte/dylanb_vo)
 
 https://github.com/Mooses2k/SecretHistories/assets/50756427/68a4c6b2-d3f6-491d-9f6f-0aa650d4b371
+
+If you've got down to the bottom here and like what you see and would like to help build this game with us, please [join our Discord server](https://discord.gg/5SWfAWd3rg).
