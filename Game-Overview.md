@@ -2,7 +2,7 @@
 
 ### 2.1. GAME CONCEPT
 
-It is 1894 in Greenwich, England. A comet not seen for some 500 years has been rediscovered. During its last visit, a piece broke off and struck ground in Yorkshire near Ribblehead, whereupon a church was built. The clergy there dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they were gradually changed by what they found,. That church lies in ruins today. 
+It is 1894 in Greenwich, England. A comet not seen for some 500 years has been rediscovered. During its last visit, a piece broke off and struck ground in Yorkshire near Ribblehead, whereupon a church was built. The clergy there dug extensive crypts and tunnels seeking the fragment that struck ground. As they dug deeper, they were gradually changed by what they found. That church lies in ruins today. 
 
 As a professional treasure-hunter, grave-robber, and knave, you journey to the church near Ribblehead and descend into darkness to attempt recovery of the shard. This is a first-person roguelite with stealth and combat elements. You must light your way through the underworld and use the environment to your advantage if you hope to succeed.
 
@@ -29,7 +29,7 @@ FPS, enter the procedurally generated underworld and explore, discover secrets. 
 
 Things that lurk can hear noise the player makes, and see spill-over from the player's light-source. They will flank or lay in ambush and run to gather reinforcements. Different factions will move through the level with their own objectives and reactions to other factions.
 
-Foci are combat, exploration, story, and conversation. Others are interesting tactics, character development/item-use strategy, exploration strategy. Development of player skill rather than character skill, e.g. numbers going up.
+Foci are combat, exploration, story, and conversation. The game will allow interesting tactics, character development/item-use strategy, exploration strategy. We want to emphasize development of player skill rather than character skill, e.g. numbers going up.
 
 
 ### 2.6. THEMES
