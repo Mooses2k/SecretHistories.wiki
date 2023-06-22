@@ -37,7 +37,12 @@ Music
 Testing
 * 
 
-
+Tools Used
+* Godot
+* Blender
+* Audacity
+* GIMP
+* ShareX
 
 
 
