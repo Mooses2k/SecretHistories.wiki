@@ -17,7 +17,44 @@ Game is currently on Godot 3.5 and will move to Godot 4 after a pre-alpha demo r
 Will later be rebuilt with network code during or after a refactor to Godot 4.
 
 
-### 7.4. DEVELOPMENT PROCESS
+### 7.4 PROJECT STRUCTURE
+
+Major directories:
+* core/ai - AI
+* globals - singletons, autoloads, settings
+* resources - art generally - sound effects, voices, images, models & meshlibs, materials, fonts, texts
+* scenes - scenes and scripts - UI, objects, characters, effects, sensors, worlds
+Minor directories:
+* script_templates - pretty script guideline defaults
+* utils - scripts and tools outside the rest of the above structure
+
+#### CHARACTERS & CONTROLLERS
+* Character inherits from KinematicBody, Player and Neophyte (Cultist) inherit from Character
+* Player Controller is abstraction that allows other future controllers such as top-down or 3rd person, but for now uses FPS Control Mode
+* Cultist AI is currently a Behavior Tree with plans to move to a GOAP system
+* Needs move to a more RigidBody controller like it used to have to avoid some of the glitchy physics interactions that can come from no inertia or infinite inertia
+* Character, Player, and Neophyte are all quite messy and can be scened out and cleaned up in many ways
+
+#### WORLD GENERATION
+* Most complicated system, especially procedural navmesh generation; nevertheless, rarely a source of bugs
+* Current dungeon gen uses an adapted 2D version of https://vazgriz.com/119/procedurally-generated-dungeons/
+* Rooms are purposed then filled approriately
+
+#### OBJECTS & INVENTORY
+* Objects can have different sizes that determine how they can be interacted with. Tiny items can be held in infinite amounts, small items take up an inventory slot, medium items such as swords and longguns can only be used in the main hand and suffer penalties if anything is in the off-hand, bulky items can be equipped but not stored in inventory, large items are RigidBodies in the world to be grabbed and dragged but not equipped
+* Inventory is a complex system due to item sizes, bulky item (can equip, but can't story in inventory), empty hands, and the two that you have a main and an off-hand.
+* Frequent source of bugs
+
+#### UI
+* Needs a lot of cleanup, different HUD elements are scattered through character, player, multiple other UI and HUD places
+* Standardizing an effects system would help too
+
+#### SETTINGS
+* Settings has been revamped to a flexible system
+
+
+
+### 7.5. DEVELOPMENT PROCESS
 
 Story, enemies, and some secret design done in text files and released as we build it. Most of the design notes in the Github wiki (that you're reading) and using Issues by Milestone here in Github. The milestones are most like projects and we could use Github Projects board...but it didn't end up like that. Milestones are currently the rough order of progress.
 
@@ -55,7 +92,7 @@ Some helpful hints:
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
 
 
-### 7.5 Procedural generation
+### 7.6 Procedural generation
 
 The crypts dungeon is based on work by [Vazgriz](https://vazgriz.com/119/procedurally-generated-dungeons/). We intend to use other algorithms as well in the future for dungeon gen.
 
@@ -64,7 +101,7 @@ We will be doing procedural room decoration too. Some examples of software that 
 Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We want to avoid art fatigue. Background can be filler and repetitive, but important stuff has to be characterful, unique (would someone write a fanfic for this generated item?).
 
 
-### 7.6 Art standards
+### 7.7 Art standards
 
 Realistic and photogrammetry are good for this.
 
@@ -95,7 +132,7 @@ asset_vodkapistol
 asset_torch
 
 
-### 7.6.1 Blender export
+### 7.7.1 Blender export
 
 About the export settings for the format we are using:
 
