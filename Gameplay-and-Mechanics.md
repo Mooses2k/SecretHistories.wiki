@@ -29,24 +29,24 @@ What are the elements of fun?
 playing with doors, strategy for controlling the space
 * progressing through levels by lighting your way
 *:exploring the realistically generated rooms and the stories they tell
-* reaction rolls and NPC communication with voice recognitiona and GPT-3 lol
+* reaction rolls and NPC communication with voice recognition and GPT-3 lol
 * great stealth and tactical combat
 * really fucking scary at times
 
 
 ### 3.1.3. PUZZLE STRUCTURE
 
-survival horror puzzles = OSR challenges (therefor no illogical bullshit)
+Survival horror puzzles = OSR challenges (therefor no illogical bullshit)
 * avoid having one solution
 * make systems that allow emergent solutions to be found; physics, consumables, faction interactions, etc
 
-some puzzles should apparently require disquieting or painful solutions, digging the player's moral grave
+Some puzzles should apparently require disquieting or painful solutions, digging the player's moral grave
 * torture
 * perhaps in the end, the PC is almost unrecognizable as a moral and normal human given what they're done; they've become a monster of sorts, and it was for a greater good that only they know about
 
 with puzzles, you're not really outsmarting the forces of evil, you're not figuring these things out against their will. You're playing into their hands, they know you're here and what you're doing, and enjoying watching you try.
 
-for OSR style, restrict:
+For OSR style, to play on fear of helplessness, heavily restrict/make rare:
 * flight
 * darkvision
 * tele
@@ -60,21 +60,21 @@ Must allow dead-ending self by not having grapple, rope, pitons, climbing claws,
 There is a 'figuring out how to play the game' element to this like Inscryption or Cultist Simulator or DS
 Game does NOT hold your hand. Deadly, confusing, diagetic, unpredictable.
 
-Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys and tools for gating player is okay. 
+Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys, tools, abilities, player knowledge for gating player.
 
-Provide diverse tools and player should have to make-do with less than the best
-most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
+Provide diverse tools and player should have to make-do with less than the best.
+Most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
 
 https://goblinpunch.blogspot.com/2023/01/puzzle-dos-and-donts-some-examples.html
 
-Thing is, this is a D&D-style adventure exploration game first, horror second. I want to avoid bullshit horror. Scripted jump-scares for the sake of boo! This game is about systems and I don't want the game to cheat in order to scare the player. Frightening moments will simply arise from the rules and setting of the game. I'm willing to have the game cheat in the player's favor to avoid bullshit perceived unfairness, but I don't want to cheat against the player. It's more fun if it all builds naturally and mostly in a way that can be mastered by a player.
+Thing is, this is a D&D-style adventure exploration game first, horror second. I want to avoid bullshit horror. Scripted jump-scares for the sake of boo! This game is about systems and I don't want the game to cheat in order to scare the player. Frightening moments will simply arise from the rules and setting of the game. I'm willing to have the game cheat in the player's favor to avoid perceived unfairness, but I don't want to cheat against the player. It's more fun if it all builds naturally and mostly in a way that can be mastered by a player.
 
 Finding ladders and other ways to unlock paths back would interesting but difficult to design...
 Creating efficient pathways could be a fun part of the game with shortcuts opening up, often DCSS style go down to go up.
 
-Have no fast travel, like DS1, creates feeling of isolation
+Have no fast travel, like DS1, creates feeling of isolation.
 
-have the 'toy box' style of puzzles like in escape rooms, very physical
+Have the 'toy box' style of puzzles like in escape rooms, very physical.
 
 puzzles - don't use as locks typically unless testing for something like cleverness
 
@@ -115,11 +115,6 @@ Spying opportunities:
 Build character strength, learn player skills (git gud), defeat or temporarily inhibit rise of ancient evil. No pressure.
 
 
-### 3.1.5. GAME FLOW (flowchart)
-
-tk
-
-
 ### 3.1.6.  SKILLS FOR PLAYER TO DEVELOP
 
 Player skills
@@ -134,7 +129,7 @@ Player skills
 * Navigation and mapping, including having player draw a map as they go if they like
 * etc
 
-classic OSR D&D lessons:
+Classic OSR D&D lessons:
 * don’t split the party
 * bring help
 * keep a map
@@ -180,15 +175,15 @@ classic OSR D&D lessons:
 
 ### 3.2.1. PHYSICS
 
-Realism generally except where it’s fun to break it
+Realism generally except where it’s fun to break it.
 High impacts by weapons on ragdolls is fun and okay.
 To avoid the “action hero sloughing off bullets like pebbles” trope, we introduce luck as a factor. When your luck runs out, the next lethal attack will kill.
 
 Magic and the nature of reality – spoiled section hidden for all but collaborators.
 
-gunsmoke obscuring vision slightly like in SBTF
+Gunsmoke obscuring vision slightly like in SBTF.
 
-smoke from torches a hazard, thanks Lindybeige
+Smoke from torches a hazard, thanks Lindybeige.
 
 Would be nice: simulation like Noita of fire spreading, mainly; water too
 
@@ -198,6 +193,7 @@ Would be nice: simulation like Noita of fire spreading, mainly; water too
 Relatively slow for tension and stealth, maybe speeding up automatically in combat. Sprint possible.
 Jump and mantling.
 Crouch for cover and stealth.
+Think Thief: The Dark Project or Dishonored when adding some 'magic' abilities
 
 
 ### 3.2.3. OBJECTS
@@ -218,17 +214,17 @@ Enter to player chat but also talk with or at least initiate menu chat with NPCs
 
 COMBAT MECHANICS
 
-plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
+Plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
 
-drop and draw mechanic where can't use stuff if offhand is full; can't stow large/long items
+Drop and draw mechanic where can't use stuff if offhand is full; can't stow large/long items
 
-slow down characters when attacking so it's not so floaty, but not annoyingly locked-in like Souls
+Slow down characters when attacking so it's not so floaty, but not annoyingly locked-in like Souls
 
-pretty tight shotgun spreads except the sawed-off, just trail off damage quickly
+Pretty tight shotgun spreads except the sawed-off, just trail off damage quickly
 
-realistic ballistics are good, but only nod might be blood, gore, impact - be a little loose with these
+Realistic ballistics are good, but only nod might be blood, gore, impact - be a little loose with these
 
-ways to deal with unlikelihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? 
+Ways to deal with unlikelihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? 
 
 Gunshots are grazing as long as have luck. 
 
@@ -245,7 +241,7 @@ Meaty hits, high feeling of physicality; fairly lethal combat, yet not too annoy
 Two light rounds or one heavy round to center-mass stops a non-frenzied target;
 four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot no matter where hit (2-bore or shotgun all pellets hit)
 
-lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, but character is slowed but still able to react somewhat - but without any further action, character will die, more damage speeds it up
+Lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, but character is slowed but still able to react somewhat - but without any further action, character will die, more damage speeds it up
 
 Intelligent enemies
 * survival instinct
@@ -295,8 +291,6 @@ Difficulty is number of enemies, alarm rate, frequency of out of depth creatures
 
 
 ### 3.2.7. AUDIO & STEALTH
-
-(clean up this part)
 
 EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
 
