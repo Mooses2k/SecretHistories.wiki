@@ -24,6 +24,7 @@ Major directories:
 * globals - singletons, autoloads, settings
 * resources - art generally - sound effects, voices, images, models & meshlibs, materials, fonts, texts
 * scenes - scenes and scripts - UI, objects, characters, effects, sensors, worlds
+
 Minor directories:
 * script_templates - pretty script guideline defaults
 * utils - scripts and tools outside the rest of the above structure
@@ -123,13 +124,8 @@ Almost every room will be built in 3x3m blocks, so the random gen will basically
 Rooms may have pillars in the middle or not, but will always have pillars if >= 9m on at least one side
 Just some style info.
 
-so the material idea is something like this: atlas the modular part of the place, generic materials for anything else, and specific textures for specific assets like NPCs or hero assets
-if this is it, probably naming it like generic_material
-or asset_name
-so, generic_darkwood1
-generic_rustymetal2
-asset_vodkapistol
-asset_torch
+So the material idea is something like this: atlas the modular part of the place, generic materials for anything else, and specific textures for specific assets like NPCs or hero assets. 
+If this is it, probably naming it like generic_material or asset_name, so, generic_darkwood1, generic_rustymetal2, asset_vodkapistol, asset_torch
 
 
 ### 7.7.1 Blender export
@@ -146,7 +142,7 @@ We need to compress the ROUGHNESS, METALLIC, and AO into a single image. It look
 
 This is the door image. To do this, in GIMP, create a new file with the size of the texture, go to color > decompose > rgb. It will create another file with red green and blue channels. Blue is METALLIC. If the image uses no metallic, keep it black. GREEN is roughness and RED is AO. Just drag the textures in, and rename then to red green blue, color > compose > rgb.
 
-In this image as no metalic, and no AO:
+In this image as no metallic, and no AO:
 
 ![image](https://user-images.githubusercontent.com/50756427/204657108-432fc87b-a6f1-4d9e-b5b5-7f11c91eb305.png)
 
