@@ -84,8 +84,8 @@ AI tactics:
 * fall back to defenses and barricade door
 * Some monsters will be scared and cautious and will retreat if think they're seen, then loop around or wait for opportunity
 * Cultist can throw in bomb and close door and even spike it to kill with smoke
-Some enemies fear or avoid light, some, open flame (torch not candle)
-some characters can open doors
+* Some enemies fear or avoid light, some, open flame (torch not candle)
+* some characters can open doors
 
 
 feint, cut more likely to land, but opens player up for longer
