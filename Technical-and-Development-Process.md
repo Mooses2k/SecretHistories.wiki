@@ -81,7 +81,7 @@ If you'd like to work with the project on a deeper level, you will use need to u
 * Did you use spaces between operators (a + b not a+b)?
 * Did you put two newlines between class_name/extend and signals/consts/vars? How about two newlines between those and funcs, and between each func, and a single newline at the end?
 * Did you prune each of your commits of unwanted changes before committing so you don't end up PRing changes you didn't intend to make?
-* Did you update your local dev from origin and merge dev into your branch and push that before PRing? 
+* Did you update your local dev from origin and merge dev into your branch and push that before PRing? Scene (.tscn) merges can be especially hard - feel free to reach out on Discord for help. Often it's best to accept origin's scene and redo your changes to that scene file after the merge.
 * Great! Pull Request when you have a draft or think you're done. Someone with merge permissions will review it shortly. If you like, you can [join our Discord](https://discord.gg/5SWfAWd3rg) and let us know you've made a PR as well.
 * That's it for now! Take a break or start on another improvement.
 * You'll either see your PR accepted and merged or we'll come back at ya with any changes we'd like to see before we can merge it. It's a discussion, so if you have reasons why you think the way you did it is better, tell us.
@@ -91,6 +91,65 @@ Some helpful hints:
 * Keep your main and dev branches clean. This means you can easily pull changes made to this repository into yours.
 * Create a new branch for each new feature or set of related bug fixes.
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
+
+#### So you'd like to add a new
+Tiny item
+* A character can have an unlimited number of tiny items, things that take up no hotbar space, thus can't be equipped.
+* Tiny items are just a resource, inheriting from https://github.com/Mooses2k/SecretHistories/blob/dev/resources/tiny_items/tiny_item_data.gd
+* If there's a model that can be picked up that corresponds to this tiny item, you can add it in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/tiny_items
+* If you have a model for it, then you'll also want to make a scene for it using that model here https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/tiny that inherits from _tiny_item.tscn
+
+Melee weapon
+
+Ranged weapon
+
+Tool
+
+Consumable
+
+Bomb
+
+Refillable light-source
+
+Disposable light-source
+
+Large object/furniture
+* Models/materials go in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/large_objects in appropriate folder
+* Scenes go in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/large_objects in appropriate folder
+* Please set the mass to something reasonable in kg
+* Origin should be at what you estimate to be the center of mass
+* When in doubt, duplicate what's been done with other large objects
+
+Humanoid Character
+* To make a new NPC, you should be ready with a rigged model, all the AI behaviors you want the character to exhibit, and possibly a voice pack (can be added later)
+* Inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/characters/character.tscn
+* You'll need to have a rigged model, collisions setup on that model, sensors (direct_player_sight, sound_listener, touch_sensor, etc), AI nodes, etc.
+* Check https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/characters/cultists/neophyte.tscn as an example.
+
+AI behavior
+* Check https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/characters/cultists/neophyte.tscn as an example. The Behavior Tree AI is built using the BT nodes in a tree structure.
+* Behavior Tree scripts can be found here: https://github.com/Mooses2k/SecretHistories/tree/dev/core/ai
+
+RoomPurpose or RoomRequirement
+* https://github.com/Mooses2k/SecretHistories/pull/482
+
+Loadscreen quote
+* Add to this file: https://github.com/Mooses2k/SecretHistories/blob/dev/resources/text/loadscreen_quotes/list1.txt
+
+Voice pack
+*Visit the #sound channel on our Discord and let us know which character you'd like to do a voice for. We'll give you some test lines and advice.
+* Clean audio, no background noise. Gain should show that your voice shouldn't ever hit the top of the waveform bar. Somewhere in the middle at loudest.
+* Try to do three takes of each line with three second breaks.
+* name_the_file_in_snake_case.ogg
+* Put the files in folders based on the category of speech (idle, detection, fight, etc)
+* Try to record them all at the same distance from the mic in the same room. If something sounds mechanical or with too much echo, try somewhere else.
+* Not an exaggerated style, this is trying to be realistic, sometimes less is more here. Yes, many of the lines are pretty funny, but please play them straight, as it'll be funnier.
+
+Effect
+* Best scene out the effects - we may have a system eventually to build your own from nodes, but for now, just try to put the effects in a separate scene
+
+Anything else...
+* Well, please code up that new system for us!
 
 
 ### 7.6 Procedural generation
