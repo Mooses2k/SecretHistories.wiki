@@ -24,6 +24,7 @@ Start here-^<br>
 <br>
 [Where's the Fun?](https://github.com/Mooses2k/SecretHistories/wiki/Where's-the-Fun%3F)<br>
 <br>
+
 <a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Credits>Credits</a><br>
@@ -45,6 +46,31 @@ https://github.com/Mooses2k/SecretHistories/assets/50756427/e31a2318-ac4f-4f8f-8
 
 ### [Voice acting example](https://github.com/Mooses2k/SecretHistories/tree/dev/resources/sounds/voices/cultists/neophyte/dylanb_vo)
 
+### Animation example
 https://github.com/Mooses2k/SecretHistories/assets/50756427/68a4c6b2-d3f6-491d-9f6f-0aa650d4b371
+
+### Some interesting outstanding Issues
+
+Apologies for the stream-of-consciousness, note-taking format of many of these, please ask for any clarification you like.
+List of fun & interesting issues:
+* Saferooms https://github.com/Mooses2k/SecretHistories/issues/389
+* Hiding in furniture https://github.com/Mooses2k/SecretHistories/issues/384
+* Drawing with chalk https://github.com/Mooses2k/SecretHistories/issues/335
+* Kick braziers over to spread fire ala IA https://github.com/Mooses2k/SecretHistories/issues/334
+* Pry doors open with crowbar https://github.com/Mooses2k/SecretHistories/issues/310
+* GOAP or otherwise better AI https://github.com/Mooses2k/SecretHistories/issues/276
+* Advanced item interactions & rotations https://github.com/Mooses2k/SecretHistories/issues/194
+* Morale & disposition https://github.com/Mooses2k/SecretHistories/issues/127
+* Blend in https://github.com/Mooses2k/SecretHistories/issues/189
+* Flee cultists warn others https://github.com/Mooses2k/SecretHistories/issues/106
+* Actions against unaware and surrending opponents https://github.com/Mooses2k/SecretHistories/issues/101
+* Detection of silhouetting https://github.com/Mooses2k/SecretHistories/issues/173
+* Ropes https://github.com/Mooses2k/SecretHistories/issues/130
+* Seamless open world https://github.com/Mooses2k/SecretHistories/issues/123
+* Better procedural rooms based on purpose https://github.com/Mooses2k/SecretHistories/issues/38
+* The best first-person melee system https://github.com/Mooses2k/SecretHistories/issues/13
+* Wounds and other assorted nastiness https://github.com/Mooses2k/SecretHistories/issues/19
+* Breakable and burnable objects/furniture https://github.com/Mooses2k/SecretHistories/issues/58
+
 
 If you've got down to the bottom here and like what you see and would like to help build this game with us, please [join our Discord server](https://discord.gg/5SWfAWd3rg).
