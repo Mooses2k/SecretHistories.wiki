@@ -93,19 +93,30 @@ Some helpful hints:
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
 
 #### SO YOU'D LIKE TO ADD A NEW
+Model/mesh and collisions (applies to anything below that has a mesh)
+* Export as GLTF from your modeling software; filename should be in snake_case, new snake_case named folder in /resources/models/etc
+* Keep source files (.blend but not backups such as .blend1)
+* Open the GLTF/GLB in Godot, Open Anyway
+* Copy the Skeleton node if it has one, or the MeshInstance node if not, then paste it into your new/inherited item scene (as described below) - if Skeleton, may have to right-click the named Spatial under MeshInstance, Make Local
+* -z is forwards, x is right (so rotate as needed)
+* Origin should be center of mass
+* If possible, Sphere, Cylinder, Capsule, Box, if not appropriate: Create Simplified Convex Collision Sibling (if not good, then Single, then Multiple; never use Trimesh)
+* Use the inherited collision layers or look to similar items for the correct collision layers
+
 Tiny item
 * A character can have an unlimited number of tiny items, things that take up no hotbar space, thus can't be equipped.
 * Tiny items are just a resource, inheriting from https://github.com/Mooses2k/SecretHistories/blob/dev/resources/tiny_items/tiny_item_data.gd
 * If there's a model that can be picked up that corresponds to this tiny item, you can add it in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/tiny_items
 * If you have a model for it, then you'll also want to make a scene for it using that model here https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/tiny that inherits from _tiny_item.tscn
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 
 Melee weapon
 * Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/melee
 * Put your scene in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/melee and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/melee/_melee_item.tscn
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
+* Set an appropriate mass in kg.
 * -Z faces forward.
 * Origin should be at what you estimate to be the center of mass.
-* Set an Item Name.
-* Set an appropriate mass in kg.
 * Set the appropriate item size. If the size of a skull or smaller, Small Item. Arming sword or longsword size, Medium Item. Polearm sized, Bulky Item.
 * Choose a weapon type most closely matching the moveset of this weapon.
 * Primary (L-Click thrust) and secondary (R-Click swing) attacks can each do two different types of damage, like how an axe does both bludgeoning and slashing damage to simulate 'chopping'. Set these are best you can. A neophyte has 40 HP, as an example.
@@ -114,11 +125,11 @@ Melee weapon
 Ranged weapon
 * Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/ranged
 * Put your scene in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/ranged and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/ranged/_gun_item.tscn
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * The business end should point to -Z.
 * Origin should be at what you estimate to be the center of mass.
-* Set an Item Name.
 * Set the appropriate item size. If the size of a pistol or sawed-off shotgun, Small Item. Longgun, Medium Item. Minigun, Bulky Item.
-* For Ammo Types, drag the appropriate ammunition resource from https://github.com/Mooses2k/SecretHistories/tree/dev/resources/tiny_items/ammunition onto that box in the inspector.
+* For Ammo Types, choose size 1 (or more if this weapon shoot multiple ammo types), then drag the appropriate ammunition resource from https://github.com/Mooses2k/SecretHistories/tree/dev/resources/tiny_items/ammunition onto that box in the inspector.
 * Ammunition capacity is magazine capacity excluding chamber, or size of the revolver cylinder or simply the number of chambers (e.g. two for a double-barrel shotgun).
 * Reload amount is the amount of ammo that is loaded into the weapon per press of R.
 * Reload time is how long that takes in seconds.
@@ -138,13 +149,14 @@ Consumable
 Bomb
 * Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/consumables/bombs
 * Inherit your scene from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/consumable/bomb/_bomb.tscn
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * Check https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/consumable/bomb/grenade as an example.
 
 Refillable light-source
 * Refillable light-sources are prototypically lanterns. They're considered tools and are found in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/tool/light-sources and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/tool/light-sources/_lantern_item.tscn
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * -Z faces forward.
 * Origin should be at what you estimate to be the center of mass.
-* Set an Item Name.
 * Set an appropriate mass in kg.
 * Create/edit the flicker animation track as per other lanterns, using about the same brightnesses.
 * Check other lanterns for examples.
@@ -155,6 +167,7 @@ Disposable light-source
 Large object/furniture
 * Models/materials go in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/large_objects in appropriate folder
 * Scenes go in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/large_objects in appropriate folder
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * Please set the mass to something reasonable in kg
 * Origin should be at what you estimate to be the center of mass
 * When in doubt, duplicate what's been done with other large objects
@@ -163,6 +176,7 @@ Humanoid Character
 * To make a new NPC, you should be ready with a rigged model, all the AI behaviors you want the character to exhibit, and possibly a voice pack (can be added later)
 * Inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/characters/character.tscn
 * You'll need to have a rigged model, collisions setup on that model, sensors (direct_player_sight, sound_listener, touch_sensor, etc), AI nodes, etc.
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * Check https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/characters/cultists/neophyte.tscn as an example.
 
 AI behavior
@@ -186,6 +200,8 @@ Voice pack
 
 Effect
 * Best scene out the effects - we may have a system eventually to build your own from nodes, but for now, just try to put the effects in a separate scene
+* Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
+* Ensure particles always local_coords = false
 
 Anything else...
 * Well, please code up that new system for us!
