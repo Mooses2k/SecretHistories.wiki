@@ -59,7 +59,7 @@ Minor directories:
 
 Story, enemies, and some secret design done in text files and released as we build it. Most of the design notes in the Github wiki (that you're reading) and using Issues by Milestone here in Github. The milestones are most like projects and we could use Github Projects board...but it didn't end up like that. Milestones are currently the rough order of progress.
 
-#### How to contribute
+#### HOW TO CONTRIBUTE
 Here is a checklist before PRing. Please take note of this, it's good general practice for any git project.
 
 Found a bug? Have a cool feature idea? Make or comment on an [Issue](https://github.com/Mooses2k/SecretHistories/issues).
@@ -92,7 +92,7 @@ Some helpful hints:
 * Create a new branch for each new feature or set of related bug fixes.
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
 
-#### So you'd like to add a new
+#### SO YOU'D LIKE TO ADD A NEW
 Tiny item
 * A character can have an unlimited number of tiny items, things that take up no hotbar space, thus can't be equipped.
 * Tiny items are just a resource, inheriting from https://github.com/Mooses2k/SecretHistories/blob/dev/resources/tiny_items/tiny_item_data.gd
@@ -100,14 +100,45 @@ Tiny item
 * If you have a model for it, then you'll also want to make a scene for it using that model here https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/tiny that inherits from _tiny_item.tscn
 
 Melee weapon
+* Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/melee
+* Put your scene in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/melee and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/melee/_melee_item.tscn
+* -Z faces forward.
+* Origin should be at what you estimate to be the center of mass.
+* Set an Item Name.
+* Set an appropriate mass in kg.
+* Set the appropriate item size. If the size of a skull or smaller, Small Item. Arming sword or longsword size, Medium Item. Polearm sized, Bulky Item.
+* Choose a weapon type most closely matching the moveset of this weapon.
+* Primary (L-Click thrust) and secondary (R-Click swing) attacks can each do two different types of damage, like how an axe does both bludgeoning and slashing damage to simulate 'chopping'. Set these are best you can. A neophyte has 40 HP, as an example.
+* See other melee items as examples.
 
 Ranged weapon
+* Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/ranged
+* Put your scene in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/ranged and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/ranged/_gun_item.tscn
+* The business end should point to -Z.
+* Origin should be at what you estimate to be the center of mass.
+* Set an Item Name.
+* Set the appropriate item size. If the size of a pistol or sawed-off shotgun, Small Item. Longgun, Medium Item. Minigun, Bulky Item.
+* For Ammo Types, drag the appropriate ammunition resource from https://github.com/Mooses2k/SecretHistories/tree/dev/resources/tiny_items/ammunition onto that box in the inspector.
+* Ammunition capacity is magazine capacity excluding chamber, or size of the revolver cylinder or simply the number of chambers (e.g. two for a double-barrel shotgun).
+* Reload amount is the amount of ammo that is loaded into the weapon per press of R.
+* Reload time is how long that takes in seconds.
+* Damage offset should have a minus amount if this weapon doesn't allow all the propellant to burn inside the barrel, such as a sawed-off weapon.
+* Dispersion offset should have a POSITIVE amount if this weapon is less precise (perhaps due to being sawed-off) than a typical weapon that shoots this ammo.
+* Cooldown is the minimum time between shots.
+* Handling is the amount that recoil is reduced.
+* Melee damage type and style refer to the type of damage and moveset of attempting to melee with this weapon.
+* Set an appropriate mass in kg.
 
 Tool
+* Tool use not coded yet.
 
 Consumable
+* Consumable use not coded yet (except for bombs).
 
 Bomb
+* Put your model/materials in a folder in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/items/consumables/bombs
+* Inherit your scene from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/consumable/bomb/_bomb.tscn
+* Check https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/consumable/bomb/grenade as an example.
 
 Refillable light-source
 
