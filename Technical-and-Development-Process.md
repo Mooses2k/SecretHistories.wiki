@@ -141,8 +141,16 @@ Bomb
 * Check https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/consumable/bomb/grenade as an example.
 
 Refillable light-source
+* Refillable light-sources are prototypically lanterns. They're considered tools and are found in https://github.com/Mooses2k/SecretHistories/tree/dev/scenes/objects/pickable_items/equipment/tool/light-sources and inherit from https://github.com/Mooses2k/SecretHistories/blob/dev/scenes/objects/pickable_items/equipment/tool/light-sources/_lantern_item.tscn
+* -Z faces forward.
+* Origin should be at what you estimate to be the center of mass.
+* Set an Item Name.
+* Set an appropriate mass in kg.
+* Create/edit the flicker animation track as per other lanterns, using about the same brightnesses.
+* Check other lanterns for examples.
 
 Disposable light-source
+* Any new disposable light-source may be a new category of thing, so may require code, otherwise inherit from or copy from the torch or candle.
 
 Large object/furniture
 * Models/materials go in https://github.com/Mooses2k/SecretHistories/tree/dev/resources/models/large_objects in appropriate folder
@@ -168,7 +176,7 @@ Loadscreen quote
 * Add to this file: https://github.com/Mooses2k/SecretHistories/blob/dev/resources/text/loadscreen_quotes/list1.txt
 
 Voice pack
-*Visit the #sound channel on our Discord and let us know which character you'd like to do a voice for. We'll give you some test lines and advice.
+* Visit the #sound channel on our Discord and let us know which character you'd like to do a voice for. We'll give you some test lines and advice.
 * Clean audio, no background noise. Gain should show that your voice shouldn't ever hit the top of the waveform bar. Somewhere in the middle at loudest.
 * Try to do three takes of each line with three second breaks.
 * name_the_file_in_snake_case.ogg
