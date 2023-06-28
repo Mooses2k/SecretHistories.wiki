@@ -170,6 +170,7 @@ Large object/furniture
 * Name the file in snake_case, Name the root node in PascalCase, set the item name in 'Capitalize first letter of first word unless Proper Noun' case
 * Please set the mass to something reasonable in kg
 * Origin should be at what you estimate to be the center of mass
+* Add to group CLAMBERABLE if player should be able to clamber onto it
 * When in doubt, duplicate what's been done with other large objects
 
 Humanoid Character
