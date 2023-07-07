@@ -70,7 +70,7 @@ If you'd like to make a one-off art contribution, like a model, sound effect, or
 
 If you'd like to work with the project on a deeper level, you will use need to use git (there are many good GUIs for it) and download the project's files to your computer. This is a pretty good guide on [how this works](https://dev.to/codesphere/how-to-start-contributing-to-open-source-projects-on-github-534n). Here's an overview of the steps:
 * Fork the project.
-* Clone to your computer.
+* Clone to your computer (you will need at least 20GB free space).
 * Checkout dev.
 * Create a new branch named after the issue or feature you're working on.
 * Make awesome stuff.
