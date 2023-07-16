@@ -174,17 +174,17 @@ Large object/furniture
 * When in doubt, duplicate what's been done with other large objects
 
 Modular level piece - updating meshlib
-* Discuss on Discord what new piece you'd add or improve - if it's a new type of piece, that's more difficult as much code may have to be written to support it; this guide below assume you're adding a better model to an existing piece (wall, doorway, floor, etc)
+* Discuss on Discord what new piece you'd add or improve - if it's a new type of piece, that's more difficult as much code may have to be written to support it; this guide below assumes you're adding a better model to an existing piece (wall, doorway, floor, etc)
 * Place your model in resources/models/gridmap/modular_pieces/(eventually name of branch)/
-* Open your glb from where you placed it in resources/models/gridmap/modular_pieces/(eventually name of branch)/ and say Open Anyway
+* Open your .glb from where you placed it in resources/models/gridmap/modular_pieces/(eventually name of branch)/ and choose 'Open Anyway'
 * Click on the MeshInstance with your mesh on the Nodetree on the left of Godot
 * On the right of Godot, in the Inspector, click the down-arrow to the right of the image next to 'Mesh' and choose 'Copy'
 * In resources/mesh_libraries, open the modular_pieces.tscn (eventually there will be one for each dungeon branch)
 * Find the MeshInstance on the left that corresponds to the your model
 * In the Inspector, click the down-arrow to the right of Mesh and choose 'Paste'
 * If you mesh's collisions differ significantly (they probably shouldn't), adjust them (they are children of the MeshInstance in the Nodetree)
-* Delete modular_pieces.meshlib (or whichever one is the one for the branch you're working on)
-* On the menu bar, to Scene, Convert To, MeshLibrary, choosing the options: don't merge with existing, mesh transforms checkboxed
+* Delete resources/mesh_libraries/modular_pieces.meshlib (or whichever one is the one for the branch you're working on)
+* On the menu bar, go to Scene, Convert To, MeshLibrary, uncheck 'Merge With Existing', check 'Apply Mesh Transforms'
 
 Humanoid Character
 * To make a new NPC, you should be ready with a rigged model, all the AI behaviors you want the character to exhibit, and possibly a voice pack (can be added later)
