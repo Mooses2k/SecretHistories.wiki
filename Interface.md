@@ -70,7 +70,7 @@ Inventory
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
-* **TAB** - (optional) weild/holster main-hand item (or maybe both weapons if weapon in both hands)
+* **TAB** - (optional) wield/holster main-hand item (or maybe both weapons if weapon in both hands)
 * **H** - (optional) holster offhand item
 * **G** - (optional) throw consumable in lowest numbered slot; hand used to throw prefers an open hand, then a hand that isn't holding a lit light-source, then the main-hand
 
@@ -78,7 +78,7 @@ Off-hand
 * **E** - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
 (E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 * **Q** - cycles through small items in inventory and sets the item to be in the off-hand
-* **Q (held half a second then released)** - swap items between hands if possible
+* **Q (held half a second then released)** - swap items between hands if possible (maybe have this replace H holster instead)
 * **Ctrl** - Optionally, this could be the secondary-use for offhand, allowing rotation, slashing, and even ADS, or kept free for push to talk (though we eventually want always on mic for gameplay)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
