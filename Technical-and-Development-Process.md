@@ -288,7 +288,7 @@ https://github.com/Mooses2k/SecretHistories/issues/406#issuecomment-1562871508
 1) paste at the bottom of the top section of the tscn file: [ext_resource path="res:/SCENE_YOU_WANT_TO_INHERIT_FROM.tscn" type="PackedScene" id=n]
 2) The id=n number at the end of that line should be the load_steps number in the very top line of the tscn file + 1.
 3) On that same top line, increment the load_steps number by 1 as well. So, if it was 9 before, now id=10 and the load_steps should be 10.
-4) Search for 'node'. On that line, erase the type="blah" and replace that with instance=ExtResource( n ) where n is the same as above (in our example, 10).
+4) Search for 'node'. You're looking for the one where the name= is the name of the scene. On that line, erase the type="blah" and replace that with instance=ExtResource( n ) where n is the same as above (in our example, 10).
 5) Save in your text editor, then load it in Godot. 
 6) Save the scene in Godot to get rid of any duplicate nodes. 
 7) Close the scene and reopen it in Godot. You should be set. You can verify it worked by mousing over the root node and seeing that it says 'Inherits: SCENE_YOU_WANT_TO_INHERIT_FROM'
