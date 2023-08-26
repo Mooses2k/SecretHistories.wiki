@@ -1,5 +1,8 @@
 ### 9. WHERE’S THE FUN?
 
+Rule 0: This should be fun.<br>
+This game falls close to the simulation end of the simulation-arcade spectrum. I'd like to think the realism-fun spectrum is a false dichotomy, however, we want to be careful to remember: you are choosing to spend time escaping from the real world here, so fun should be the right choice each or most times. Fun is different for different people, and some things that get too over-simplified and arcadey will break suspension of disbelief for some.
+
 Roguelikes:
 
 "Complex systems that require me to be strategic and tactical at the same time. Also building tons of characters and playing around the game.
