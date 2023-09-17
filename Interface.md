@@ -61,16 +61,17 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 
 Movement
 * **WASD** - directional movement
-* **Shift** - sprint/dodge (loud, reduces stamina); maybe kick if released holding forward movement key?
-* **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
-* **Space** - jump/mantle (maybe Spacebar more of a juke or lunge, but when sprinting or stationary, it's a jump (and if facing an appropriate surface, a mantle)?)
+* **Shift** - sprint/dodge/lunge(?)/kick(?) (loud, reduces stamina); Shift+forward (except in below scenario) = sprint; Shift+left/right/back = quick dodge/shift that direction; Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement_back; Shift+no movement keys = kick?
+* **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (not great since some people prefer hold versus toggle crouch) (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
+* **Space** - jump/mantle 
+* **Caps Lock** - (optional) toggle walk/jog (One reason to avoid this key would be we expect typing with Enter to eventually be a thing)
 
 Inventory
 * **1**-**0** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
-* **TAB** - (optional) wield/holster main-hand item (or maybe both weapons if weapon in both hands)
+* **TAB** - (optional) wield/holster current items
 * **H** - (optional) holster offhand item
 * **G** - (optional) throw consumable in lowest numbered slot; hand used to throw prefers an open hand, then a hand that isn't holding a lit light-source, then the main-hand
 
@@ -95,14 +96,14 @@ Firearm (main-hand)
 * **Right-click** - aim (typically just more accurate, slight zoom, slows movement)
 * **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving firearm to main-hand, reloading, then moving firearm back to off-hand, and taking out main-hand item
 * **R (held)** - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
-* **B (tap)** - switches sights if more than one set
+* **B (tap)** - switches sights if more than one set (iron-sights <-> scope)
 
 Interface & misc
 * **F (easily swapped with E if preferred) & Right-click when aiming at interactable at close range** - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
-* **Z (tap)** - zap a spell? (spoiler territory) (perhaps do this Knave style and have items akin to spellbooks be required to cast) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
+* **Z (tap)** - zap a spell? (spoiler territory) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * **Z (held)** - select spell/scroll? possibly slowing down time
 * **N (tap)** - open/close hood of belt-attached lantern
-* **N (held briefly)** - toggle night-vision/darksight
+* **N (held briefly)** - toggle night-vision/darksight if have that
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
 * **Tab (maybe) and M** - map & chalk (always main-hand)
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
@@ -112,14 +113,14 @@ Interface & misc
 
 Map & journal interface
 (Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
-* **Left-click (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on wall; then book quickly comes back to hand
+* **Left-click (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
 * **Left-click (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point; then book quickly comes back to hand
-* **Right-click (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end)
+* **Right-click (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end for quickest access)
 * **B** and **Mouse-thumb** - held or toggle to zoom in further, one page width taking up whole screen or so to better read journal writing and maps
 * **Enter** - write note on/beside page/map if possible?
 * **Tab (maybe) and M and Middle-click** - put book away and take out previous item in main-hand
 
-OPTIONAL FIREARM REALISM MODE:
+OPTIONAL FIREARM REALISM MODE (play Receiver and you'll either 'get it' or you won't; if you don't 'get it', use easy reloading by pressing R):
 
 Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * **Mouse-thumb** - pull back hammer
@@ -138,7 +139,7 @@ Pre-swing-out-cylinder revolver reloading like the Single Action Army (option fo
 * **R** - remove spent shell
 * **E** - enter new shell
 * **Q**? **Q** & **F**? **F**? **V**? - rotate cylinder
-* **V** for left weapon's hammer? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
+* **V** for hammer if in off-hand? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
