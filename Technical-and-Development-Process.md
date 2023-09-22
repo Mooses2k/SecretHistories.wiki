@@ -75,7 +75,7 @@ If you'd like to work with the project on a deeper level, you will use need to u
 * Create a new branch named after the issue or feature you're working on.
 * Make awesome stuff.
 * Test it.
-* No really...test it. Test any related things you might have affected.
+* No really...test it. Test any related things you might have affected. If you worked any anything that touched inventory, test item switching, throwing, picking up, grabbing, etc.
 * Is your code well-commented?
 * Did you name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? When in doubt, look at how other similar things are named in the project. It's especially important to use snake_case and no capitals or special characters in filenames.
 * Did you use spaces between operators (a + b not a+b)?
