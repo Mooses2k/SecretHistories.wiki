@@ -222,6 +222,8 @@ ALT INTERACTION IDEA, basically no F key, Left-click is right-hand use
 
 blindfold and earplugs? maybe O or P for that? not really needed
 
+Do we want a Cyberpunk 2077 style hold-R-Click to zoom when hands empty? Duplicated a bit by having B binocs and R-Click interaction overloaded and possibly eventually that be a hook punch.
+
 ### 5.4 HELP SYSTEM
 
 Systems hints in dialogue and logs
