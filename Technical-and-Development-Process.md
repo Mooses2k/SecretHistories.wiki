@@ -70,14 +70,14 @@ If you'd like to make a one-off art contribution, like a model, sound effect, or
 
 If you'd like to work with the project on a deeper level, you will use need to use git (there are many good GUIs for it) and download the project's files to your computer. This is a pretty good guide on [how this works](https://dev.to/codesphere/how-to-start-contributing-to-open-source-projects-on-github-534n). Here's an overview of the steps:
 * Fork the project.
-* Clone to your computer (you will need at least 20GB free space).
+* Clone to your computer (you will need at least 20GB free space as of August, 2023).
 * Checkout dev.
 * Create a new branch named after the issue or feature you're working on.
 * Make awesome stuff.
 * Test it.
 * No really...test it. Test any related things you might have affected. If you worked any anything that touched inventory, test item switching, throwing, picking up, grabbing, etc.
-* Is your code well-commented?
-* Did you name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? When in doubt, look at how other similar things are named in the project. It's especially important to use snake_case and no capitals or special characters in filenames.
+* Is your code well-commented? Would someone fresh to this part of the code understand what's going on?
+* Did you name everything according to [code style](https://docs.godotengine.org/en/3.5/tutorials/scripting/gdscript/gdscript_styleguide.html)? When in doubt, look at how other similar things are named in the project. It's especially important to use snake_case and no capitals or special characters in filenames. Node names are always PascalCase. Vars are snake_case.
 * Did you use spaces between operators (a + b not a+b)?
 * Did you put two newlines between class_name/extend and signals/consts/vars? How about two newlines between those and funcs, and between each func, and a single newline at the end?
 * Did you prune each of your commits of unwanted changes before committing so you don't end up PRing changes you didn't intend to make?
@@ -89,7 +89,7 @@ If you'd like to work with the project on a deeper level, you will use need to u
 
 Some helpful hints:
 * Keep your main and dev branches clean. This means you can easily pull changes made to this repository into yours.
-* Create a new branch for each new feature or set of related bug fixes.
+* Create a new branch for each new feature or set of related bug fixes. Do not ever commit changes to your dev or main.
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
 
 #### SO YOU'D LIKE TO ADD A NEW
@@ -207,10 +207,12 @@ Voice pack
 * Visit the #sound channel on our Discord and let us know which character you'd like to do a voice for. We'll give you some test lines and advice.
 * Clean audio, no background noise. Gain should show that your voice shouldn't ever hit the top of the waveform bar. Somewhere in the middle at loudest.
 * Try to do three takes of each line with three second breaks.
-* name_the_file_in_snake_case.ogg
-* Put the files in folders based on the category of speech (idle, detection, fight, etc)
-* Try to record them all at the same distance from the mic in the same room. If something sounds mechanical or with too much echo, try somewhere else.
-* Not an exaggerated style, this is trying to be realistic, sometimes less is more here. Yes, many of the lines are pretty funny, but please play them straight, as it'll be funnier.
+* Name your folder character_-_your_name
+* For each file, name_the_file_in_snake_case.ogg
+* Prefer .ogg exports
+* Put the files in folders based on the category of speech (idle, partial_detection, fight, etc)
+* Try to record them all at the same distance from the mic in the same room under the same conditions. If something sounds mechanical or with too much echo, try somewhere else. Feel free to ask on our Discord for advice.
+* Not an exaggerated style, this is trying to be realistic, sometimes less is more here. Yes, many of the lines are pretty funny, but please play them straight, as it'll usually be funnier.
 
 Effect
 * Best scene out the effects - we may have a system eventually to build your own from nodes, but for now, just try to put the effects in a separate scene
