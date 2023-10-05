@@ -715,6 +715,17 @@ Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
 
 
+
+"Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
+...
+Another problem is that because the upgrades are the only elements that change the game experience, simply shuffling or procedurally generating the environment is not changing how someone plays the game. A popular design that developers use is generating the overworld map while still making the points of interest hard-coded; see the game Darkwood as an example. The issue is that once again, changing the environment around is not impacting how someone plays the game.
+...
+This is why the better rogue-likes focus on a core gameplay loop that then grows out and changes based on what is given to the player. Both the Binding of Isaac and Dead Cells have their runs changed dramatically based on what items show up, not what environments they go through. While Spelunky sticks with a basic gameplay loop, but mixes up what the player is doing via the level generation."
+-- https://game-wisdom.com/critical/zelda-rogue
+
+
+
+
 Exhaustion mechanic? Stamina related? Or maybe limiting max stamina? Rest after climbing, moving through cold water (fire or rest cures), polluted air (rest cures), hot air (water or rest cures), 
 
 
