@@ -713,7 +713,29 @@ For me, I think the mythic underworld resonates when it feels less alive and mor
 
 Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
+---
 
+"The blinding blackness of the underworld held back only by the sputtering light of your candles, lanterns and torches -- dim points in a vast ocean of darkness. Dank stone walls close in the and the weight of earth and stone above grinds down on a maze of corridors, galleries, vaults, tombs, caverns and ancient fortresses.  You trespass in the domains of long extinct subterranean peoples - the histories of their underworld unclear or unknown, their wealth abandoned and unclaimed. The darkness is full of death, yet it draws fools and fortune hunters with whispered intimations of gold for the plundering, only to devour them -- the dead's monuments melted candle stubs and mummified corpses clad in rusted mail laying forgotten in dusty endless halls."
+
+"Slow building tension and risk is one of the goals of the Risk Economy, a way to encourage exploration by offering the chance and creating a need to find the best routes through a location, unpuzzle secret entrances into new areas or discover safe havens within the dungeon. Yet, time and space alone won’t make a compelling Dungeon Crawl. Wandering endless halls can still feel like a time filling chore rather then slowly building tension and a constant concern that the characters have delved too deep. For the Dungeon Crawl to work there needs to be palpable slowly increasing risk. Random encounters provide one essential form of risk, but by design they aren’t predictable and calculable to the players - they may create dread or a sense of danger, but it’s one that only incidentally increases over time as the dangers of the dungeon become better understood at the price of depleting party numbers, spells, equipment and hit points.
+Light, food and equipment are another, far more regular, character resource subsystem.. "
+
+"the best rewards are deep in the dungeon, so overcoming attrition by finding new entrances/shortcuts, creating safe spaces to rest, or learning to neutralize menaces efficiently (even by knowing what one should run away from) become useful means of triumphing over the dungeon environment"
+
+"Resources I’ve mentioned above and might be the most easily accessible aspect of Exploration, but both orientation and secrets are other ways that encourage and add to the fun of Exploration play.
+Orienteering: Success or failure in the dangerous environment of the dungeon often depends on the players knowing where their characters are. How far from an exit or choke point for an obvious example but other details can be a key to successful adventures as well: the hunting territories of alpha predators, the domains of dungeon factions, how sub-levels connect via underground rivers, shafts or chimneys. Many of the most powerful spells are about providing or preventing access to parts of the dungeon, from hold portal and knock to earth to mud and dimension door - but these spells are largely useless if the caster doesn’t know which door to spell shut or which floor to dimension door through."
+
+"One popular complaint about classic Dungeon Crawls, but even more, about modern efforts to implement the Dungeon Crawl is the high lethality and arbitrary nature of puzzle obstacles. Critics reject adventures where players quickly come to fear traps and dungeon dressing that threatens or conceals instant destruction. To some extent this is a playstyle problem - a player ethics of completionism (likely borrowed from computer RPGs), or a GM problem of antagonism"
+
+"the plan may damage or destroy equipment such as ropes, poles and even weapons that are used"
+"lack of things like rope, spikes and poles is more likely to discourage further exploration then result in character death."
+"Light sources and food are different, their lack threatens character survival as well as exploration progress, making them the most meaningful Supply in the traditional Dungeon Crawl." "the depletion mechanic: lights burning out over time, and exhaustion slowly overtaking the characters requiring rest and (at least with the mechanics I prefer to run) rations." "torches may still be useful for dropping down pits to test their depths, lantern oil as a crude weapon and rations a way to distract some creatures"
+
+"as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."
+
+-- https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
+
+---
 
 
 "Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
