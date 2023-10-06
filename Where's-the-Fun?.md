@@ -70,7 +70,7 @@ https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-
 
 ""Mystery" would be the easy way to describe it, but really it's "the excitement of not knowing, or rather, of knowing there's lots to know, but not knowing it yet, and knowing you could know but nobody's expecting you to know (so nobody will know that you know when you do eventually know)," he laughs. And the place where that excitement is felt most strongly is when you're right in the middle of discovering one of its secrets.
 "The lifecycle of a secret, or really learning about anything in a video game can be separated, I think, into three phases," he explains. "You start not knowing the thing. That's the ignorance phase. [Then] there's knowledge, where you know something exists but you don't understand it. And then eventually you do understand it. Understanding is closure. That's where something has clicked and you turn mystery into comprehension. It is now a solved mystery."
-But it's the knowledge stage that Shouldice likes best - when you have "the bits of a jigsaw and you want to fit them together," as he puts it, in order to reach that level of understanding and sense of accomplishment. "I like having lots and lots of paths in my head when I play video games, lots of loose ends that I'm excited about, and I think the reason is that curiosity and speculation is fun," he says."
+But it's the knowledge stage that Shouldice likes best - when you have "the bits of a jigsaw and you want to fit them together," as he puts it, in order to reach that level of understanding and sense of accomplishment. "I like having lots and lots of paths in my head when I play video games, lots of loose ends that I'm excited about, and I think the reason is that curiosity and speculation is fun," he says."<br>
 -- https://www.rockpapershotgun.com/how-tunic-was-born-from-a-lifelong-obsession-with-zelda-secrets-and-hidden-object-games
 
 
@@ -89,5 +89,5 @@ like it (if both the stick and the carrot are inter-
 esting enough!), because what else could they
 possibly expect playing characters that crawl
 into dark holes, armed to the teeth, preparing
-to slaughter and loot?"
+to slaughter and loot?"<br>
 -- James Edward Raggi IV
