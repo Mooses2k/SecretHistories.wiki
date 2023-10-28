@@ -103,7 +103,7 @@ Interface & misc
 * **Z (tap)** - zap a spell? (spoiler territory) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * **Z (held)** - select spell/scroll? possibly slowing down time
 * **N (tap)** - open/close hood of belt-attached lantern
-* **N (held briefly)** - toggle night-vision/darksight if have that
+* **N (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
 * **Tab (maybe) and M** - map & chalk (always main-hand)
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
