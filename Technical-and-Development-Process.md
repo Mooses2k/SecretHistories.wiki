@@ -91,6 +91,7 @@ Some helpful hints:
 * Keep your main and dev branches clean. This means you can easily pull changes made to this repository into yours.
 * Create a new branch for each new feature or set of related bug fixes. Do not ever commit changes to your dev or main.
 * Never merge from your local branches into your dev branch. Only update dev by pulling from upstream/dev.
+* Attribute any art assets by adding a text file in the same folder with the name_of_the_asset_license.txt. Use the [TASL attribution style](https://wiki.creativecommons.org/wiki/best_practices_for_attribution). 
 
 #### SO YOU'D LIKE TO ADD A NEW
 Model/mesh and collisions (applies to anything below that has a mesh)
