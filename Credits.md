@@ -2,11 +2,12 @@ Design
 * Mooses2k
 
 Programming
-* crazyStewie
+* [crazyStewie](https://github.com/crazyStewie)
 * Mooses2k
 * Ayomide Abdulazeez
 * Gairus Niel Legaspi
-* Daniel Querioz Porto
+* [Daniel Querioz Porto](https://github.com/eh-jogos)
+* [@anonymalek](https://github.com/alekthesixth)
 
 Art
 * Kendarr
@@ -17,7 +18,7 @@ Writing
 * Mooses2k
 * Secret Histories is based on "Antimemetics Division" by "qntm": https://scp-wiki.wikidot.com/antimemetics-division-hub
 * BarmyBrad
-* Grimaldi
+* Doug Linder
 
 Voice
 * NoData
