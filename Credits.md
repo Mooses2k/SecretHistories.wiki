@@ -11,7 +11,7 @@ Programming
 * Mooses2k
 
 3D Modeling
-* Kendarr
+* [Victor Kendarr](https://kendarr.artstation.com/)
 * [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
 * itch.io, Sketchfab, etc models licenses found in resources folder
 
