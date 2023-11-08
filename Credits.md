@@ -28,15 +28,15 @@ Writing
 * Doug Linder
 
 Voice
-* NoData
-* shawksworth
-* supercrazymark
-* simonjacksonvo
-* deanbrignell
-* dylanb_vo
-* michaelhaj
-* jpwrightvoice
-* daniel_fordvo
+* NoData as Martial Bourdin
+* supercrazymark as the Factotum
+* simonjacksonvo as the Hypergeometer
+* shawksworth as the Hypergeometer
+* deanbrignell as the Neophyte
+* dylanb_vo as the Neophyte
+* michaelhaj as the Neophyte
+* jpwrightvoice as Panic Attack Jack
+* and daniel_fordvo as the Pope
 
 Music
 * Braille Beats
