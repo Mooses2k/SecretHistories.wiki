@@ -8,11 +8,18 @@ Programming
 * Gairus Niel Legaspi
 * [Daniel Querioz Porto](https://github.com/eh-jogos)
 * [@anonymalek](https://github.com/alekthesixth)
+* Mooses2k
 
-Art
+3D Modeling
 * Kendarr
 * [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
 * itch.io, Sketchfab, etc models licenses found in resources folder
+
+Animations
+* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
+
+Illustration
+* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
 
 Writing
 * Mooses2k
@@ -33,17 +40,24 @@ Voice
 
 Music
 * Braille Beats
+* Bernardo Cancelinha
+* [Freesound](https://freesound.org/)
 * "Dark Shadows" - Music used from https://www.FesliyanStudios.com
 
-Testing
-* 
+Testing & thank you
+* Fuzz
+* Dokkae
+* Brandon
+
+Lurker on the Stoop
+* Doug Linder
 
 Tools Used
-* Godot
-* Blender
-* Audacity
-* GIMP
-* ShareX
+* [Godot game engine](https://godotengine.org/)
+* [Blender computer graphics tool set](https://www.blender.org/)
+* [Audacity audio editor](https://www.audacityteam.org/)
+* [GIMP graphics editor](https://www.gimp.org/)
+* [ShareX screen recorder](https://getsharex.com/)
 
 
 
