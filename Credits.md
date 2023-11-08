@@ -5,7 +5,7 @@ Programming
 * [crazyStewie](https://github.com/crazyStewie)
 * Mooses2k
 * [Ayomide Abdulazeez](https://github.com/Ayomideabdulazeez)
-* Gairus Niel Legaspi
+* [Gairus Niel Legaspi](https://github.com/Nielstupido)
 * [Daniel Querioz Porto](https://github.com/eh-jogos)
 * [@anonymalek](https://github.com/alekthesixth)
 * Mooses2k
