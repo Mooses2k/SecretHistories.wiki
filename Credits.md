@@ -4,14 +4,14 @@ Design
 Programming
 * [crazyStewie](https://github.com/crazyStewie)
 * Mooses2k
-* Ayomide Abdulazeez
+* [Ayomide Abdulazeez](https://github.com/Ayomideabdulazeez)
 * Gairus Niel Legaspi
 * [Daniel Querioz Porto](https://github.com/eh-jogos)
 * [@anonymalek](https://github.com/alekthesixth)
 
 Art
 * Kendarr
-* Wrothtyr
+* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
 * itch.io, Sketchfab, etc models licenses found in resources folder
 
 Writing
