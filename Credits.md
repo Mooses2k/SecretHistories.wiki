@@ -25,7 +25,6 @@ Writing
 * Mooses2k
 * Secret Histories is based on "Antimemetics Division" by "qntm": https://scp-wiki.wikidot.com/antimemetics-division-hub
 * BarmyBrad
-* Doug Linder
 
 Voice
 * NoData as Martial Bourdin
