@@ -12,14 +12,14 @@ Programming
 
 3D Modeling
 * [Victor Kendarr](https://kendarr.artstation.com/)
-* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
+* [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 * itch.io, Sketchfab, etc models licenses found in resources folder
 
 Animations
-* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
+* [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 
 Illustration
-* [Tomás "Wrothtyr" Matos](https://discord.com/channels/@me/978807967241629737/1171830455079804959)
+* [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 
 Writing
 * Mooses2k
@@ -41,6 +41,7 @@ Voice
 Music
 * Braille Beats
 * Bernardo Cancelinha
+* [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 * [Freesound](https://freesound.org/)
 * "Dark Shadows" - Music used from https://www.FesliyanStudios.com
 
