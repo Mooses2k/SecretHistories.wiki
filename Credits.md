@@ -3,12 +3,12 @@ Design
 
 Programming
 * [crazyStewie](https://github.com/crazyStewie)
-* Mooses2k
 * [Ayomide Abdulazeez](https://github.com/Ayomideabdulazeez)
 * [Gairus Niel Legaspi](https://github.com/Nielstupido)
 * [Daniel Querioz Porto](https://github.com/eh-jogos)
 * [@anonymalek](https://github.com/alekthesixth)
 * Mooses2k
+* Sugardrenaline
 
 3D Modeling
 * [Victor Kendarr](https://kendarr.artstation.com/)
@@ -54,7 +54,7 @@ Lurker on the Stoop
 
 Tools Used
 * [Godot game engine](https://godotengine.org/)
-* [Blender computer graphics tool set](https://www.blender.org/)
+* [Blender computer graphics toolset](https://www.blender.org/)
 * [Audacity audio editor](https://www.audacityteam.org/)
 * [GIMP graphics editor](https://www.gimp.org/)
 * [ShareX screen recorder](https://getsharex.com/)
