@@ -750,6 +750,8 @@ This is why the better rogue-likes focus on a core gameplay loop that then grows
 
 Exhaustion mechanic? Stamina related? Or maybe limiting max stamina? Rest after climbing, moving through cold water (fire or rest cures), polluted air (rest cures), hot air (water or rest cures), 
 
+almost all gun loot (not necessarily ammo loot) in game should be found on characters, except in armories?
+
 
 
 SECRETS
