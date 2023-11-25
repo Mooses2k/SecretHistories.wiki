@@ -249,7 +249,18 @@ Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We 
 
 Realistic and photogrammetry are good for this.
 
-2k or 4k textures are okay.
+
+Material/texture size rules:
+* 512 for small things
+* 1024 for most equipment held or seen near camera
+* 2046 for large hero assets, detailed large characters/faces
+
+Material size rules reasoning:
+Game download size: smaller the better
+Smaller textures allow running the game on a wider range of computers
+Larger textures can be mipmapped and downscaled easily
+Best practices here are still an open question with a wide range of opinions
+
 
 I actually don't have the specs on the corner pillars, since they're pretty new and the dev has recently tweaked them. My guess is radius about 0.25m radius
 Walls are 1.5m or 3m wide, and 3m tall (more is acceptable in the Archs, Columns project, if needed
