@@ -6,9 +6,6 @@ Or<br>
 <b>GO DIE IN A HOLE</b><br>
 <br>
 <br>
-<i>a completely forgettable game</i>
-</p>
-<br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview>Game Overview</a><br>
 Start here-^<br>
@@ -62,8 +59,8 @@ List of fun & interesting issues:
 * Advanced item interactions & rotations https://github.com/Mooses2k/SecretHistories/issues/194
 * Morale & disposition https://github.com/Mooses2k/SecretHistories/issues/127
 * Blend in https://github.com/Mooses2k/SecretHistories/issues/189
-* Flee cultists warn others https://github.com/Mooses2k/SecretHistories/issues/106
-* Actions against unaware and surrending opponents https://github.com/Mooses2k/SecretHistories/issues/101
+* Fleeing cultists warn others https://github.com/Mooses2k/SecretHistories/issues/106
+* Actions against unaware and surrendering opponents https://github.com/Mooses2k/SecretHistories/issues/101
 * Detection of silhouetting https://github.com/Mooses2k/SecretHistories/issues/173
 * Ropes https://github.com/Mooses2k/SecretHistories/issues/130
 * Seamless open world https://github.com/Mooses2k/SecretHistories/issues/123
