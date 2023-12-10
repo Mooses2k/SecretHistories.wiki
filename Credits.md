@@ -42,7 +42,6 @@ Music
 * Bernardo Cancelinha
 * [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 * [Freesound](https://freesound.org/)
-* "Dark Shadows" - Music used from https://www.FesliyanStudios.com
 
 Testing & thank you
 * Fuzz
