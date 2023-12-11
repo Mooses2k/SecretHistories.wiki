@@ -73,4 +73,4 @@ List of fun & interesting issues:
 
 If you've got down to the bottom here and like what you see and would like to help build this game with us, please [join our Discord server](https://discord.gg/5SWfAWd3rg).
 
-If you have programming, modeling, animation, or audio skills, please consider helping out! Donations are also greatly appreciated and will go towards funding development.
+If you have programming, modeling, animation, or audio skills, please consider helping out! Donations are also greatly appreciated and will go towards funding development. You can donate through [Liberapay](https://liberapay.com/Mooses2k) or [GitHub Sponsors](https://github.com/sponsors/Mooses2k).
