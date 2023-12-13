@@ -296,7 +296,7 @@ EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
 
 LIGHT/VISIBILITY
 
-Light is the primary resource.
+"Light is the primary resource.
 Never assume sight. Assume dark.
 The darkness is alive. Instead of being
 a simple black absence regard it as a
@@ -320,7 +320,7 @@ standing silently in the corner of the
 room, watching you as you read this.
 The darkness is a character. It only wants
 one thing.
-The dark hates you.
+The dark hates you." --[Veins of the Earth](https://preview.drivethrurpg.com/en/product/209509/Veins-of-the-Earth) (VotE)
 
 lighting environmental light sources as gameplay thing
     have to push forward and explore into darkness to get to points you can light, but more exposed
@@ -369,7 +369,7 @@ I can see the logic in that line of reasoning.
 However, I'm not approaching this from a simulationist angle.  The Underworld is a mythic place.  It is a nest of dreams and darkness, and even the smallest basement is an extension of its will.  Light is a speartip that holds the Darkness at bay.
 And this reinforces the type of tension that I want to create.  I want players to have to choose between safety now VS conservation for the future.  Will low HP force them to burn through all of their torches in a hurry?  Will low torches force them to creep around in the thickening gloom?
 If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either.
-https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
+--https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
 
 Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
 Occasional dungeon breeze can blow out open candle. Protected by having a lantern.
@@ -644,7 +644,7 @@ Tactics and situations should favor player, game's hard enough as it is, especia
 'pathetic aesthetic' - using 'pathetic' in the old sense of the word, as something capable of arousing feelings of pity or pathos in its audience. But that's only half of it. The fear and vulnerability of its protagonists - and of many of its antagonists, come to that - can and should arouse pathos, although it can also be played for comedy value. But the immense mismatch between their fragile, mortal lives and their huge and ancient surroundings also inspires feelings of awe and grandeur: the aesthetic which used to be known as 'the sublime'. A man bleeding to death in a gutter is pathetic. A man bleeding to death in a gutter in the middle of a pre-human city of mile-high spires combines pathos with sublimity.
 
 (The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"
--- http://udan-adan.blogspot.com/2016/09/osr-aesthetics-of-ruin.html?m=1
+--http://udan-adan.blogspot.com/2016/09/osr-aesthetics-of-ruin.html?m=1
 
 
 Player can succeed while their character fails - mainly by the learning meta
@@ -693,7 +693,7 @@ permanent infravision as long as they are not serving some character."
 
 TLDR: It's a way of seeing megadungeons as mythical places, that is, highly symbolic spaces that are unexplained (and unexplainable) where things are wholly different than the overworld both in scope and how reality unfolds. The more you delve into them, the more the mystery and mythical aspect thickens.
 Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."
--- https://www.reddit.com/user/Hispalensis/
+--https://www.reddit.com/user/Hispalensis/
 
 https://en.wikipedia.org/wiki/Katabasis#Trip_into_the_underworld
 https://en.wikipedia.org/wiki/Underworld
@@ -709,7 +709,7 @@ The concept even explains why a living dungeon might offer adventurers clues to 
 Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
 
 For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."
---DMDavid
+--[DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
 
 Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
@@ -733,7 +733,7 @@ Orienteering: Success or failure in the dangerous environment of the dungeon oft
 
 "as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."
 
--- https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
+--https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
 
 ---
 
