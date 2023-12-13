@@ -304,7 +304,7 @@ To prevent weapon clipping, a meshinstances.gd script should be attached to any 
 mood board and palette choices for each level?
     www.pictaculous.com
 
-"The main goal of this phase is to figure out the big picture ideas of the kit and how it fits in with the rest of the game.  This usually takes a relatively short period of time because it doesn't involve any actual content creation. Instead, you're mainly answering questions.  What is the visual theme of the kit? How is it different from other areas in the game? What kinds of spaces do you want to build with it?  How will be it be used?  How often will it be used? Some of these answers will be driven by design, others by art - it's important that both voices are being represented from the very beginning."
+"The main goal of this phase is to figure out the big picture ideas of the kit and how it fits in with the rest of the game.  This usually takes a relatively short period of time because it doesn't involve any actual content creation. Instead, you're mainly answering questions.  What is the visual theme of the kit? How is it different from other areas in the game? What kinds of spaces do you want to build with it?  How will be it be used?  How often will it be used? Some of these answers will be driven by design, others by art - it's important that both voices are being represented from the very beginning." --https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design
 
 
 ### 8.4. SOUND
