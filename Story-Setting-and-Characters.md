@@ -249,7 +249,8 @@ In a series of essays, The Alexandrian blog details these methods: non-linear du
 -- https://thealexandrian.net/wordpress/13103/roleplaying-games/jaquaying-the-dungeon-part-2-the-jaquays-techniques
 
 Landmarks that are also highly vertical?
-Maybe for at least dungeon level [REDACTED], there's a vertical vault that takes up the whole [REDACTED] sub-level vertical, with an entrance on a random level
+Maybe for at least dungeon level [REDACTED], there's a vertical vault that takes up the whole [REDACTED] sub-level vertical, with an entrance on a random level.
+
 Multiple entrances
 * church, secret way to get into [REDACTED] which then goes below with elevator (maybe even exotic material and the elevator goes all the way down to the top of the [REDACTED] entrance, or maybe it goes straight down the the reliquary, oh shit, and reliquary is a tower climb like Noita. Even that [REDACTED] as a secret side wall room with a [REDACTED] to an even more secret entrance, shit, maybe there's a whole 'nuther sub-dungeon that curls around the one normally available, that has only [REDACTED] stuff, no cultists
 * loose mossy ceiling somewhere outside church
