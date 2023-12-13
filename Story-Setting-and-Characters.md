@@ -119,29 +119,22 @@ have the main character have a weakness - amnesia at the very least
 
 
 character in survival horror
-    change through the story
-    give a severe flaw
-        amnesia
-        anarchist
-        MAD, DoA
-    make player sympathize with character
-    let the player make the final choice
+* change through the story
+* give a severe flaw - amnesia, anarchist, MAD, DoA
+* make player sympathize with character
+* let the player make the final choice
 
 
 
 rearrange objects in areas player has to return to
-    after saferoom
-    on ascent
-    effects that very much rearrange levels, a certain monser or spell effect causes you to 'forget', aka level layout changes
+* after saferoom, rarely shuffle map
+* on ascent
+* effects that very much rearrange levels, a certain monster or spell effect causes you to 'forget', aka level layout changes
     
 silent protagonist is scarier perhaps and lets you process the story at your own pace
-    optional from menu broken down by type
-        story
-        warnings
-        flavor
+* optional from menu broken down by type - story, warnings, flavor
 
-creepy erratic animations
-    Lost in Vivo, Silent Hill, Cry of Fear
+creepy erratic animations - Lost in Vivo, Silent Hill, Cry of Fear, Fears to Fathom 3
     
 
 
