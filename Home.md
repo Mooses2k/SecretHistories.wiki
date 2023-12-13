@@ -15,21 +15,19 @@ Start here-^<br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Story-Setting-and-Characters>Story, Setting, & Characters</a><br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Interface>Interface</a><br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Artifical-Intelligence>Artificial Intelligence</a><br>
-
-
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Technical-and-Development-Process>Technical & Development Process</a><br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Assets>Game Assets</a><br>
 <br>
-[Where's the Fun?](https://github.com/Mooses2k/SecretHistories/wiki/Where's-the-Fun%3F)<br>
+<a href=https://github.com/Mooses2k/SecretHistories/wiki/Where's-the-Fun%3F>Where's the Fun?</a><br>
 <br>
-
 <a href=https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html>Code Style Guide</a><br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Credits>Credits</a><br>
-
+<br>
 Welcome. There're not enough great open-source games out there. Let's make some memories...
 <br>
 <br>
+
 Demo intro video:
 https://github.com/Mooses2k/SecretHistories/assets/50756427/e31a2318-ac4f-4f8f-81ed-151d74591ef7
 <br>
