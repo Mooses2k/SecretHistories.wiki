@@ -79,15 +79,15 @@ A survival horror game’s goal is to unsettle the player and make him/her feel 
 
 relatively slow pacing until few moments of great tension and franticness, usually when you have already failed to control your environment, OSR-style - plans not surviving encounter with the enemy
 
+
 "So, how exactly do developers guide players’ imaginations to dark places? Sometimes it’s literally by putting them in dark places. But Milham explains that it’s not just about limiting the light in a scene, but also using lights that only illuminate a small portion of the environment. It’s something that we all recognize from the genre: lights that are bright when you stand next to them but throw very little light to the rest of a room. Developers will place those lights throughout a section and leave the intervening spaces in darkness so players have to cross a tense “no man’s land,” he says."
-
 "Adding ambiguous shapes, or adding or removing objects from a scene that a player is familiar with, can also play tricks with the mind. When I think back to the playable teaser (P.T.) for the now-cancelled Silent Hill reboot, the thing that sticks in my memory is not the disfigured, bloody baby in the sink, it’s the coat stand. It’s shaped vaguely like a human, and my stomach would do a flip every time I caught sight of it. Creative Assembly’s Hope says that the team used tricks like that in Alien Isolation, too. “Is that the Alien or is it the curve of a pipe? We had visual effects obscuring your view. The motion tracker is really useful, but we blurred the background,” he says."
-
 "Background noise is important, too. Grip aimed for “long, low tones throughout” in Amnesia, which make players feel immediately uneasy. “Low rumbles kick off something internal,” he says. And McKellan argues that Stories Untold’s often repetitive background noises, like heartbeats or computer bleeps, helped build tension.
+Part of the magic is pure talent – it’s sound designers creating individual noises that sound horrible. But it’s often the context and timing of those sounds that makes them scary. Play the sound of a horrible monster upon entering a certain area, for example, and players will constantly be on edge, waiting for it to jump out. A sudden swell in the music will convince players that danger is near. And a distinctive stabbing noise played when an enemy spots the player will cause panic, even if the player is looking at something as boring as a menu screen." --https://www.rockpapershotgun.com/four-developers-of-scary-games-explain-how-to-make-scary-games-very-scary-indeed
 
-Part of the magic is pure talent – it’s sound designers creating individual noises that sound horrible. But it’s often the context and timing of those sounds that makes them scary. Play the sound of a horrible monster upon entering a certain area, for example, and players will constantly be on edge, waiting for it to jump out. A sudden swell in the music will convince players that danger is near. And a distinctive stabbing noise played when an enemy spots the player will cause panic, even if the player is looking at something as boring as a menu screen."
 
-"I can't show you a receipt for true horror in a roguelike. What I can do, is give you a few hints. First of all, forget about combat. Make the player die each time he tries to fight, what he can't understand. Let information be _very_ sparse. Never allow the play to know more than 'just a little'. Leave always a huge area for the imagination. The Players imagination, by the way, is your greatest ally. Leave it room to produce it's own horrors. Never 'show' any monsters in full light. Let the player catch only a glimpse (or two, if he'll die anyway). Make the game really deadly -- every mistake should cost the player his life. Create an atmosphere of never-ending danger. Make the player paranoid. Make him do more stupid mistakes because of his paranoia. Make him go insane. Throw simple bats at him and make him believe that those are unspeakable horrors. Put a few asylums into your world. Always when the player thinks he knows something, show him, that he doesn't know anything. Build a scenery, that feels like home, and then when the player starts to feel 'home', destroy it on his eyes. An make him incapable of any action. Present an NPC that the player will start to like, will start to care for, and then kill him ruthlessly, or even better, change him into a nightmare. And again, the player should feel that he is *almost* helpless. Or even better --> kill the NPC and show the player that he *could* have saved him..."
+"I can't show you a receipt for true horror in a roguelike. What I can do, is give you a few hints. First of all, forget about combat. Make the player die each time he tries to fight, what he can't understand. Let information be _very_ sparse. Never allow the play to know more than 'just a little'. Leave always a huge area for the imagination. The Players imagination, by the way, is your greatest ally. Leave it room to produce it's own horrors. Never 'show' any monsters in full light. Let the player catch only a glimpse (or two, if he'll die anyway). Make the game really deadly -- every mistake should cost the player his life. Create an atmosphere of never-ending danger. Make the player paranoid. Make him do more stupid mistakes because of his paranoia. Make him go insane. Throw simple bats at him and make him believe that those are unspeakable horrors. Put a few asylums into your world. Always when the player thinks he knows something, show him, that he doesn't know anything. Build a scenery, that feels like home, and then when the player starts to feel 'home', destroy it on his eyes. An make him incapable of any action. Present an NPC that the player will start to like, will start to care for, and then kill him ruthlessly, or even better, change him into a nightmare. And again, the player should feel that he is *almost* helpless. Or even better --> kill the NPC and show the player that he *could* have saved him..." --https://www.roguebasin.com/index.php/Horror_in_Roguelike_Games
+
 
 Useful Tips for Horror Game Designers - https://horror.dreamdawn.com/?p=202230
 
@@ -99,9 +99,9 @@ Awareness that the games is trying to scare you (cutscenes, painstakingly timed 
 avoid monster design where fighting or getting past that will take dozens of tries to complete
 
 horror symbolism, deal with the character's and the viewer's secret shame
-    use it in character, enemy, and world design
-    uncanny is similar to us or what's expected, but not quite enough
-    very Maple County
+* use it in character, enemy, and world design
+* uncanny is similar to us or what's expected, but not quite enough
+* very Maple County Police
     
 fear of Cthluhu Mythos is fear of lack of control, isolation
 show late in the game how meaningless and inconsequential their decisions have been
@@ -116,22 +116,8 @@ make the objective and the level unclear, confuse the player
 have the monster one-shot the player
 have the main character have a weakness - amnesia at the very least
 
-6 scientific ways to trigger fear and anxiety
-    infrasound & low frequencies
-        low thumping & beating sounds
-    inhibiting coping mechanisms of the player
-        "It's important that you don't speak while playing this game." (loadscreen)
-        barricading doors behind them, crouching to stay quiet, stay still to listen for odd noises, some make noise or yell loud, some pretend inanimate objects have a personality, some leave and take a break in a more peaceful environment
-        "If you crouch and walk quietly, you make it easier for them to catch you."
-        have mic detect when player's making sound
-            options menu button for 'keep you honest'
-    develop fear in the player with specific cues
-        sound of moaning is distance, specific theme that plays when it spawns, 
-    fear generalization
-        mob mentality, other people telling you they're scared, ticket seller "why in god's name go up there?", maybe on the train, maybe the cab driver "watch your step", "step lively now"
-    fear of the unknown
-    darkness
-    
+
+
 character in survival horror
     change through the story
     give a severe flaw
@@ -140,8 +126,7 @@ character in survival horror
         MAD, DoA
     make player sympathize with character
     let the player make the final choice
-    
-    
+
 
 
 rearrange objects in areas player has to return to
@@ -158,6 +143,30 @@ silent protagonist is scarier perhaps and lets you process the story at your own
 creepy erratic animations
     Lost in Vivo, Silent Hill, Cry of Fear
     
+
+
+
+#### Ways to trigger fear and anxiety
+infrasound & low frequencies
+* low thumping & beating sounds
+
+inhibiting coping mechanisms of the player
+* "It's important that you don't speak while playing this game." (loadscreen)
+* barricading doors behind them, crouching to stay quiet, stay still to listen for odd noises, some make noise or yell loud, some pretend inanimate objects have a personality, some leave and take a break in a more peaceful environment
+* "If you crouch and walk quietly, you make it easier for them to catch you."
+*  have mic detect when player's making sound - options menu button for 'keep you honest'
+
+develop fear in the player with specific cues
+* sound of moaning is distance, specific theme that plays when it spawns, 
+
+fear generalization
+* mob mentality, other people telling you they're scared, ticket seller "why in god's name go up there?", maybe on the train, maybe the cab driver "watch your step", "step lively now"
+
+darkness
+
+fear of the unknown
+
+
 
 ### 4.2.2. LOCATIONS/LEVEL IDEAS
 
