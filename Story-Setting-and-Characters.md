@@ -29,6 +29,8 @@ targets for horror
 * The unseen. This is one reason why games like Slender or Amnesia (in which looking at the enemy too long damages or kills you) work so well.
 * The surprising. It's an obvious way to go, and kind of cheap, but even so, it's still worth having a few things jump at the player as long as it's not overused. Making them feel utterly unprepared is the best; for example, make an enemy jump out which requires the player to use a certain item to defend themselves against while the player has it stowed away in his inventory so that he has to run and hide to give himself time to pull it back out.
 * The unknown. If the player doesn't even know what the dangers they are encountering are, they have no idea what to do, so they will logically be as cautious as possible; the mere act of caution on all fronts can get one's heart racing."
+--https://www.reddit.com/r/gamedev/comments/1f4xk6/comment/ca6uabi/
+
 
 "To be quite honest, I've found that a lot of video games get horror "wrong". That is, they focus on scary monsters and the means to destroy them. This is especially true for FPS Horror games like Doom 3, Dead Space, and F.E.A.R., but even Survival Horror games like Resident Evil and Silent Hill fall into this trap.
 
@@ -43,6 +45,8 @@ With that in mind, I think game developers would do well to learn from other med
 * When contact does occur, the results are devastating (e.g., a main character dies)
 
 Essentially, instead of trying to create scary things in your game, you want to create a situation where the atmosphere forces the player to create scary things in their mind. There is nothing that you can create, no matter how masterfully done it may be, that will ever be more terrifying to the player than the things inside their own mind."
+--https://www.reddit.com/r/gamedev/comments/1f4xk6/comment/ca6vosy/
+
 
 against horror: it's okay that the player becomes more and more the hunter as the game and their skill and knowledge progresses. There should still be plenty of surprises, and still dread (you're always losing the bigger war, this run can end quickly, the darkness knows what you're doing)
 
@@ -61,12 +65,14 @@ no excessive jumpscare, they reduce the tension that's built up, best have only 
 coop in a horror game doesn't work well
 "Keep jump scares to a minimum
 A survival horror game’s goal is to unsettle the player and make him/her feel vulnerable as he/she is traversing the game environment, wondering what lurks in the shadows. This fear of the unknown is something that atmospheric tension can provide and sustain over the course of the entire experience. This is why jump scares, quite possibly the most overused scaring method in horror history, need to be used sparingly, if at all. Not only is it a terrible idea to rely solely on them, but jump scares lose their edge when used constantly. This can potentially result in the immersion being broken since the player will know what to expect when it comes to being scared."
+--https://www.gamedeveloper.com/design/the-key-to-designing-an-effectively-tense-survival-horror-experience
+
 
 "The predicament in all horror games is the manner in which they deal with combat. In non-horror games it's easy to use combat as the defining gameplay mechanic because there's no need to keep mysterious the beasts lurking in the shadows. In horror, the moment when a monster becomes familiar is when the tension and dread begins to deflate. There's no limit to fear of the unknown, but as soon as an enemy is quantifiable the boundaries are drawn. Fear will eventually become supplanted with frustration or, worse, tedium."
-
 "It's most important to us that the player never gets too familiar with the creatures encountered," said Thomas Grip of Frictional Games, creators of the Penumbra series and the forthcoming Amnesia."
-
 "When a player encounters an enemy enough times, movement patterns and such will quickly get established and the creature will become a familiar gameplay object instead of an unknown, lurking horror."
+--https://www.gamedeveloper.com/audio/revival-horror-new-ideas-in-fear-making
+
 
 "You need to allow room for the player to feel safe or experience relief in order to deliver the next startle or scare."
 * Lost In Vivo's rest places (safe rooms)
