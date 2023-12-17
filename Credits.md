@@ -41,9 +41,9 @@ Voice
 * and daniel_fordvo as the Pope
 
 Music
-* Braille Beats
 * Bernardo Cancelinha
 * [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
+* Braille Beats
 * [Freesound](https://freesound.org/)
 
 Testing & thank you
