@@ -21,6 +21,9 @@ Animations
 Illustration
 * [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
 
+Trailer
+* [Tomás "Wrothtyr" Matos](https://www.artstation.com/wrothtyr)
+
 Writing
 * Mooses2k
 * Secret Histories is based on "Antimemetics Division" by "qntm": https://scp-wiki.wikidot.com/antimemetics-division-hub
