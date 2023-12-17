@@ -8,6 +8,8 @@
 <br>
 <br>
 <br>
+<a href=https://youtu.be/pLpF8yBGvFg>Trailer</a><br>
+<br>
 Demo release available at 11:59PM, Dec 17th<br>
 <br>
 <br>
