@@ -8,6 +8,8 @@
 <br>
 <br>
 <br>
+Demo release available at 11:59PM, Dec 17th
+<br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview>Game Overview</a><br>
 Start here-^<br>
 <br>
