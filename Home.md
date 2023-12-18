@@ -10,7 +10,7 @@
 <br>
 <a href=https://youtu.be/pLpF8yBGvFg>Trailer</a><br>
 <br>
-Demo release available at 11:59PM, Dec 17th<br>
+Demo release available before end of December, 2023 "any day now"<br>
 <br>
 <br>
 <a href=https://github.com/Mooses2k/SecretHistories/wiki/Game-Overview>Game Overview</a><br>
