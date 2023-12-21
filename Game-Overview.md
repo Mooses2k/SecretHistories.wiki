@@ -15,7 +15,7 @@ _Cosmic horror with absolutely no tentacles._
 
 ### 2.2. GENRE
 
-Co-op or singleplayer 3D FPS stealth combat roguelite
+Co-op or singleplayer 3D FPS stealth/combat roguelite immersive sim
 
 
 ### 2.3. TARGET AUDIENCE
