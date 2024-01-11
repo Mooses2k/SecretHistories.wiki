@@ -50,6 +50,8 @@ Testing & thank you
 * Fuzz
 * Dokkae
 * Brandon
+* darthaegis
+* MarxMustermann
 
 Lurker on the Stoop
 * Doug Linder
