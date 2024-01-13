@@ -61,8 +61,8 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 
 Movement
 * **WASD** - directional movement
-* **Shift** - sprint/dodge/lunge(?)/kick(?) (loud, reduces stamina); Shift+forward (except in below scenario) = sprint; Shift+left/right/back = quick dodge/shift that direction; Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement_back; Shift+no movement keys = kick?
-* **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (not great since some people prefer hold versus toggle crouch) (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)?
+* **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead)
+* **LCtrl** and **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (not great since some people prefer hold versus toggle crouch) (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)? Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. Some of these keys could be used for other useful things like off-hand use_secondary or push-to-talk, for instance
 * **Space** - jump/mantle 
 * **Caps Lock** - (optional) toggle walk/jog (One reason to avoid this key would be we expect typing with Enter to eventually be a thing)
 
@@ -88,8 +88,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * **Left-click** - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * **Right-click** - Cut (as above but slashing motions)
 * **Right-click (held, quickly press Left-click)** - reversing curve-around-the-guard thrust
-* **LCtrl** - maybe if pressed alone, kick (doors, Sparta, downed enemies stomp), if Right-click is held, then performs a weapon melee (hilt/pommel/butt-strike/bayonet) (or maybe make this LShift - when tapped is kick, when held is sprint; this frees up LCtrl for push-to-talk or something else) (alternatively, F aiming low on doors like Ready or Not, similar thing for enemies?); kicking shortly after an enemy kicks, while facing them, will stop their kick; also see LCtrl above in the Inventory section (undecided purpose)
-* **R** (offhand) and **Mouse-thumb** (mainhand) - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes
+* **R** (offhand) and **Mouse-thumb** (mainhand) - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes; for sabre, it puts you in a 'hanger' guard
 
 Firearm (main-hand)
 * **Left-click** - fire
