@@ -61,10 +61,9 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 
 Movement
 * **WASD** - directional movement
-* **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead)
-* **LCtrl** and **C** and **LAlt** - toggle crouch (offer hold or toggle as option) or perhaps 'tap to crouch, holding goes to prone' (not great since some people prefer hold versus toggle crouch) (can then be released and tapping or holding the key from prone will stand to a crouch, or perhaps kick while crouched goes prone)? Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. Some of these keys could be used for other useful things like off-hand use_secondary or push-to-talk, for instance
-* **Space** - jump/mantle 
-* **Caps Lock** - (optional) toggle walk/jog (One reason to avoid this key would be we expect typing with Enter to eventually be a thing)
+* **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead); kick while crouched goes prone (kicking your legs out backwards to pushup position)
+* **LCtrl** and **C** and **LAlt** - hold crouch (toggle is an option); tap crouch will stand from crawl if hold crouch in Settings; tap crouch will go to crouch is toggle crouch in Settings; Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. LAlt, for instance, could be put to good effect
+* **Space** - jump/mantle/stand-from-crawl
 
 Inventory
 * **1**-**0** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
