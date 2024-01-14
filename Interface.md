@@ -108,7 +108,7 @@ Interface & misc
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
 * **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
 * **Esc** - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
-* **F11** and **Alt-Enter** - fullscreen / previous windowed mode toggle
+* **F11** - fullscreen / previous windowed mode toggle (**Alt-Enter** not used due to weird interactions with window managers sometimes)
 
 Map & journal interface
 (Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
