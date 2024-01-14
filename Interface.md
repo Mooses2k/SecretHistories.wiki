@@ -69,11 +69,10 @@ Movement
 Inventory
 * **1**-**0** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
-* **T** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
+* **T** or **G** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
 * **TAB** - (optional) wield/holster current items
 * **H** - (optional) holster offhand item
-* **G** - (optional) throw consumable in lowest numbered slot; hand used to throw prefers an open hand, then a hand that isn't holding a lit light-source, then the main-hand
 
 Off-hand
 * **E** - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
