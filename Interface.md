@@ -62,11 +62,13 @@ There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attac
 Movement
 * **WASD** - directional movement
 * **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead); kick while crouched goes prone (kicking your legs out backwards to pushup position)
-* **LCtrl** and **C** and **LAlt** - hold crouch (toggle is an option); tap crouch will stand from crawl if hold crouch in Settings; tap crouch will go to crouch is toggle crouch in Settings; Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. LAlt, for instance, could be put to good effect
+* **LCtrl** and **C** - hold crouch (toggle is an option); tap crouch will stand from crawl if hold crouch in Settings; tap crouch will go to crouch is toggle crouch in Settings; Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. LAlt, for instance, could be put to good effect
 * **Space** - jump/mantle/stand-from-crawl
+* **Q** & **E** (optional) - lean left, lean right; hold together to lean forwards
 
 Inventory
-* **1**-**0** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
+* **1**-**0** (tap) - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
+* **1**-**0** (hold then tap another #) - swap items between those hotbar slots
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** or **G** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
@@ -74,33 +76,30 @@ Inventory
 * **H** - (optional) holster offhand item
 
 Off-hand
-* **E** - evoke/engage/execute/eat/empty(into your mouth) offhand item; swing off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw as in throwing knives or lit bomb (E to light bomb, E to throw bomb)
-(E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
+* **LAlt** - primary use offhand item; thrust off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw lit bomb 
 * **Q** - cycles through small items in inventory and sets the item to be in the off-hand
 * **Q (held half a second then released)** - swap items between hands if possible (maybe have this replace H holster instead)
-* **Ctrl** - Optionally, this could be the secondary-use for offhand, allowing rotation, slashing, and even ADS, or kept free for push to talk (though we eventually want always on mic for gameplay)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
-* **Left-click** - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
-* **Right-click** - Cut (as above but slashing motions)
-* **Right-click (held, quickly press Left-click)** - reversing curve-around-the-guard thrust
-* **R** (offhand) and **Mouse-thumb** (mainhand) - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes; for sabre, it puts you in a 'hanger' guard
+* **LMB** - Thrust (holding it down goes through the full attack; letting go retracts to guard; tapping briefly can be a feint and then hold down the attack on another side) (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
+* **LMB** (double-tap) - Cut (as above but slashing motions)
+* **R** (offhand) and **Mouse-thumb** (mainhand) - reverse grip (dagger or similar) - more damage with reverse grip but more parryable, lower range slashes; for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held
 
 Firearm (main-hand)
-* **Left-click** - fire
-* **Right-click** - aim (typically just more accurate, slight zoom, slows movement)
+* **LMB** - fire
+* **RMB** - aim (typically just more accurate, slight zoom, slows movement)
 * **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving firearm to main-hand, reloading, then moving firearm back to off-hand, and taking out main-hand item
-* **R (held)** - shows other ammo types in a radial menu, shows how many you have, unload is an option as well
+* **R (held)** - shows other ammo types in a radial menu & shows how many you have?, unload is an option as well (or maybe R (held) is just unload)
 * **B (tap)** - switches sights if more than one set (iron-sights <-> scope)
 
 Interface & misc
-* **F (easily swapped with E if preferred) & Right-click when aiming at interactable at close range** - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details
+* **RMB** - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details; it's ADS if a ranged weapon is in the main-hand and not pointing at interactable/pickable-item
 * **Z (tap)** - zap a spell? (spoiler territory) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
 * **Z (held)** - select spell/scroll? possibly slowing down time
-* **N (tap)** - open/close hood of belt-attached lantern; if that slot is selected in the main hand, then move the lantern to and from the belt slot
-* **N (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
+* **F (tap)** - open/close hood of belt-attached lantern; if that slot is selected in the main hand, then move the lantern to and from the belt slot
+* **N & maybe F (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
 * **Tab (maybe) and M** - map & chalk (always main-hand)
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
@@ -110,9 +109,9 @@ Interface & misc
 
 Map & journal interface
 (Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
-* **Left-click (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
-* **Left-click (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point; then book quickly comes back to hand
-* **Right-click (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end for quickest access)
+* **LMB (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
+* **LMB (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point; then book quickly comes back to hand
+* **RMB (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end for quickest access)
 * **B** and **Mouse-thumb** - held or toggle to zoom in further, one page width taking up whole screen or so to better read journal writing and maps
 * **R** - 'read' current item (show accessible font printout of it and perhaps even voice it if that's chosen in Settings Menu)
 * **Enter** - write note on/beside page/map if possible?
@@ -143,7 +142,7 @@ Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
 * **E** - enter new shells
 * **R** - racks shotgun
-* **Right-click** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
+* **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
 
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
@@ -228,6 +227,7 @@ R as offhand use_secondary has a couple issues (C better on both points):
 1) reloading very important and should override always
 2) if use_secondary is held plus WASD to rotate offhand, that's some piano yoga shit with your fingers.
 
+(E can be swapped with F below and still feel sensible, meaning left-hand trigger finger will be used to fire)
 
 
 ### 5.4 HELP SYSTEM
