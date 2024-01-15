@@ -157,14 +157,6 @@ Uses of interact button:
 * maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-click when empty hand since it kinda conflicts with the below use)
 * context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
 
-
-Throwing knives are still E or L-click to stab, for consistency and because you can realistically stab with them?
-
-
-Shorter grab/pickup range? Does it remove the ability to 'lean over a table to grab something?
-Much shorter and you can't pick stuff off the ground without crouching, which is, of course, realistic.
-
-
 Being grabbed and thrown or falling a certain distance can make the target rotate, including player's viewport. Press space to stand if grounded.
 
 
@@ -172,8 +164,26 @@ Have light sources automatically pointed towards or held up to important things;
 Auto zoom in on paintings thing can also hear what's going on in them very quietly, like Mundaun.
 
 
-Shadow/blink dodge when enabled as spell with probably space+direction, similar to what we might do for lunging in melee
+Shadow/blink dodge when enabled as spell with probably spacebar+direction, similar to what we might do for lunging in melee
 
+Z (zap spell) context dependant? If falling more than ten feet, Z is always Feather Fall if you have it?
+Or maybe FeatherFall is cast ahead of time and gives an amount of on-demand low-thrust SPACE levitate
+
+
+Left-click punch/knock or push door; knock on wall to test for secret, probably Interact key better for this, the knock thing is nice though
+
+RMB is dedicated interact button. Overrides (lower priority and interact with object/enemy):
+* When not aiming at object or enemy and ranged weapon equipped in main hand: ADS
+* If in dusty/smoky/gassy area (and ranged weapon not equipped?): hold breath
+* If nearby suspected visual basilisk or similar threat (and ranged weapon not equipped?): close eyes
+* If none of the above: slight zoom
+
+
+could double-tap R to reload offhand (putting away mainhand, moving it to mainhand, etc)
+
+
+
+#### DISCARDED IDEAS AND REASONS WHY WE DON'T LIKE CERTAIN OPTIONS
 
 L-click melee, R-click held ADS firearm - neat but too limiting for our offhand thing (Dream Cycle)
 
@@ -184,17 +194,6 @@ What about: R-click is rotation, L-click is thrust or action - swing like Die by
 Space aiming low for context-kick at doors and folks? Frees up LCtrl.
 Ctrl for ADS/manipulate offhand? I mean...nobody wants to have to manage much more than movement with WASD hand, but this would probably be the best key due to the pinky not affecting WASD to give the ability to rotate offhand items to pour etc
 Ctrl (held) for close eyes?
-
-
-Tab to draw and holster weapons?
-Right-click to draw item?
-L-click to interact with empty hand then? Context sensitive for punch and knock, of course.
-Left-click punch/knock or push door; knock on wall to test for secret, probably F better for this
-
-
-Z (zap spell) context dependant? If falling more than ten feet, Z is always Feather Fall if you have it?
-Or maybe FeatherFall is cast ahead of time and gives an amount of on-demand low-thrust SPACE levitate
-
 
 
 Some inventory ideas:
@@ -220,7 +219,16 @@ ALT INTERACTION IDEA, basically no F key, Left-click is right-hand use
 
 blindfold and earplugs? maybe O or P for that? not really needed
 
-Do we want a Cyberpunk 2077 style hold-R-Click to zoom when hands empty? Duplicated a bit by having B binocs and R-Click interaction overloaded and possibly eventually that be a hook punch.
+Consider interact on middle low part of door for kick or https://github.com/Mooses2k/SecretHistories/issues/573
+
+Tiny items on ESC menu? I don't really want to encourage going to a pause menu...maybe don't pause ESC? Issue is if people really want to PAUSE, it just encourages saving and leaving?
+It's annoying to not allow saving at any time. =/ Maybe at least have it item based
+
+R as offhand use_secondary has a couple issues (C better on both points):
+1) reloading very important and should override always
+2) if use_secondary is held plus WASD to rotate offhand, that's some piano yoga shit with your fingers.
+
+
 
 ### 5.4 HELP SYSTEM
 
