@@ -202,6 +202,9 @@ Upon encountering some enemies, go to 2 frames a second, camera shutter sound,  
 
 An enemy you should have to look at the ground near them. Vision blanks if look at directly - one of the floating eye enemies
 
+when loose visual track of player - would eventually help to have a behavior to have them go into nearest room if lose visual contact do a look aruond animation - 
+
+
 
 ### 6.2. NON-COMBAT AND FRIENDLY CHARACTERS
 
