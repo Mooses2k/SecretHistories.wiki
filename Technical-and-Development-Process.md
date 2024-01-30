@@ -249,7 +249,6 @@ Variety is the objective, not pure random (10,000 bowls of oatmeal problem). We 
 
 Realistic and photogrammetry are good for this.
 
-
 Material/texture size rules:
 * 512 for small things
 * 1024 for most equipment held or seen near camera
@@ -260,6 +259,8 @@ Game download size: smaller the better
 Smaller textures allow running the game on a wider range of computers
 Larger textures can be mipmapped and downscaled easily
 Best practices here are still an open question with a wide range of opinions
+
+For export files: use glbs/gltf - If it's not a modular set, on the same skeleton (firearms), or a 'broken version of an item' set, every single item should be in a separate glb (for ease of adding to item scenes).
 
 
 I actually don't have the specs on the corner pillars, since they're pretty new and the dev has recently tweaked them. My guess is radius about 0.25m radius
