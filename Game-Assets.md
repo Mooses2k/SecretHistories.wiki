@@ -33,154 +33,14 @@ With good textures, low poly doesn't look low poly at all.
 
 Parallax occlusion and normal mapping work wonders, along with good lightmapping.
 
-.455 Webley Mk I [11.55×21.7mmR]: Introduced in 1891. 265 grain (17.2 g) solid lead round-nosed bullet propelled by black powder. All subsequent .455 designs used cordite propellant. In 1894 some Mark I cartridges were loaded with cordite (identified by a case cannelure and "C" headstamp) but it was found combustion was more efficient in a shorter case.
-
-In 1890 the UK gunmakers of Purdey developed their first effective single trigger for a double barrel shotgun.
-
-Guns:
-Sawed-off double-barrel shotgun
-Double-barrel shotgun
-Martini-Henry in .577/450
-this ridiculous thing in .577/450: https://www.youtube.com/watch?v=zTvxFNRLbiw
-
-Melee:
-Hunting/kitchen knife - might be in the existing props pack
-1845 Infantry Officer Sword - Wrothtyr made it
-Rock (size of a brick) - make a few using the same texture
-Mace - https://sketchfab.com/3d-models/mace-05beae26a9bb46dea8dd888e54b0b74a
-Hatchet - https://sketchfab.com/3d-models/hatchet-7ab71edf94904d6ca08be972ae062c5a
-Pitchfork (bulky item) - https://sketchfab.com/3d-models/pitchfork-24e08392fa484f9b8de902982eded814
-Halberd (bulky item) - https://sketchfab.com/3d-models/halberd-134f4b47e6a54bce923cce9d6c192c29
-
-* Martini-Henry obrez in same cartridge
-    shortened, maybe call it a Vodka Martini as an obrez joke? Or a dirty martini or Martini with a twist
-
-everything here:
-https://soi.itch.io/medieval-interior-asset-pack
-+
-* overcoat (1 armor)
-* .cultist robes (0 armor)
-* .padded jack (2 armor)
-* cuirass (3 armor)
-* +Club/cudgel (improvised weapon that can be broken from furniture procedurally)
-* +pointy stick (improvised weapon that can be broken from furniture procedurally)
-* small hammer (tiny item, used with spikes)
-* .mace
-* crowbar
-* sledgehammer
-* pickaxe
-* knife
-* dagger
-* .1892 or 1895 Infantry Sword or Navy Officer's Sword or 1845 "Wilkinson" sword (https://sketchfab.com/3d-models/highland-officers-sword-f957820ce0c645f5a36d0e89350964ef)
-* +broom (effective versus things on the floor like caltrops, ball bearings)
-* +staff
-* .pitchfork
-* wood axe
-* .Webley Mk IV revolver & ammo
-* .double-barrel shotgun & ammo
-* .sawed-off shotgun & ammo
-* +pump shotgun
-* .Martini-Henry & ammo
-* .Martini-Henry obrez & ammo
-* .Lee-Metford rifle
-* +two-bore (elephant gun)
-* bronze four-spring spike-thrower
-* loose candle
-* .candle in hand holder
-* candelabra (shown in link but not listed)
-* torch (not sure if present in pack)
-* velum candle lantern
-* bullseye candle lantern (dark lantern)
-* oil/kerosene lantern
-* oil/kerosene bullseye lantern (Crescent Lamp)
-* map/compass/thermometer & chalk (special equippable, hold M to bring up)
-* medical supplies (equippable, stack)
-* +rope (stack is length)
-* twine? (tiny item)
-* block and double tackle (getting complicated here)
-* grappling hook
-* 10 foot pole (occasionally with a hook on the end :) )
-* net
-* +railroad spike
-* +piton (later, when have ropes)
-* dynamite
-* cannonball grenade
-* firebomb (molotov)
-* +pot of Greek fire with caltrops inside
-* +clay pot full of snakes
-* +caltrops
-* bag of ball bearings
-* manacles
-* bell
-* hand mirror
-* waterskin/air bladder
-* alchemical glue
-* alchemical coolant
-* alchemical lubricant
-* universal solvent
-* magnet
-* spyglass
-* padlock
-* key (tiny item)
-* skeleton key (instead of thieves tools, the more skeleton keys you have, higher unlock chance?) (tiny item)
-* rock & coal
-* bundle of supplies
-* various foods
-* bottle (all bottles/potions are stackable)
-* bottle of water
-* bottle of wine
-* bottle of whiskey (Potion of Liquid Courage)
-* bottle of blood
-* bottle of kerosene
-* pouch of x (sand/bone dust/etc)
-* smoking pipe (shows air flow directions to detect secret doors etc)
-* bucket
-* sack
-* bedroll
-* boards
-* nails
-* chair
-
-GRAB AND DRAG BUT NOT EQUIPABLE:
-everything from: https://soi.itch.io/medieval-interior-asset-pack
-+
-* sarcophagus lid
-* metal chest
-* lever
-* brazier on tripod
-* floor-standing candelabra
-* altar
-* chains hanging from ceiling
-* sheets and tapestries hanging, obscuring vision
-* crate, small and large
-* bin, small and large
-* bed
-* campfire
-* +ladder
-* +raft/rowboat & paddle
-
-MISC INVENTORY AND OTHER STUFF FROM THE ERA
-* matches (or unlimited?)
-* lanterns
-* torch
-* medical stuff of the era, (can be more complicated later, IA level is fine for now) - historical medicine more or less: laudanum, morphine, amphetamine? Bandages, lithium; tonics, potions, tinctures
-* Infra Arcana other items
-* Casimir Zeglen silk bullet-resistant vest & late metal cuirasses & 'improvised lobster armor'
-* https://smallwarsjournal.com/jrnl/art/the-history-of-body-armor-from-medieval-times-to-today
-
-* strange devices (spoiler territory)
-
-* rope and grapple
-* other OSR stuff?
-
-* Incredibly rare item or boon which grants unlimited luck for short period
+Example items for game:
+https://github.com/Mooses2k/SecretHistories/issues/601
 
 
 ### 8.2. ANIMATIONS
 
-(believable animations will go a long ways towards prettying up the game)
+Believable animations go a long ways towards prettying up the game.
 
-(heads need to be able to pivot to look at player)
 
 TYPES
 * by hand
@@ -228,7 +88,7 @@ Interaction
 Ranged weapons
 * Aim handgun
 * Shoot handgun
-* Reload reolver
+* Reload revolver
 * Reload sawed-off/double-barrel
 * Reload Vodka Martini
 * Aim longgun
@@ -265,6 +125,7 @@ dodges & lunges
 https://gameassetsfree.com/assets/101692-advanced-arpg-combat-system-v2-4-25-unreal-engine/
 for reverse engineering?
 
+
 ### 8.3. MODULAR KITS
 
 We make extensive use of modular kits to procedurally build our world.
@@ -281,7 +142,6 @@ The standard unit of gridspace is the 1.5m (5') cube. Two of these vertically is
 
 1.5m (5ft) and 3m (10ft prefab) standard for D&D compatibility and tight spaces
 
-
 Each wall segment should be 0.15m (1ft = 0.3048m / half for each side). This means that with two of these 0.15m segments back to back, walls are typically 0.3m deep.
 
 Floor tile meshes should never rise much above 0, collision should be at 0.
@@ -294,7 +154,7 @@ Common prefab sizes:
 * 20'x30' room
 * 30'x30' room
 
-player about 1.7m tall x 0.3m wide
+player about 1.65m tall x 0.3m wide, camera at 1.55m. Cultists taller.
 
 45* maximum slope traversable
 * Skyrim team recommends 2 character widths as minimum horizontal space
