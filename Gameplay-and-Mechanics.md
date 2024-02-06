@@ -762,6 +762,26 @@ almost all gun loot (not necessarily ammo loot) in game should be found on chara
 
 
 
+GAMEPLAY IDEA
+Brandon ideas:
+breaking padlocks and hinges
+oiling hinges
+Conversation, I love the concept of there being... more of a way to roleplay, more of a self-input/word recognition software that somehow circles back to the coding that you'd want for the stories would be absolutely neat, but probably well beyond what we've tech for, especially on an indie level.
+Pushing, shoving, beating a bro with another bro, in terms of combat...
+throwing dirt
+doors, Cracks for lighting, for seeing through...hearing through...
+Climbing in weird places?
+Digging holes? under a door?
+
+
+really dig into the alienation and removing the comfortable in subtle ways
+
+
+Also go with Garrett's "not a murderer, just a thief" ethos
+	any penalties? if cultists learn you're killing, they get more bloodthirsty? maybe every DGD thing you kill comes back at you in the Dream?
+
+
+
 
 SECRETS
 * Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
