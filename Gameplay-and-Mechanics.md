@@ -754,6 +754,15 @@ almost all gun loot (not necessarily ammo loot) in game should be found on chara
 
 
 
+
+
+
+"I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."
+--https://grognardia.blogspot.com/2009/11/review-stonehell-dungeon.html
+
+
+
+
 SECRETS
 * Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
 * 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
