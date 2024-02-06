@@ -126,6 +126,47 @@ https://gameassetsfree.com/assets/101692-advanced-arpg-combat-system-v2-4-25-unr
 for reverse engineering?
 
 
+
+Navidson hallway in MyHouse.WAD
+A NaissencEy bit
+
+
+
+D&D style 1d6 damage most things?
+
+
+
+
+
+
+
+CAMERA ANIMATION
+stay away from rotation when moving camera usually unless take control from player, but translation bob is fine
+
+use camera shake whenever take away control from player
+
+
+
+ANIMATIONS
+That said animation blend tree has a bone filter on some nodes and then an "add" mode for blending where you can say "take these bones and add them over the top of this other animation" which I think would work fine for your case
+Mooses2k — Today at 11:43 AM
+I should mention we're still on 3.5 for the moment. That available there?
+lewiji — Today at 11:53 AM
+Sure 
+
+https://docs.godotengine.org/en/3.5/classes/class_animationnodeadd2.html?highlight=add2
+
+https://docs.godotengine.org/en/3.5/tutorials/animation/animation_tree.html#blend2-blend3
+
+Check the bone filtering lower down there, a bunch of those blend tree nodes have that option (oneshots etc) then can use add2 to stack them
+
+
+ANIMATIONS
+FPS legs https://www.youtube.com/watch?v=Fn5B2Yi5Y7E
+
+
+
+
 ### 8.3. MODULAR KITS
 
 We make extensive use of modular kits to procedurally build our world.
