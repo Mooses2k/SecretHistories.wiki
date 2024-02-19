@@ -23,8 +23,13 @@ Want to achieve the wonder and interestingness of exploring a Dark Souls level; 
 
 
 ### 8.1. MODELS
-
-(objects and characters should have origin bottom-center) (floors: top-center) (walls should be 1.5m x .15m x 3m and should be grid-center pivot aligned
+Where to place origin:
+* Walls - walls should be 1.5m x .15m x 3m and should be grid-center pivot aligned
+* Floors - top-center
+* Ceilings - where the floor below would be, center
+* Other static bodies
+* Characters - center of mass
+* Any other rigid body - center of mass
 
 
 You can hide the low polyness of a 3d model very easily with high quality textures, especially when you add normal and occlusion map. So the highly minimalistic low poly style is just a lot more recognizable as such and is what pops into peoples minds when you talk about low poly.
