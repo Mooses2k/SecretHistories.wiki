@@ -28,7 +28,7 @@ Where to place origin:
 * Floors - top-center
 * Ceilings - where the floor below would be, center
 * Other static bodies
-* Characters - center of mass
+* Characters - bottom center
 * Any other rigid body - center of mass
 
 
