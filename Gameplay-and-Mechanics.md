@@ -544,6 +544,10 @@ have the player voice and even enemy behavior react to hoarding. Like, ideally, 
 Does cacheing make sense ever for the game progression I have planned?
 Why? For ascent, maybe - what about weapons with other ammo to come back for when exhaust others?
 
+Having treasure affect score leads to caching which is fun unoptimal.
+How about cacheing for useful items?
+Stuff not left in a safe room tends to disappear?
+
 Carrying a loot sack?
 * extra weapons and equipment and the cost of noise, speed, and inability to carry it past many obstacles...we don't want to boor people by having them take each item out individually, ferry it across, and put it back in the sack, though...
 
