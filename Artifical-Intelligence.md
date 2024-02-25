@@ -182,6 +182,8 @@ Track time spent searching and give up, but don't go back to idle
 
 https://www.lancaster.ac.uk/stor-i-student-sites/tamas-papp/2020/04/23/fear-shortest-path-for-challenging-ai/
 
+Have AI patrol around large rooms and to objects not just random tile nearby.
+
 
 #### AI BEHAVIORS - FOR HORROR
 (many of these tricks should be used only once per run to avoid over-familiarity)
