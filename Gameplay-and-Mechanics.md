@@ -791,3 +791,11 @@ SECRETS
 * Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
 * 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
 * "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
+
+
+
+* TO GAMEPLAY
+Core tenets of classical survival horror:
+	Control of camera and what player allowed to see
+	Combat uncertain benefit, don't drop much or any resources, often not worth taking the risk (maybe no extra ammo on cultists?)
+	Player has limited resources to work with and is likely underpowered compared to the challenges they face
