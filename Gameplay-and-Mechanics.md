@@ -402,6 +402,9 @@ Doors can be exploded or kicked open to damage and/or stun enemies like Dead Cel
 
 Have feelings for levels like some roguelikes, voiced by player
 
+Dungeon population amounts - monsters, treasure, traps, special features, empty rooms, etc
+https://www.enworld.org/threads/the-basic-expert-dungeon.688639/#post-8640505
+
 
 ### 3.2.8. LOSING & ADVANCEMENT
 
