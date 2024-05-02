@@ -119,30 +119,31 @@ Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
 * **Mouse-thumb** - pull back hammer
 * **Mouse-far-thumb** – open or close shotgun/cylinder swing out and in/magazine eject
 * **R** - remove spent shells/ejector rod
-* **E** - enter new shells (with speedloader if available) (feat to do two at a time)
+* **LAlt** or **E** - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Bolt-action/stripper-clip reloading (option for easy reloading with R)
 * **R** - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
-* **E** - set stripper-clip in grooves
+* **LAlt** or **E** - set stripper-clip in grooves
 * **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
 Pre-swing-out-cylinder revolver reloading like the Single Action Army (option for easy reloading with R)
 * **Mouse-thumb** - pull back hammer
 * **Mouse-far-thumb** – open/close loading cover
 * **R** - remove spent shell
-* **E** - enter new shell
-* **Q**? **Q** & **F**? **F**? **V**? - rotate cylinder
+* **LAlt** or **E** - enter new shell
+* **Q** & **E**? - (overriding proposed lean keys) rotate cylinder
 * **V** for hammer if in off-hand? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
 Lever-action/Tube-magazine Reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
-* **E** - enter new shells
+* **LAlt** or **E** - enter new shells
 * **R** - racks shotgun
 * **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
 
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
 * https://github.com/Mooses2k/SecretHistories/issues/268
+
 
 #### 5.2.1 SOME OTHER IDEAS
 
