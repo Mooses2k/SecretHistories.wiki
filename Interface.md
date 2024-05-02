@@ -6,13 +6,9 @@ Minimum of UI (avoid bars, numbers, etc), HUD diagetic - how you're moving, bloo
 * heavy breathing for stamina?
 * bleeding and favoring limbs/wobbling for injury; shrinking, red vision
 * remembering/physically checking ammo remaining
-* maybe two small rings around base of player for luck (only shown upon inventory interaction or main menu press, or when losing one?
 * if do have popouts, keep to sides of screen, not a toolbar on bottom, right-side, left-side slideouts for inv and char? keep center play space more square?
 
 Mundaun auto zoom in on paintings in center of screen and nearby while stationary, with a subtle sound effect
-
-Hhave message history like a roguelike?
-Graveyard file shows it too
 
 Default FOV on PC will be a claustrophobic 70-75*
 
