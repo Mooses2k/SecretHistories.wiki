@@ -111,7 +111,7 @@ Map & journal interface
 * **B** and **Mouse-thumb** - held or toggle to zoom in further, one page width taking up whole screen or so to better read journal writing and maps
 * **R** - 'read' current item (show accessible font printout of it and perhaps even voice it if that's chosen in Settings Menu)
 * **Enter** - write note on/beside page/map if possible?
-* **Tab (maybe) and M and Middle-click** - put book away and take out previous item in main-hand
+* **Tab (maybe)** and **M** and **Middle-click** - put book away and take out previous item in main-hand
 
 OPTIONAL FIREARM REALISM MODE (play Receiver and you'll either 'get it' or you won't; if you don't 'get it', use easy reloading by pressing R):
 
