@@ -70,20 +70,9 @@ But it's the knowledge stage that Shouldice likes best - when you have "the bits
 
 
 ### Tabletop
-"So the game is about undisciplined adrenaline 
-freaks who want to get rich without doing
-an honest day’s labor. By presenting an adventure 
-hook in such a game, a Referee means
-two things: “There is a carrot here!” and “By
-chasing after this treasure, you are giving me
-permission to screw around with you so bad
-and do my best to beat you to death with this
-stick!” And the players will take it and they will
-like it (if both the stick and the carrot are inter-
-esting enough!), because what else could they
-possibly expect playing characters that crawl
-into dark holes, armed to the teeth, preparing
-to slaughter and loot?"<br>
+"So the game is about undisciplined adrenaline freaks who want to get rich without doing an honest day’s labor. By presenting an adventure hook in such a game, a Referee means two things: “There is a carrot here!” and “By
+chasing after this treasure, you are giving me permission to screw around with you so bad and do my best to beat you to death with this stick!” And the players will take it and they will like it (if both the stick and the carrot are interesting enough!), because what else could they possibly expect playing characters that crawl
+into dark holes, armed to the teeth, preparing to slaughter and loot?"<br>
 -- James Edward Raggi IV
 
 The purpose of games is, ultimately, to have fun. But worrying about the
