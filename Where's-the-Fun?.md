@@ -3,8 +3,7 @@
 Rule 0: This should be fun.<br>
 This game falls close to the simulation end of the simulation-arcade spectrum. I'd like to think the realism-fun spectrum is a false dichotomy, however, we want to be careful to remember: you are choosing to spend time escaping from the real world here, so fun should be the right choice each or most times. Fun is different for different people, and some things that get too over-simplified and arcadey will break suspension of disbelief for some.
 
-Roguelikes:
-
+### Roguelikes
 "Complex systems that require me to be strategic and tactical at the same time. Also building tons of characters and playing around the game.
 Also, YASD."<br>
 -- https://www.reddit.com/r/roguelikes/comments/85tj6g/why_do_you_love_roguelikes/
@@ -35,21 +34,17 @@ They hit that sweet spot that is defined by one of my favorite game design princ
 The fact that the complexity of RLs comes from simple individual elements also means that you never have to read the manual before beginning.. which you definitely can't do with chess, for example, or Magic: The Gathering! Each individual concept is very simple - sure, a RL may have hundreds of wands, scrolls and potions, but you don't need to know any of that in advance, all you have to do is try your new thing once, learn what it does and then you're good to go for next time. It's all very intuitive and lets you learn while you play, which is amazing - but at the same time, as all rogues here know, it gives birth to a level of complexity and richness that is almost unmatched in the gaming scene... it's a bit of a miracle of game design, to be honest."<br>
 -- https://www.reddit.com/r/roguelikes/comments/85tj6g/why_do_you_love_roguelikes/
 
-"Impermanence
-        I think the reason to play roguelikes in general, and NetHack in particular, is what it teaches you about the impermanence of all things. This is such an important life lesson that many Eastern religions make this a focal point.
-        For example, take Tibetan Buddhists. They have a ritual where they painstakingly craft an incredibly detailed sand mandala. The work takes days. Then they destroy it.
-        Many modern roguelikes downplay the pain of permadeath by making the game fairly short. If you die, then you lose 20-40 minutes of work in a worst-case scenario.
-        NetHack embraces the philosophy of permadeath. You can put in 12 hours or more carefully crafting a character. You are extremely careful to be fully mindful at all moments. You’ve thought about all 40,000 keystrokes that you’ve made to this point.
-        Then maybe you get impatient and press left one too many times and die.
-        Maybe you stop paying careful attention for just a tiny moment. Maybe you just didn’t realize that a sea creature could grab you and pull you in. Maybe it is completely out of your control and a black dragon spawns due to pure randomness and blasts you with disintegration.
-        All your work is gone forever.
-        Maybe I just think about stuff too much, but when this happens to me it really forces me to confront the idea of impermanence.
-    Lessons for Life
-        All of the scenarios I just listed have corresponding counterparts in real life. Maybe you are a really careful driver, but in a moment of impatience you don’t look both ways and you are in a serious accident.
-        It only took that tiny moment. Maybe you didn’t realize that the intersection gave the other person the right of way. Maybe you were careful, and randomness put you in a position where the other person was drunk.
-        The point is that your actions and choices have consequences that are sometimes irreversible. Randomness has consequences that are sometimes irreversible.
-        Just as the Buddhist ritual teaches you this lesson and lets you think about it before the consequences are real, NetHack also teaches you this lesson.
-        This may seem silly to people who haven’t experienced putting a whole day of effort into something that gets lost forever, but it really makes you think about these issues and which of your choices led you there."<br>
+"**Impermanence** - 
+I think the reason to play roguelikes in general, and NetHack in particular, is what it teaches you about the impermanence of all things. This is such an important life lesson that many Eastern religions make this a focal point. For example, take Tibetan Buddhists. They have a ritual where they painstakingly craft an incredibly detailed sand mandala. The work takes days. Then they destroy it.
+
+Many modern roguelikes downplay the pain of permadeath by making the game fairly short. If you die, then you lose 20-40 minutes of work in a worst-case scenario. NetHack embraces the philosophy of permadeath. You can put in 12 hours or more carefully crafting a character. You are extremely careful to be fully mindful at all moments. You’ve thought about all 40,000 keystrokes that you’ve made to this point. Then maybe you get impatient and press left one too many times and die.
+
+Maybe you stop paying careful attention for just a tiny moment. Maybe you just didn’t realize that a sea creature could grab you and pull you in. Maybe it is completely out of your control and a black dragon spawns due to pure randomness and blasts you with disintegration. All your work is gone forever. Maybe I just think about stuff too much, but when this happens to me it really forces me to confront the idea of impermanence.
+
+**Lessons for Life** - 
+All of the scenarios I just listed have corresponding counterparts in real life. Maybe you are a really careful driver, but in a moment of impatience you don’t look both ways and you are in a serious accident. It only took that tiny moment. Maybe you didn’t realize that the intersection gave the other person the right of way. Maybe you were careful, and randomness put you in a position where the other person was drunk.
+
+The point is that your actions and choices have consequences that are sometimes irreversible. Randomness has consequences that are sometimes irreversible. Just as the Buddhist ritual teaches you this lesson and lets you think about it before the consequences are real, NetHack also teaches you this lesson. This may seem silly to people who haven’t experienced putting a whole day of effort into something that gets lost forever, but it really makes you think about these issues and which of your choices led you there."<br>
 -- https://amindformadness.com/2014/06/why-play-roguelikes/
 
 (Dark Souls too kinda) and Dead Cells mixes roguelike elements with traditional metroidvania levels resulting a unique “roguevania” style that encourages exploration throughout levels and finding hidden pathways to new areas.<br>
@@ -74,8 +69,7 @@ But it's the knowledge stage that Shouldice likes best - when you have "the bits
 -- https://www.rockpapershotgun.com/how-tunic-was-born-from-a-lifelong-obsession-with-zelda-secrets-and-hidden-object-games
 
 
-Tabletop:
-
+### Tabletop
 "So the game is about undisciplined adrenaline 
 freaks who want to get rich without doing
 an honest day’s labor. By presenting an adventure 
@@ -91,3 +85,15 @@ possibly expect playing characters that crawl
 into dark holes, armed to the teeth, preparing
 to slaughter and loot?"<br>
 -- James Edward Raggi IV
+
+The purpose of games is, ultimately, to have fun. But worrying about the
+“fun” of any particular detail of the game is the surest way to suck the fun
+right out of it. When preparing an adventure or a campaign, when running
+a game, don’t worry about “fun.” Never ask if something is “fun.”
+Worry about whether it’s good. Worry about whether it’s interesting.
+Worry if it advances the ideas you have about your campaign.
+A well-run, interesting campaign will provide unlimited hours of fun for
+all involved. A campaign expressly designed to provide the most “fun”
+will likely succeed for only a certain value of “fun.”
+Don’t micro-manage the fun right out of your game.<br>
+-- James Edward Raggi IV, "LotFP Referee Book"
