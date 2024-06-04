@@ -73,8 +73,8 @@ Inventory
 
 Off-hand
 * **LAlt** - primary use offhand item; thrust off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw lit bomb 
-* **Q** - cycles through small items in inventory and sets the item to be in the off-hand
-* **Q (held half a second then released)** - swap items between hands if possible (maybe have this replace H holster instead)
+* **TAB** - cycles through small items in inventory and sets the item to be in the off-hand
+* **TAB (held half a second then released)** - swap items between hands if possible (maybe have this replace H holster instead)
 
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
@@ -97,6 +97,7 @@ Interface & misc
 * **F (tap)** - (F for flashlight) open/close hood of belt-attached lantern; if that slot is selected in the main hand, then move the lantern to and from the belt slot
 * **N & maybe F (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
+* **K** for compass
 * **Tab (maybe) and M** - map & chalk (always main-hand)
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
 * **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
