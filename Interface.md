@@ -68,8 +68,7 @@ Inventory
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** or **G** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
-* **TAB** - (optional) wield/holster current items
-* **H** - (optional) holster offhand item
+* **H** - (optional) holster any weapons (either/both hands)
 
 Off-hand
 * **LAlt** - primary use offhand item; thrust off-hand melee/fire pistol/light bomb/light or douse lantern; context-sensitive, so sometimes may duplicate T for throw lit bomb 
