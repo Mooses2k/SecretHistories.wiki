@@ -25,32 +25,28 @@ targets for horror
 *    alienation
 *    the unknown
 
+
 "All scary things I can think of amount to powerlessness. Here are some things that can make one feel powerless:
 * The unseen. This is one reason why games like Slender or Amnesia (in which looking at the enemy too long damages or kills you) work so well.
 * The surprising. It's an obvious way to go, and kind of cheap, but even so, it's still worth having a few things jump at the player as long as it's not overused. Making them feel utterly unprepared is the best; for example, make an enemy jump out which requires the player to use a certain item to defend themselves against while the player has it stowed away in his inventory so that he has to run and hide to give himself time to pull it back out.
-* The unknown. If the player doesn't even know what the dangers they are encountering are, they have no idea what to do, so they will logically be as cautious as possible; the mere act of caution on all fronts can get one's heart racing."
+* The unknown. If the player doesn't even know what the dangers they are encountering are, they have no idea what to do, so they will logically be as cautious as possible; the mere act of caution on all fronts can get one's heart racing."<br>
 --https://www.reddit.com/r/gamedev/comments/1f4xk6/comment/ca6uabi/
 
 
-"To be quite honest, I've found that a lot of video games get horror "wrong". That is, they focus on scary monsters and the means to destroy them. This is especially true for FPS Horror games like Doom 3, Dead Space, and F.E.A.R., but even Survival Horror games like Resident Evil and Silent Hill fall into this trap.
-
-By the end of the game, you've killed so many of Monster A, Monster B, and Monster C that they're not the least bit frightening. And at that point, even trying to introduce Monster D winds up being less of a "holy cow, what is that!?" moment and more of a "okay, so what's the new gimmick I have to use to kill this?" moment.
-
-With that in mind, I think game developers would do well to learn from other media. Watch some good atmospheric horror movies, read some good horror novels, etc.
-
-`The commonalities that I'd say you can find amongst them are:
+"To be quite honest, I've found that a lot of video games get horror "wrong". That is, they focus on scary monsters and the means to destroy them. This is especially true for FPS Horror games like Doom 3, Dead Space, and F.E.A.R., but even Survival Horror games like Resident Evil and Silent Hill fall into this trap. By the end of the game, you've killed so many of Monster A, Monster B, and Monster C that they're not the least bit frightening. And at that point, even trying to introduce Monster D winds up being less of a "holy cow, what is that!?" moment and more of a "okay, so what's the new gimmick I have to use to kill this?" moment. 
 * Lots of time spent establishing the characters & setting (mixed with a fair amount of foreshadowing)
 * Minimal number of monsters -- ideally just one
 * Infrequent contact with said monster, but plenty of reminders that it's out there
 * When contact does occur, the results are devastating (e.g., a main character dies)
 
-Essentially, instead of trying to create scary things in your game, you want to create a situation where the atmosphere forces the player to create scary things in their mind. There is nothing that you can create, no matter how masterfully done it may be, that will ever be more terrifying to the player than the things inside their own mind."
---https://www.reddit.com/r/gamedev/comments/1f4xk6/comment/ca6vosy/
+Essentially, instead of trying to create scary things in your game, you want to create a situation where the atmosphere forces the player to create scary things in their mind. There is nothing that you can create, no matter how masterfully done it may be, that will ever be more terrifying to the player than the things inside their own mind."<br>
+--https://www.reddit.com/r/gamedev/comments/1f4xk6/comment/ca6vosy/ (paraphrased)
 
 
 against horror: it's okay that the player becomes more and more the hunter as the game and their skill and knowledge progresses. There should still be plenty of surprises, and still dread (you're always losing the bigger war, this run can end quickly, the darkness knows what you're doing)
 
-H.P. Lovecraft, once said that “the oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown.”
+"The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown.”<br>
+--H.P. Lovecraft
 
 don't let the player feel (too) powerful, or for long - some ammo reliability issues, and not much ammo
 
@@ -58,35 +54,38 @@ fewer and fewer 'people' as game goes on through the intro (finally a glimpse or
 
 alone, trapped, stalked
 
-"You can't make a horror game if you don't have any fear." --Tokura Fujiwara
+"You can't make a horror game if you don't have any fear."<br>
+--Tokura Fujiwara
 
 no excessive jumpscare, they reduce the tension that's built up, best have only 1, or rare and unexpected
 
 coop in a horror game doesn't work well
+
+
 "Keep jump scares to a minimum
-A survival horror game’s goal is to unsettle the player and make him/her feel vulnerable as he/she is traversing the game environment, wondering what lurks in the shadows. This fear of the unknown is something that atmospheric tension can provide and sustain over the course of the entire experience. This is why jump scares, quite possibly the most overused scaring method in horror history, need to be used sparingly, if at all. Not only is it a terrible idea to rely solely on them, but jump scares lose their edge when used constantly. This can potentially result in the immersion being broken since the player will know what to expect when it comes to being scared."
+A survival horror game’s goal is to unsettle the player and make him/her feel vulnerable as he/she is traversing the game environment, wondering what lurks in the shadows. This fear of the unknown is something that atmospheric tension can provide and sustain over the course of the entire experience. This is why jump scares, quite possibly the most overused scaring method in horror history, need to be used sparingly, if at all. Not only is it a terrible idea to rely solely on them, but jump scares lose their edge when used constantly. This can potentially result in the immersion being broken since the player will know what to expect when it comes to being scared."<br>
 --https://www.gamedeveloper.com/design/the-key-to-designing-an-effectively-tense-survival-horror-experience
 
 
-"The predicament in all horror games is the manner in which they deal with combat. In non-horror games it's easy to use combat as the defining gameplay mechanic because there's no need to keep mysterious the beasts lurking in the shadows. In horror, the moment when a monster becomes familiar is when the tension and dread begins to deflate. There's no limit to fear of the unknown, but as soon as an enemy is quantifiable the boundaries are drawn. Fear will eventually become supplanted with frustration or, worse, tedium."
-"It's most important to us that the player never gets too familiar with the creatures encountered," said Thomas Grip of Frictional Games, creators of the Penumbra series and the forthcoming Amnesia."
-"When a player encounters an enemy enough times, movement patterns and such will quickly get established and the creature will become a familiar gameplay object instead of an unknown, lurking horror."
+"The predicament in all horror games is the manner in which they deal with combat. In non-horror games it's easy to use combat as the defining gameplay mechanic because there's no need to keep mysterious the beasts lurking in the shadows. In horror, the moment when a monster becomes familiar is when the tension and dread begins to deflate. There's no limit to fear of the unknown, but as soon as an enemy is quantifiable the boundaries are drawn. Fear will eventually become supplanted with frustration or, worse, tedium.
+
+It's most important to us that the player never gets too familiar with the creatures encountered," said Thomas Grip of Frictional Games, creators of the Penumbra series and the forthcoming Amnesia. When a player encounters an enemy enough times, movement patterns and such will quickly get established and the creature will become a familiar gameplay object instead of an unknown, lurking horror."<br>
 --https://www.gamedeveloper.com/audio/revival-horror-new-ideas-in-fear-making
 
 
-"You need to allow room for the player to feel safe or experience relief in order to deliver the next startle or scare."
-* Lost In Vivo's rest places (safe rooms)
+"You need to allow room for the player to feel safe or experience relief in order to deliver the next startle or scare." For instance, Lost In Vivo's rest places (safe rooms)
 
-relatively slow pacing until few moments of great tension and franticness, usually when you have already failed to control your environment, OSR-style - plans not surviving encounter with the enemy
-
+Relatively slow pacing until few moments of great tension and franticness, usually when you have already failed to control your environment, OSR-style - plans not surviving encounter with the enemy
 
 "So, how exactly do developers guide players’ imaginations to dark places? Sometimes it’s literally by putting them in dark places. But Milham explains that it’s not just about limiting the light in a scene, but also using lights that only illuminate a small portion of the environment. It’s something that we all recognize from the genre: lights that are bright when you stand next to them but throw very little light to the rest of a room. Developers will place those lights throughout a section and leave the intervening spaces in darkness so players have to cross a tense “no man’s land,” he says."
 "Adding ambiguous shapes, or adding or removing objects from a scene that a player is familiar with, can also play tricks with the mind. When I think back to the playable teaser (P.T.) for the now-cancelled Silent Hill reboot, the thing that sticks in my memory is not the disfigured, bloody baby in the sink, it’s the coat stand. It’s shaped vaguely like a human, and my stomach would do a flip every time I caught sight of it. Creative Assembly’s Hope says that the team used tricks like that in Alien Isolation, too. “Is that the Alien or is it the curve of a pipe? We had visual effects obscuring your view. The motion tracker is really useful, but we blurred the background,” he says."
 "Background noise is important, too. Grip aimed for “long, low tones throughout” in Amnesia, which make players feel immediately uneasy. “Low rumbles kick off something internal,” he says. And McKellan argues that Stories Untold’s often repetitive background noises, like heartbeats or computer bleeps, helped build tension.
-Part of the magic is pure talent – it’s sound designers creating individual noises that sound horrible. But it’s often the context and timing of those sounds that makes them scary. Play the sound of a horrible monster upon entering a certain area, for example, and players will constantly be on edge, waiting for it to jump out. A sudden swell in the music will convince players that danger is near. And a distinctive stabbing noise played when an enemy spots the player will cause panic, even if the player is looking at something as boring as a menu screen." --https://www.rockpapershotgun.com/four-developers-of-scary-games-explain-how-to-make-scary-games-very-scary-indeed
+Part of the magic is pure talent – it’s sound designers creating individual noises that sound horrible. But it’s often the context and timing of those sounds that makes them scary. Play the sound of a horrible monster upon entering a certain area, for example, and players will constantly be on edge, waiting for it to jump out. A sudden swell in the music will convince players that danger is near. And a distinctive stabbing noise played when an enemy spots the player will cause panic, even if the player is looking at something as boring as a menu screen."<br>
+--https://www.rockpapershotgun.com/four-developers-of-scary-games-explain-how-to-make-scary-games-very-scary-indeed
 
 
-"I can't show you a receipt for true horror in a roguelike. What I can do, is give you a few hints. First of all, forget about combat. Make the player die each time he tries to fight, what he can't understand. Let information be _very_ sparse. Never allow the play to know more than 'just a little'. Leave always a huge area for the imagination. The Players imagination, by the way, is your greatest ally. Leave it room to produce it's own horrors. Never 'show' any monsters in full light. Let the player catch only a glimpse (or two, if he'll die anyway). Make the game really deadly -- every mistake should cost the player his life. Create an atmosphere of never-ending danger. Make the player paranoid. Make him do more stupid mistakes because of his paranoia. Make him go insane. Throw simple bats at him and make him believe that those are unspeakable horrors. Put a few asylums into your world. Always when the player thinks he knows something, show him, that he doesn't know anything. Build a scenery, that feels like home, and then when the player starts to feel 'home', destroy it on his eyes. An make him incapable of any action. Present an NPC that the player will start to like, will start to care for, and then kill him ruthlessly, or even better, change him into a nightmare. And again, the player should feel that he is *almost* helpless. Or even better --> kill the NPC and show the player that he *could* have saved him..." --https://www.roguebasin.com/index.php/Horror_in_Roguelike_Games
+"I can't show you a receipt for true horror in a roguelike. What I can do, is give you a few hints. First of all, forget about combat. Make the player die each time he tries to fight, what he can't understand. Let information be _very_ sparse. Never allow the play to know more than 'just a little'. Leave always a huge area for the imagination. The Players imagination, by the way, is your greatest ally. Leave it room to produce it's own horrors. Never 'show' any monsters in full light. Let the player catch only a glimpse (or two, if he'll die anyway). Make the game really deadly -- every mistake should cost the player his life. Create an atmosphere of never-ending danger. Make the player paranoid. Make him do more stupid mistakes because of his paranoia. Make him go insane. Throw simple bats at him and make him believe that those are unspeakable horrors. Put a few asylums into your world. Always when the player thinks he knows something, show him, that he doesn't know anything. Build a scenery, that feels like home, and then when the player starts to feel 'home', destroy it on his eyes. An make him incapable of any action. Present an NPC that the player will start to like, will start to care for, and then kill him ruthlessly, or even better, change him into a nightmare. And again, the player should feel that he is *almost* helpless. Or even better --> kill the NPC and show the player that he *could* have saved him..."<br>
+--https://www.roguebasin.com/index.php/Horror_in_Roguelike_Games
 
 
 Useful Tips for Horror Game Designers - https://horror.dreamdawn.com/?p=202230
@@ -246,7 +245,7 @@ for rooms, have original purpose, and current purpose making some interesting mi
 floor clutter deco and other furniture should be usually placed away from walkways as defined by lines drawn between entrances to a room after required furniture placements
 
 "Orienteering challenges are the way this process of planning investigation and risk taking becomes play, and while rarely described this way are a well known part of classic dungeon crawl design. Primarily they take the form of maxims and techniques of map design, often described with the shorthand “Jaquaying the Dungeon”, after Jennell Jaquays, one of the more talented early adventure designers, and author of the excellent Caverns of Thracia. One can perhaps think of these techniques as a Dungeon Ergonomics, and like the architectural discipline, their goal is to make moving through and interacting with the dungeon more efficient.
-In a series of essays, The Alexandrian blog details these methods: non-linear dungeon design, the use of looping corridors/rooms, multiple entrances, landmarks, and the sort of vertical connectivity referred to in Underworld and Wilderness Adventures. The Alexandrian lays out an exhaustive list of these techniques, but it’s worth thinking more about why one would use them and what they accomplish while noting the ways they interact with other classic dungeon design strategies."
+In a series of essays, The Alexandrian blog details these methods: non-linear dungeon design, the use of looping corridors/rooms, multiple entrances, landmarks, and the sort of vertical connectivity referred to in Underworld and Wilderness Adventures. The Alexandrian lays out an exhaustive list of these techniques, but it’s worth thinking more about why one would use them and what they accomplish while noting the ways they interact with other classic dungeon design strategies."<br>
 -- https://thealexandrian.net/wordpress/13103/roleplaying-games/jaquaying-the-dungeon-part-2-the-jaquays-techniques
 
 Landmarks that are also highly vertical?
@@ -261,8 +260,9 @@ Ways to have multiple entrances
 * closed mineshaft
 * (multiple) cave entrances
 * stream that trickles into a hill
-many different secret or non-typical ways to next level (ever having just one makes a chokepoint, which should maybe only happen at branch connections if ever); some discontinuous transitions that don't go where you expect or go more than one level down
--- https://thealexandrian.net/wordpress/13141/roleplaying-games/jaquaying-the-dungeon-addendum-dungeon-level-connections
+
+Many different secret or non-typical ways to next level (ever having just one makes a chokepoint, which should maybe only happen at branch connections if ever); some discontinuous transitions that don't go where you expect or go more than one level down<br>
+--https://thealexandrian.net/wordpress/13141/roleplaying-games/jaquaying-the-dungeon-addendum-dungeon-level-connections
 * Pit
 * Pit slide
 * Trapdoor
