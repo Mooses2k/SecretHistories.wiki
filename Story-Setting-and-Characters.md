@@ -290,11 +290,13 @@ divided levels/nested dungeons
 minor elevation shifts (this would really help verticality)
 
 
-### 4.2.4 TRAINING LEVEL
+### 4.2.4 TUTORIAL LEVEL
 
 Don’t be too unfriendly too early. Don’t push players away, give them a chance and help them learn basics. Movement, inventory, melee, offhand items, guns, light, noise, stealth, positioning, preparation, when to run. Game's hard, but give every opportunity to learn and git gud.
 
-Taught throughout intro, starting with movement, interaction, item use, slteah.
+Taught throughout intro, starting with movement, interaction, item use, stealth.
+
+https://github.com/Mooses2k/SecretHistories/issues/54
 
 
 ### 4.3 CHARACTERS
