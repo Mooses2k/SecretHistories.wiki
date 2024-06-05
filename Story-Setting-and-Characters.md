@@ -1,13 +1,13 @@
-### 4. STORY, SETTING, & CHARACTERS
+# 4. STORY, SETTING, & CHARACTERS
 
-### 4.1 STORIES, VIGNETTES, NARRATIVE
+## 4.1 STORIES, VIGNETTES, NARRATIVE
 
 _Apologies for the note-taking, stream-of-consciousness, messy style of this_
 
 (Story itself is secret to collaborators only to avoid spoilers.)
 
 
-### 4.2. GAME WORLD
+## 4.2. GAME WORLD
 
 ### 4.2.1 GENERAL LOOK AND FEEL OF WORLD
 
@@ -20,9 +20,9 @@ not constantly menacing, sometimes peaceful and beautiful but moments of discomf
 This game is primarily an OSR strategy roguelite. This game is secondarily a horror game. (survival horror is more compelling horror; action-horror, ala SBTF or ASw is fine too, but jump-scares alone are weaksauce, cuz:)
 
 targets for horror
-*    alienation
 *    violence
 *    helplessness
+*    alienation
 *    the unknown
 
 "All scary things I can think of amount to powerlessness. Here are some things that can make one feel powerless:
@@ -138,7 +138,6 @@ creepy erratic animations - Lost in Vivo, Silent Hill, Cry of Fear, Fears to Fat
     
 
 
-
 #### Ways to trigger fear and anxiety
 infrasound & low frequencies
 * low thumping & beating sounds
@@ -171,7 +170,7 @@ From lecture hall in an observatory to train-station, then train to hansom cab t
 ### 4.2.3. LEVEL GEN
 
 
-### LEVEL DESIGN GOALS
+#### LEVEL DESIGN GOALS
 
 teach player
 * teach player with small bits at first then add it together
@@ -200,6 +199,8 @@ checklist
 
 Designed and ordered in the high-level structure of the story; procedurally generated in-level (standard roguelike).
 
+
+#### GENERAL LEVEL DESIGN NOTES
 Make some vaults per area in an easy format like CDDA. JSON or similar data-driven as much as possible.
 
 Different random gen styles for different areas: dungeon vs train vs graveyard vs mansion vs caves, for instance.
@@ -251,7 +252,9 @@ In a series of essays, The Alexandrian blog details these methods: non-linear du
 Landmarks that are also highly vertical?
 Maybe for at least dungeon level [REDACTED], there's a vertical vault that takes up the whole [REDACTED] sub-level vertical, with an entrance on a random level.
 
-Multiple entrances
+minor elevation shifts (this would really help verticality)
+
+Ways to have multiple entrances
 * church, secret way to get into [REDACTED] which then goes below with elevator (maybe even exotic material and the elevator goes all the way down to the top of the [REDACTED] entrance, or maybe it goes straight down the the reliquary, oh shit, and reliquary is a tower climb like Noita. Even that [REDACTED] as a secret side wall room with a [REDACTED] to an even more secret entrance, shit, maybe there's a whole 'nuther sub-dungeon that curls around the one normally available, that has only [REDACTED] stuff, no cultists
 * loose mossy ceiling somewhere outside church
 * mausoleum in graveyard?
@@ -287,7 +290,6 @@ divided levels/nested dungeons
 * maybe split levels
 * maybe a have-to-go-up-to-go-down part
 * see above, elevator - [REDACTED] to [REDACTED]
-minor elevation shifts (this would really help verticality)
 
 
 ### 4.2.4 TUTORIAL LEVEL
