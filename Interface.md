@@ -84,20 +84,21 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 
 Firearm (main-hand)
 * **LMB** - fire
-* **RMB** - aim (typically just more accurate, slight zoom, slows movement)
+* **RMB** - aim down sight (typically just more accurate, slight zoom, slows movement)
 * **R (tap)** - reloads: attempts reload of main-hand item first, then offhand, automatically putting main-hand item away, moving firearm to main-hand, reloading, then moving firearm back to off-hand, and taking out main-hand item
 * **R (held)** - shows other ammo types in a radial menu & shows how many you have?, unload is an option as well (or maybe R (held) is just unload)
+* **RMB (hold) + mousewheel** - (optional) change ammo type instead of hold R?
 * **B (tap)** - switches sights if more than one set (iron-sights <-> scope)
 
 Interface & misc
-* **RMB** - futz with, fumble with (interact) - tap to interact (priority: pickup item, open door/use environment; Hold F to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap F (or crouch?) to put out fire on self? (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details; it's ADS if a ranged weapon is in the main-hand and not pointing at interactable/pickable-item
-* **Z (tap)** - zap a spell? (spoiler territory) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
-* **Z (held)** - select spell/scroll? possibly slowing down time
+* **RMB** - futz with, fumble with (interact) - tap to interact (priority: put out fire on self, ADS, hold breath, interact with world/grab/pickup item; Hold to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap (or crouch?) to put out fire on self (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details; it's ADS if a ranged weapon is in the main-hand and not pointing at interactable/pickable-item
 * **F (tap)** - (F for flashlight) open/close hood of belt-attached lantern; if that slot is selected in the main hand, then move the lantern to and from the belt slot
 * **N & maybe F (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
+* **Z (tap)** - zap a spell? (spoiler territory) (perhaps this empties a hand without a light-source and then you click to cast?) - scrolls live here too, not in an inventory slot
+* **Z (held)** - select spell/scroll? possibly slowing down time
 * **K** for compass
-* **Tab (maybe) and M** - map & chalk (always main-hand)
+* **M** - map & chalk (always main-hand)
 * **J** - journal (always main-hand) - found documents, feats, stats, armor, tiny items, etc
 * **I** - not used; reserved for bigger inventory and character sheet if other adventure authors want that
 * **Esc** - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
