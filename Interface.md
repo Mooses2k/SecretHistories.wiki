@@ -63,8 +63,8 @@ Movement
 * **Q** & **E** (optional) - lean left, lean right; hold together to lean forwards
 
 Inventory
-* **1**-**0** (tap) - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
-* **1**-**0** (hold then tap another #) - swap items between those hotbar slots
+* **1-0 (tap)** - change hotbar item in main-hand or, if in hand, holsters that item from main-hand
+* **1-0 (hold then tap another #)** - swap items between those hotbar slots
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** or **G** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
 * **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
@@ -78,9 +78,9 @@ Off-hand
 Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehammer/axe, staff/pitchfork/polearm)
 (Moving towards enemy while attacking will lunge, moving back will fade)
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
-* **LMB** (tap) - Cut (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
+* **LMB (tap)** - Cut (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * **LMB (held)** - If close and point is out of alignment, pommel-punch; otherwise, thrust and hold it there as long as player holds button (can eventually be used to impale something on a weapon and move it around, like taking it to the ground)
-* **R** (offhand, held) and **Mouse-thumb** (mainhand, held) - reverse grip (dagger or similar - more damage with reverse grip but more parryable, lower range slashes); for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held (or half-circle guard if in inside guard against cut 3)
+* **R (offhand, held)** and **Mouse-thumb (mainhand, held)** - reverse grip (dagger or similar - more damage with reverse grip but more parryable, lower range slashes); for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held (or half-circle guard if in inside guard against cut 3)
 
 Firearm (main-hand)
 * **LMB** - fire
