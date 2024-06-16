@@ -68,6 +68,10 @@ https://medium.com/@doandaniel/gamedev-protips-how-to-design-a-truly-compelling-
 But it's the knowledge stage that Shouldice likes best - when you have "the bits of a jigsaw and you want to fit them together," as he puts it, in order to reach that level of understanding and sense of accomplishment. "I like having lots and lots of paths in my head when I play video games, lots of loose ends that I'm excited about, and I think the reason is that curiosity and speculation is fun," he says."<br>
 -- https://www.rockpapershotgun.com/how-tunic-was-born-from-a-lifelong-obsession-with-zelda-secrets-and-hidden-object-games
 
+"And even meta-strategies, such as deciding that every time you encounter a certain powerup or enemy type you will abandon the goal of beating the game, and instead focus on learning everything you can about that element through experimentation."
+"“difficult-but-fair”.  This fairness, so foreign to the real world, reminds me of the romantic take on sex, violence, and other tropes we see in movies and read in books.  They are the way our culture WANTS the world to be.  So when a game subverts the foundational design ideal of fairness, it’s like the gritty, realistic movies and books that don’t pull punches; that expose the inaccuracies of common tropes by pointing more directly at reality.  When I have a ‘bad run’ in a rogue-lite I need to be able to emotionally cope with that.  Or I could rage quit and start a new game.  But every time I persevere I’m teaching my brain a good thing.  I’m learning to cope, in some small way, with the unfairness of life.  I’m teaching myself to make the best out of a bad situation.  And that skill is applicable to the larger issues that life throws at you."<br>
+-- https://www.gamedeveloper.com/design/rogue-lite-life-lessons
+
 
 ### Tabletop
 "So the game is about undisciplined adrenaline freaks who want to get rich without doing an honest day’s labor. By presenting an adventure hook in such a game, a Referee means two things: “There is a carrot here!” and “By
