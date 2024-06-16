@@ -497,43 +497,6 @@ Collaborators only.
 
 
 
-
-
-
-### DETECTIVE GAMEPLAY
-detective game
-    gather information
-        find clues
-        question people
-    expose lies
-    follow leads
-    find connections
-    make deductions
-    make accusation
-
-Grimoire is good example or literally allow any topics
-Ace Attorney for objections
-give the tools to point out contradictions and connections
-* Contradiction does it well
-Papers Please system might work really well in murder mystery game
-* ability to choose any two pieces of text or pictures
-Discworld Noir - any two notes can be connected, but still gives away answer with what it considers important
-require player type stuff in?
-* Her Story is best detective game maybe
-* typing in terms leads to new connections
-* type new search terms of places in find address to visit
-
-scanning through newspapers for relevant articles (GPT-3 generation of the rest of the stories), Sherlock Holmes: Consulting Detective
-
-make an accusation - pick out most important pieces of evidence or put in the killer, the method, the tool like Obra Dinn, motivation, status (Unknown, Alive, Killed, Suicide)
-
-
-
-
-
-
-
-
 ### STOPPING GRINDING/SQUIRRELING/CACHEING/UNFUN STRATEGIC OPTIMA
 Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference? Maybe promote the idea that behind secret passages is good.
 
@@ -556,31 +519,24 @@ Carrying a loot sack?
 
 
 
-
-
 ## SOME DESIGN GOALS 
-'cursed' problems
+Avoid 'Cursed' problems:
 
-    unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game
-        of experiences during game and objectives/driving forces
+Unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game - of experiences during game and objectives/driving forces
 
-    what are the core player promises in my game?
-        ...
+Solutions:
+* barriers - make stuff impossible if don't want player to do it
+* gates - hide bad states behind challenge
+* carrots - incentivize avoiding the bad states
+* s'mores - make it fun
 
-    solutions:
-        barriers - make stuff impossible if don't want player to do it
-        gates - hide bad states behind challenge
-        carrots - incentivize avoiding the bad states
-        s'mores - make it fun
-
-    consider World Impact
-        can a system overtake the world?
-        can a system become extinct?
-        how does this impact my narrative?
+Consider World Impact
+* can a system overtake the world?
+* can a system become extinct?
+* how does this impact my narrative?
 
 
-
-be light handed setting explicit goals for the player; sense of curiosity, exploration, and wonder (and horror) is the goal
+Be light handed setting explicit goals for the player; sense of curiosity, exploration, and wonder (and horror) is the goal
 * a goal you set yourself is way more powerful than a goal someone sets for you
 * let the player walk out, warning them that this will end the game, basically, but allow it
 * exploration and creative puzzle solving
@@ -591,15 +547,13 @@ be light handed setting explicit goals for the player; sense of curiosity, explo
 * provide high level of agency
 
 
-like the hunter and hunted with the great bear from The Long Dark
+like the hunter and hunted with the great bear from The Long Dark - 
 Many levels will have just one creature, to make the encounter more like Monstrum. More tense (hunter levels...or rather, hunted levels)
-
 
 
 mix the pillars of gameplay to change up pacing
 
 Ico - Design by Subtraction:
-
 find the core, ruthlessly prune the rest
 * exploration and curiosity
 * stealth and fleeing from things you can't defeat
@@ -614,9 +568,9 @@ Character skills and mechanics must remain secondary to player ingenuity and pro
 
 Supplies and equipment depletion should remain a threat and part of players’ risk v. reward calculations. 
 
-No social skills.  No Investigate, Perception, Investigation, or Trap Finding. 
-https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
-Personally, I'd say no INT, WIS, CHA too.
+No social skills.  No Investigate, Perception, Investigation, or Trap Finding.<br>
+-- https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
+[Personally, I'd say no INT, WIS, CHA too.]
 
 
 Embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well).
@@ -631,7 +585,7 @@ do more with invisible choices - https://www.youtube.com/watch?v=6HZuSzlN2eI
 * surprising outcomes (later on)
 
 
-Story should organically emerge, not be heavily handedly plotted
+Story should organically emerge, not be heavy-handedly plotted
 
 Optimize for shenanigans
 
@@ -650,7 +604,7 @@ Tactics and situations should favor player, game's hard enough as it is, especia
 
 'pathetic aesthetic' - using 'pathetic' in the old sense of the word, as something capable of arousing feelings of pity or pathos in its audience. But that's only half of it. The fear and vulnerability of its protagonists - and of many of its antagonists, come to that - can and should arouse pathos, although it can also be played for comedy value. But the immense mismatch between their fragile, mortal lives and their huge and ancient surroundings also inspires feelings of awe and grandeur: the aesthetic which used to be known as 'the sublime'. A man bleeding to death in a gutter is pathetic. A man bleeding to death in a gutter in the middle of a pre-human city of mile-high spires combines pathos with sublimity.
 
-(The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"
+(The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"<br>
 --http://udan-adan.blogspot.com/2016/09/osr-aesthetics-of-ruin.html?m=1
 
 
@@ -662,7 +616,6 @@ Player can succeed while their character fails - mainly by the learning meta
 * magpie take it, can be recovered
 
 
-
 competing objectives and strategic commitment
 * clarify tradeoffs
 * ensure a balance of goals
@@ -672,9 +625,7 @@ competing objectives and strategic commitment
 Is there a way we can increase the mastery loop for this skill?
 
 
-Sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat area. Cue music and everything...then...no threat
-
-Something in the world should appear at times it should not, including maybe one single breach of saferoom ettiquette, towrads the end.
+Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
 
 "As for ecology, a megadungeon should have a certain amount of
@@ -715,12 +666,9 @@ The concept even explains why a living dungeon might offer adventurers clues to 
 
 Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
 
-For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."
---[DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
+For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."<br>
+-- [DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
 
-Darkness is hateful, sticking doors etc to make it difficult for you to progress
-
----
 
 "The blinding blackness of the underworld held back only by the sputtering light of your candles, lanterns and torches -- dim points in a vast ocean of darkness. Dank stone walls close in the and the weight of earth and stone above grinds down on a maze of corridors, galleries, vaults, tombs, caverns and ancient fortresses.  You trespass in the domains of long extinct subterranean peoples - the histories of their underworld unclear or unknown, their wealth abandoned and unclaimed. The darkness is full of death, yet it draws fools and fortune hunters with whispered intimations of gold for the plundering, only to devour them -- the dead's monuments melted candle stubs and mummified corpses clad in rusted mail laying forgotten in dusty endless halls."
 
@@ -738,56 +686,23 @@ Orienteering: Success or failure in the dangerous environment of the dungeon oft
 "lack of things like rope, spikes and poles is more likely to discourage further exploration then result in character death."
 "Light sources and food are different, their lack threatens character survival as well as exploration progress, making them the most meaningful Supply in the traditional Dungeon Crawl." "the depletion mechanic: lights burning out over time, and exhaustion slowly overtaking the characters requiring rest and (at least with the mechanics I prefer to run) rations." "torches may still be useful for dropping down pits to test their depths, lantern oil as a crude weapon and rations a way to distract some creatures"
 
-"as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."
-
---https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
-
----
+"as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."<br>
+-- https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
 
 
 "Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
 ...
 Another problem is that because the upgrades are the only elements that change the game experience, simply shuffling or procedurally generating the environment is not changing how someone plays the game. A popular design that developers use is generating the overworld map while still making the points of interest hard-coded; see the game Darkwood as an example. The issue is that once again, changing the environment around is not impacting how someone plays the game.
 ...
-This is why the better rogue-likes focus on a core gameplay loop that then grows out and changes based on what is given to the player. Both the Binding of Isaac and Dead Cells have their runs changed dramatically based on what items show up, not what environments they go through. While Spelunky sticks with a basic gameplay loop, but mixes up what the player is doing via the level generation."
+This is why the better rogue-likes focus on a core gameplay loop that then grows out and changes based on what is given to the player. Both the Binding of Isaac and Dead Cells have their runs changed dramatically based on what items show up, not what environments they go through. While Spelunky sticks with a basic gameplay loop, but mixes up what the player is doing via the level generation."<br>
 -- https://game-wisdom.com/critical/zelda-rogue
 
-
-
-
-Exhaustion mechanic? Stamina related? Or maybe limiting max stamina? Rest after climbing, moving through cold water (fire or rest cures), polluted air (rest cures), hot air (water or rest cures), 
 
 almost all gun loot (not necessarily ammo loot) in game should be found on characters, except in armories?
 
 
-
-
-
-
 "I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."
 --https://grognardia.blogspot.com/2009/11/review-stonehell-dungeon.html
-
-
-
-GAMEPLAY IDEA
-Brandon ideas:
-breaking padlocks and hinges
-oiling hinges
-Conversation, I love the concept of there being... more of a way to roleplay, more of a self-input/word recognition software that somehow circles back to the coding that you'd want for the stories would be absolutely neat, but probably well beyond what we've tech for, especially on an indie level.
-Pushing, shoving, beating a bro with another bro, in terms of combat...
-throwing dirt
-doors, Cracks for lighting, for seeing through...hearing through...
-Climbing in weird places?
-Digging holes? under a door?
-
-
-really dig into the alienation and removing the comfortable in subtle ways
-
-
-Also go with Garrett's "not a murderer, just a thief" ethos
-	any penalties? if cultists learn you're killing, they get more bloodthirsty? maybe every DGD thing you kill comes back at you in the Dream?
-
-
 
 
 SECRETS
@@ -795,10 +710,3 @@ SECRETS
 * 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
 * "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
 
-
-
-* TO GAMEPLAY
-Core tenets of classical survival horror:
-	Control of camera and what player allowed to see
-	Combat uncertain benefit, don't drop much or any resources, often not worth taking the risk (maybe no extra ammo on cultists?)
-	Player has limited resources to work with and is likely underpowered compared to the challenges they face
