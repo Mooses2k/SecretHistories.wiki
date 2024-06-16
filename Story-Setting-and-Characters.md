@@ -186,6 +186,11 @@ Core tenets of classical survival horror:
 * Player has limited resources to work with and is likely underpowered compared to the challenges they face
 
 
+Sometimes fool player into thinking safe during vignette scenes, and, further, sometimes encounter no enemies during apparent combat area. Cue music and everything...then...no threat
+
+Something in the world should appear at times it should not, including maybe one single breach of saferoom etiquette, towards the end.
+
+
 
 #### Ways to trigger fear and anxiety
 infrasound & low frequencies
