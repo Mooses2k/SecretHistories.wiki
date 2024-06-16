@@ -180,6 +180,11 @@ Enemy behavior MUST be hard to predict. This is more important to horror than an
 Lastly, evasion should ALWAYS be an option. Without evasion combat becomes rote.<br>
 -- https://www.gamedeveloper.com/design/crafting-a-monster-guidelines-for-survival-horror-combat
 
+Core tenets of classical survival horror:
+* Control of camera and what player allowed to see
+* Combat uncertain benefit, don't drop much or any resources, often not worth taking the risk (maybe no extra ammo on cultists?)
+* Player has limited resources to work with and is likely underpowered compared to the challenges they face
+
 
 
 #### Ways to trigger fear and anxiety
