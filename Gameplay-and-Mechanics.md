@@ -285,11 +285,6 @@ One or 0.5 second invulnerability for player between luck loss?
 Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, manual hammering/levering, easy reload, etc
 
 
-### 3.2.6. ECONOMY – What is the economy of the game?
-
-(much later version maybe have expedition planning side of things, overmap, etc)
-
-
 ### 3.2.7. AUDIO & STEALTH
 
 EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
@@ -410,35 +405,9 @@ https://www.enworld.org/threads/the-basic-expert-dungeon.688639/#post-8640505
 
 Losing is fun. You knew that, right?
 
-Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You  get little experience for killing enemies...or maybe only in special circumstances like bosses?
+Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You get little experience for killing enemies...or maybe only in special circumstances like bosses?
 
-FEATS
-* uncanny luck - where chance that lethal damage doesn't use up a luck point)
-* tough hide
-* grit
-* heightened senses
-* reloading speed and number of rounds (coach-gun cowboy: double-shell reload, double-hammer)
-* ambidextrous - offhand precision same as main hand
-* movement speed
-* weapons speed
-* weapon strength (melee)
-* unlock skills in melee such as guard breaking, shoving, stretto range stuff, feints
-* spear and staff arts (from the East), Irish stickfighting
-* whispers from beyond (danger sense, Shivers, etc)
-* martial styles - Wing Chun, Eskrima, military saber, etc
-* fanning - if offhand free, can fire pistols faster
-* rapid levering
-* parry/riposte automatically
-* stuff from Infra, DnD
-* try to avoid pure damage increase, make it more interesting
-* Pick up and throw snakes as feat lol
-* chuck one hand bomb, maybe lighting from cigarette. Make that an optional. You can burn a Lucky Strike to slightly reduce stealth but have always light available. Or as a feat?
-* muleborn / leg day - more likely to break doors on first kick, more kick damage to enemies; stomps more likely to kill
-* (upgradable to) thunderous thighs - doors fly off hinges when kicked, can cause damage, knockdowns
-* grappler - moves people more when grabbing
-* CoCthulhu traits, inured to helplessness, violence 
-* more likely to learn spell from scroll upon cast
-* sane / in control - lower shock buildup
+FEATS selection on saferoom/down-stairs/etc
 
 Branch rewards:
 * Darkvision artifact
