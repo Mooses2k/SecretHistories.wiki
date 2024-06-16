@@ -155,6 +155,32 @@ if a horror game is without combat, there is a certain comfort in knowing you wo
 -- https://forums.escapistmagazine.com/threads/combat-in-horror-games.142725/
 
 
+"Earn the player’s trust, so you can shatter it. --- Smith described this rule in one simple phrase: “You can identify spaces that the player considers safe, and then you can invade that,’ he explained. He called out “save rooms,” unintrusive corridors, or even in the space where there just seem to be meaningless background objects.
+
+Put player character in the worst situation they can be in. --- Designing these moments well involves being fully aware of the player’s game loop, and considering what the worst situations that players have been trying to avoid are."<br>
+-- https://www.gamedeveloper.com/design/eight-tools-for-creating-chilling-horror-from-the-maker-of-i-faith-i-
+
+
+"[speaking of Alone in the Dark: Inferno] I walked over to the gas tank, pulled out my knife, then stabbed it. A trail of gas began to leak. You’re kidding? I got back in the car and floored it, diving out at the last second. It crashed into the building, knocking over 2 baddies. I ran over to the line of gasoline and used my lighter. The trail of fire went straight to the car and blew it up, killing every enemy outside.
+
+There are certain things to note in this combat system. As it’s mainly designed for long range fighting, you’re vulnerable when enemies get up close. However, fighting enemies at a distance isn’t scary, so to balance the equation, you have a very limited amount of supplies and are never sure if you’re going to run out in the middle of a fight and have to haul ass out of there.  More surprising is the fact that even with all of these options, combat is not complex. You don’t have multiple guns, weapon types, enemy varieties, etc — you merely need to make fire for every enemy, and how you do that is up to you."<br>
+-- https://www.gamedeveloper.com/design/crafting-a-monster-guidelines-for-survival-horror-combat
+
+
+Combat should be up close and personal — where there is the most chance of the character getting hurt.
+
+Combat should not be complex. This does not mean creating poor controls, merely that the amount of player inputs are minimal. The more control over the situation, the less frightening it becomes.
+
+The character should always be weaker than their opponents — either in sustainable damage, or movement speed.
+
+When it comes to distance fighting, limit supplies. If you give the player a gun, he better have to fight to hold onto every bullet. If you can take enemies out from a distance easily, you cannot create fear.
+
+Enemy behavior MUST be hard to predict. This is more important to horror than any other genre. The second a player figures out an enemies “pattern”, they are no longer afraid. This is a holdover from the action genre that needs to go. Mankind fears what it doesn’t understand.
+
+Lastly, evasion should ALWAYS be an option. Without evasion combat becomes rote.<br>
+-- https://www.gamedeveloper.com/design/crafting-a-monster-guidelines-for-survival-horror-combat
+
+
 
 #### Ways to trigger fear and anxiety
 infrasound & low frequencies
