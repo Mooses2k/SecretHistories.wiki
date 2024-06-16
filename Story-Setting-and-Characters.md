@@ -134,7 +134,26 @@ silent protagonist is scarier perhaps and lets you process the story at your own
 * optional from menu broken down by type - story, warnings, flavor
 
 creepy erratic animations - Lost in Vivo, Silent Hill, Cry of Fear, Fears to Fathom 3
-    
+
+consider Horror games to revolve around two factors, or the lack thereof. The player has to lack control and understanding. Horror and action don't necessarily conflict. You can have action without defeating the object of fear, as long as you neither remove the object nor have enough control to completely take it away.<br>
+-- https://www.reddit.com/r/gamedesign/comments/13y0m5p/do_you_guys_think_actiony_horror_games_can_be/
+
+After I know what I'm facing, it's no longer horror.
+This is the key. Horror is rooted in the unknown. You have no reason to fear something you've already encountered and surpassed. But the subversion of this expectation can also be used to evoke horror.
+By giving enemies new behaviors and animations, used sparingly, the player will doubt the patterns they have already identified, and be concerned about the consistency of patterns in the future, never knowing what to expect out of following encounters<br>
+-- https://www.reddit.com/r/gamedesign/comments/13y0m5p/do_you_guys_think_actiony_horror_games_can_be/
+
+Action segments in a horror game may serve as a means to relieve anxiety and stress that builds up during gameplay. If the game is over 1-2 hours long and there aren't enough breaks from the horror segments, there may be a risk of burning out players because they can no longer deal with the anxiety and stress. Defeating an enemy, completing an objective, or just entering a safe area/segment is like a breath of fresh air, relief. Ironically, I feel that horror games need to give their players breaks every once in a while. Once a player burns out, they may become jaded to the experience, speed running to beat the game or quitting because they can't deal with it anymore<br>
+-- https://www.reddit.com/r/gamedesign/comments/13y0m5p/do_you_guys_think_actiony_horror_games_can_be/
+
+Make it Difficult to Die : I bet this one is going to ruffle some feathers ;). Short version : Subnautica. I believe a youtuber pointed out how Subnautica uses 'terror' to maintain tension, the enemies are fundamentally not that powerful, and their bark is way worst then their bite. The gameplay isn't in the fight, it is using audio and environmental cues to avoid the enemies. If they catch you, fine, but put a little time into seeing if you can stretch the gameplay out, the more the enemies kill the player, the less scary they become.<br>
+-- https://www.reddit.com/r/gamedesign/comments/u5zvkt/how_to_implement_horror_in_a_fps_game/
+
+if a horror game is without combat, there is a certain comfort in knowing you won't have to face the enemies - you can just run - this defeats the horror atmosphere somewhat
+
+"This is definitely something the first Resident Evil did well since you can technically kill everything you meet but if you don't burn the corpse then you can put yourself in an even worse situation with the zombie later becoming a Crimson Head that is much much worse. So it can often be a smarter move to just avoid the zombies entirely"<br>
+-- https://forums.escapistmagazine.com/threads/combat-in-horror-games.142725/
+
 
 
 #### Ways to trigger fear and anxiety
