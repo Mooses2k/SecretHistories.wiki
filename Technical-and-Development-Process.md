@@ -193,11 +193,11 @@ Modular level piece - updating meshlib
 * Click on the MeshInstance with your mesh on the Nodetree on the left of Godot
 * On the right of Godot, in the Inspector, click the down-arrow to the right of the image next to 'Mesh' and choose 'Copy'
 * In resources/mesh_libraries, open the modular_pieces.tscn (eventually there will be one for each dungeon branch)
-* Find the MeshInstance on the left that corresponds to the your model
+* Find the MeshInstance on the left that corresponds to the your model; if making a new item, all modular pieces names shall now be in the format: wall/floor/ceiling/pillar/spiral_stair/straight_stair/whatever[UNDERSCORE]#mx#m[UNDERSCORE]whatsspecialaboutit. Examples: wall_3mx3m_broken, ceiling_1_5mx1_5m_stepped_grated
 * In the Inspector, click the down-arrow to the right of Mesh and choose 'Paste'
 * If you mesh's collisions differ significantly (they probably shouldn't), adjust them (they are children of the MeshInstance in the Nodetree)
-* Delete resources/mesh_libraries/modular_pieces.meshlib (or whichever one is the one for the branch you're working on)
 * On the menu bar, go to Scene, Convert To, MeshLibrary, uncheck 'Merge With Existing', check 'Apply Mesh Transforms'
+* Overwrite resources/mesh_libraries/modular_pieces.meshlib (or whichever one is the one for the branch you're working on)
 
 Humanoid Character
 * To make a new NPC, you should be ready with a rigged model, all the AI behaviors you want the character to exhibit, and possibly a voice pack (can be added later)
