@@ -106,9 +106,9 @@ Interface & misc
 
 Map & journal interface
 (Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
-* **LMB (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
-* **LMB (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point as long as you long LMB; then book quickly comes back to hand
-* **RMB (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end for quickest access)
+* **RMB (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
+* **RMB (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point as long as you long LMB; then book quickly comes back to hand
+* **LMB (held)** or **Mouse-wheel** - drag to turn pages, if do so repeatedly and rapidly, start fanning the book faster that direction; objective(s) written on inside front cover, then stats & perks, then journal entries/notes in the middle, then maps in the back with latest map being last (this order selected to put most referenced stuff and beginning and end for quickest access)
 * **B** and **Mouse-thumb** - held or toggle to zoom in further, one page width taking up whole screen or so to better read journal writing and maps
 * **R** - 'read' current item (show accessible font printout of it and perhaps even voice it if that's chosen in Settings Menu)
 * **Enter** - write note on/beside page/map if possible?
@@ -116,30 +116,36 @@ Map & journal interface
 
 OPTIONAL FIREARM REALISM MODE (play Receiver and you'll either 'get it' or you won't; if you don't 'get it', use easy reloading by pressing R):
 
-Break-open/Cylinder-swing-out Reloading (option for easy reloading with R)
-* **Mouse-thumb** - pull back hammer
+Break-open/Cylinder-swing-out reloading (option for easy reloading with R)
+* **Mouse-near-thumb** - pull back hammer (pressing trigger while holding then release mouse-near-thumb to decock)
 * **Mouse-far-thumb** – open or close shotgun/cylinder swing out and in/magazine eject
 * **R** - remove spent shells/ejector rod
-* **LAlt** or **E** - enter new shells (with speedloader if available) (feat to do two at a time)
+* **LAlt** - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Bolt-action/stripper-clip reloading (option for easy reloading with R)
 * **R** - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
-* **LAlt** or **E** - set stripper-clip in grooves
+* **LAlt** - set stripper-clip in grooves
 * **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
 Pre-swing-out-cylinder revolver reloading like the Single Action Army (option for easy reloading with R)
-* **Mouse-thumb** - pull back hammer
+* **Mouse-near-thumb** - pull back hammer (pressing trigger while holding then release mouse-near-thumb to decock)
 * **Mouse-far-thumb** – open/close loading cover
 * **R** - remove spent shell
-* **LAlt** or **E** - enter new shell
+* **LAlt** - enter new shell
 * **Q** & **E**? - (overriding proposed lean keys) rotate cylinder
 * **V** for hammer if in off-hand? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
 
-Lever-action/Tube-magazine Reloading (option for easy reloading with R)
+Lever-action/Tube-magazine reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
-* **LAlt** or **E** - enter new shells
+* **LAlt** - enter new shells
 * **R** - racks shotgun
 * **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
+
+(for completeness/other time periods) (Semi-)automatic pistol/SMG/AR reloading (option for easy reloading with R)
+* **Mouse-far-thumb** - safety/firing mode switch
+* **Mouse-near-thumb** - magazine release button
+* **LAlt** - insert new magazine
+* **R** - rack slide/pull charging handle
 
 Further info::
 * https://github.com/Mooses2k/SecretHistories/issues/193
