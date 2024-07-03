@@ -104,7 +104,11 @@ Interface & misc
 * **Esc** - menu (does not pause if multiplayer game) - for when you're having more fun than you can handle
 * **F11** - fullscreen / previous windowed mode toggle (**Alt-Enter** not used due to weird interactions with window managers sometimes)
 
-Map & journal interface
+Multiplayer (eventual)
+* **Enter** - type for position-relative text-chat, also a way to make noise to draw attention, possible with text-to-speech
+* **CapsLock** or **(C or LCtrl, whichever isn't for crouch)** or **V** - location-relative VOIP push-to-talk, details here: https://github.com/Mooses2k/SecretHistories/issues/638
+
+Map & journal
 (Map & journal book always in main-hand so we can use mouse for it naturally; we don't want it to take two hands because we should keep a hand free for a light-source)
 * **RMB (tap)** - quickly put book away and with chalk, open 'Enter' typing box and write whatever typed here on surface at middle-of-screen point; then book quickly comes back to hand
 * **RMB (held)** - quickly put book away and with chalk, draw on surface at middle-of screen point as long as you long LMB; then book quickly comes back to hand
