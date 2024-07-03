@@ -93,7 +93,7 @@ Firearm (main-hand)
 * **B (tap)** - switches sights if more than one set (iron-sights <-> scope)
 
 Interface & misc
-* **RMB** - futz with, fumble with (interact) - tap to interact (priority: put out fire on self, ADS, hold breath, interact with world/grab/pickup item; Hold to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap (or crouch?) to put out fire on self (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details; it's ADS if a ranged weapon is in the main-hand and not pointing at interactable/pickable-item
+* **RMB** - futz with, fumble with (interact) - tap to interact (priority: put out fire on self, ADS, hold breath, interact with world/grab/pickup item; Hold to drag body or live enemy or door slowly open or something like furniture to blockade; rapidly tap (or crouch?) to put out fire on self (kicking while grabbing furniture knocks it over in the direction player moving) (if hands are free, can grapple enemy, kick to sweep to ground); when picking up an item, item will appear in current slot, if that's empty, otherwise in first free slot (There should be a small icon that appears in the environment on the crosshair when in range, like a little flame for light, a key for padlock, a hand for pickup.) [#193](https://github.com/Mooses2k/SecretHistories/issues/193) and [#194](https://github.com/Mooses2k/SecretHistories/issues/194) for more details; if nothing else, slight zoom
 * **F (tap)** - (F for flashlight) open/close hood of belt-attached lantern; if that slot is selected in the main hand, then move the lantern to and from the belt slot
 * **N & maybe F (held briefly)** - toggle night-vision/darksight if have that, or raise/lower visor if have a close helmet or something
 * **B (held briefly)** - option to have this switch to binocs/spyglass or look through it momentarily then put back previous things in hands (obeys general rule of never putting out a light-source unless player does so deliberately, so this will fail if two lit light-sources in hands)
@@ -160,12 +160,6 @@ Further info::
 
 #### 5.2.1 SOME OTHER IDEAS
 
-Uses of interact button:
-* pickup item
-* hold to grab and drag including furniture, characters, dead bodies, and doors
-* maybe knock on door or wall (to check for sound indicating secret door? or is this best for E or L-click when empty hand since it kinda conflicts with the below use)
-* context-sensitive close eyes or hold breath like for particles of dust in the air, hold breath to stop/avoid coughing (Maid of Sker), or for definitely seeing or not seeing certain things (basilisk or SCP-173 conversely)
-
 Being grabbed and thrown or falling a certain distance can make the target rotate, including player's viewport. Press space to stand if grounded.
 
 
@@ -181,14 +175,16 @@ Or maybe FeatherFall is cast ahead of time and gives an amount of on-demand low-
 
 Left-click punch/knock or push door; knock on wall to test for secret, probably Interact key better for this, the knock thing is nice though
 
-RMB is dedicated interact button. Overrides (lower priority and interact with object/enemy):
-* When not aiming at object or enemy and ranged weapon equipped in main hand: ADS
-* If in dusty/smoky/gassy area (and ranged weapon not equipped?): hold breath
-* If nearby suspected visual basilisk or similar threat (and ranged weapon not equipped?): close eyes
-* If none of the above: slight zoom
-
 
 could double-tap R to reload offhand (putting away mainhand, moving it to mainhand, etc)
+
+
+Alternate idea, mouse LMB and RMB for right and left hand This trades off handedness versimilitude for possible ease-of-use.
+Things this would affect:
+* throwing - hold MMB or T then the LMB or RMB
+* ADS - Simply cannot ADS with something in offhand, which I don't like much. Why can't I aim down sights of my pistol with a lantern in my off-hand?
+* hanging guards - RMB can't be used for this then, have to use Mouse4 only
+* interact - have to have a hand free to interact with world and that is an annoyance we're trying to avoid - this is kinda the killer of this idea
 
 
 
