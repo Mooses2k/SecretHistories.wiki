@@ -54,6 +54,8 @@ Light-source interactions have a complicated logic: https://github.com/Mooses2k/
 
 There's a logic for the mouse buttons in the game. LMB is action/do/thrust/attack and can be used for firing, thrusting a weapon, thrusting forward a light-source or container to fill. RMB is manipulate/rotate so it's for aiming, cutting, pickup and dragging, rotating the wrist with some items in hands like to see the back of a photograph or pour or drink from a container. MMB is drop/throw. 4 and 5 buttons reserved for realistic reloading and weapon stuff like pull back the hammer, magazine eject, or whatever else since it can't be assumed everybody has those.
 
+It's okay to use scrollwheel for something different than hotbar slot switching as long as holding modifier key (like RMB/interact).
+
 
 Movement
 * **WASD** - directional movement
