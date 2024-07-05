@@ -317,9 +317,44 @@ The darkness is a character. It only wants
 one thing.
 The dark hates you." --[Veins of the Earth](https://preview.drivethrurpg.com/en/product/209509/Veins-of-the-Earth) (VotE)
 
+
+#### Randy Smith Level building and stealth gameplay
+Common Stealth Aesthetic
+* Success - Stealth makes player powerful, Someone less stealthy would get caught, Creating/exploiting security flaws
+* Failure - Stealth is unnecessary, Area isn’t well guarded, A non-stealthy solution is easier and/or more fun, Stealth doesn’t work - Get caught too often
+
+In a combat game, it’s valid to create a challenging room and assume all players will experience some degree of failure.
+To support stealth gameplay, you can’t assume players will fail.
+
+For every stealth encounter, you must:
+* Provide a means for the player to experience
+zero failure
+* Communicate those means
+* Don’t be too obvious about it
+
+Challenges (Guards, Loud Flooring, Dead Ends) vs. Advantages (Scouting Locations, Connectivity, Shadows) - what are ours?
+
+Need more scouting locations
+* Player can observe upcoming challenges
+from a position of safety
+* Safety = Stealth Friendly
+* Observe = Good sight lines, things worth
+seeing
+* Examples
+* Dark crossroads / alcoves
+* Balconies / Rafters / Hills
+(Players don’t use Stealth-Unfriendly scouting spots)
+ 
+Phases of Stealth Gameplay
+* No Enemies Present
+* Undetected by Enemies
+* Being Searched For
+* Been Caught
+
+
 lighting environmental light sources as gameplay thing
-    have to push forward and explore into darkness to get to points you can light, but more exposed
-    can throw ahead torches etc at the risk of alerting enemies and burning them down faster
+* have to push forward and explore into darkness to get to points you can light, but more exposed
+* can throw ahead torches etc at the risk of alerting enemies and burning them down faster
 
 totally dark, no prelit crypts; it's BYOLightsource? but you should be able to place candles or light existing ones; throwable torches.
 
