@@ -351,6 +351,7 @@ Phases of Stealth Gameplay
 * Being Searched For
 * Been Caught
 
+---
 
 lighting environmental light sources as gameplay thing
 * have to push forward and explore into darkness to get to points you can light, but more exposed
