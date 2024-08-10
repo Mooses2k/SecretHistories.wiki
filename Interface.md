@@ -145,7 +145,7 @@ Lever-action/Tube-magazine reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
 * **LAlt** - enter new shells
 * **R** - racks shotgun
-* **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round
+* **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round; If in ADS, letting go and pressing again cycles; if hip-firing, tapping and releasing cycles; so basically toggling the ADS key
 
 (for completeness/other time periods) (Semi-)automatic pistol/SMG/AR reloading (option for easy reloading with R)
 * **Mouse-far-thumb** - safety/firing mode switch
