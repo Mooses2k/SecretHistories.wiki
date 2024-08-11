@@ -69,7 +69,7 @@ Inventory
 * **1-0 (hold then tap another #)** - swap items between those hotbar slots
 * **Mousewheel** - change hotbar item in main-hand; when reach end of list, empty hand
 * **T** or **G** - offhand throw if tap, hold to place safely on surface (alt: throw if pointing far, drop item on surface when mouse pointed close by (like Noita)) (option to wind up to throw, tap to drop)
-* **Middle-click** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
+* **MMB** - Main-hand throw if pointing far, drop item on surface when mouse pointed close by (like Noita) (option to wind up to throw, tap to drop)
 * **H** - (optional) holster any weapons (either/both hands) or bring them back to hand if in the same slot(s)
 
 Off-hand
@@ -118,7 +118,7 @@ Map & journal
 * **B** and **Mouse-thumb** - held or toggle to zoom in further, one page width taking up whole screen or so to better read journal writing and maps
 * **R** - 'read' current item (show accessible font printout of it and perhaps even voice it if that's chosen in Settings Menu)
 * **Enter** - write note on/beside page/map if possible?
-* **Tab (maybe)** and **M** and **Middle-click** - put book away and take out previous item in main-hand
+* **Tab (maybe)** and **M** and **MMB** - put book away and take out previous item in main-hand
 
 OPTIONAL FIREARM REALISM MODE (play Receiver and you'll either 'get it' or you won't; if you don't 'get it', use easy reloading by pressing R):
 
@@ -129,7 +129,7 @@ Break-open/Cylinder-swing-out reloading (option for easy reloading with R)
 * **LAlt** - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Bolt-action/stripper-clip reloading (option for easy reloading with R)
-* **R** - held to cycle bolt for next shot, tapped to toggle bolt into open/closed position for reloading
+* **R** - hold and release to cycle bolt for next shot, tapp to toggle bolt into open/closed position for reloading
 * **LAlt** - set stripper-clip in grooves
 * **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
@@ -138,8 +138,8 @@ Pre-swing-out-cylinder revolver reloading like the Single Action Army (option fo
 * **Mouse-far-thumb** – open/close loading cover
 * **R** - remove spent shell
 * **LAlt** - enter new shell
-* **Q** & **E**? - (overriding proposed lean keys) rotate cylinder
-* **V** for hammer if in off-hand? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) (conflicts with communication_go)
+* **Q** & **E** - rotate cylinder (overriding lean keys)
+* **V** for hammer if in off-hand? (many revolvers of the era were single-action, so needed hammer cocked each shot) (initially not needed - Webley is double-action) (in optional firearm realism mode) - this is not great, since V and LAlt both operated with thumb but that's a limit of trying to do a two-handed thing with mouse & keyboard controls (player could rebind F to offhand_use for instance)
 
 Lever-action/Tube-magazine reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
@@ -147,7 +147,7 @@ Lever-action/Tube-magazine reloading (option for easy reloading with R)
 * **R** - racks shotgun
 * **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round; If in ADS, letting go and pressing again cycles; if hip-firing, tapping and releasing cycles; so basically toggling the ADS key
 
-(for completeness/other time periods) (Semi-)automatic pistol/SMG/AR reloading (option for easy reloading with R)
+(for completeness/other time periods) (Semi-)automatic pistol/SMG/rifle reloading (option for easy reloading with R)
 * **Mouse-far-thumb** - safety/firing mode switch
 * **Mouse-near-thumb** - magazine release button
 * **LAlt** - insert new magazine
