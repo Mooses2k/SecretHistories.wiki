@@ -184,6 +184,8 @@ https://www.lancaster.ac.uk/stor-i-student-sites/tamas-papp/2020/04/23/fear-shor
 
 Have AI patrol around large rooms and to objects not just random tile nearby.
 
+AI should make sure it can get back from where it plans to go (Rain World pathfinding does this)
+
 
 #### AI BEHAVIORS - FOR HORROR
 (many of these tricks should be used only once per run to avoid over-familiarity)
