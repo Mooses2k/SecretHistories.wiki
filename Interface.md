@@ -33,8 +33,8 @@ The general idea is for the keys and buttons used to be as close to where they'd
 Better to have fewer keys, overloaded uses rather than TOO MANY KEYS!
 
 Be able to do everything you can do in Amnesia
-    take pictures off walls, pull open drawers and cabinet doors
-    actually have to grab and pull, not single-press interact key alone
+* take pictures off walls, pull open drawers and cabinet doors
+* actually have to grab and pull, not single-press interact key alone
     
 Encumbering items slow player slightly for each medium-sized (sword, longgun) item PC has.
 
@@ -59,7 +59,7 @@ It's okay to use scrollwheel for something different than hotbar slot switching 
 
 Movement
 * **WASD** - directional movement
-* **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead); kick while crouched goes prone (kicking your legs out backwards to pushup position)
+* **Shift** - sprint if holding forwards (Shift+forward with melee weapon equipped while facing an nearby opponent = lunge with quick recovery possible by pressing movement); Shift+left/right/back = quick dodge/shift that direction; Shift+no-movement-keys = kick; If a firearm is equipped, RClick held (ADS), Shift+no-movement-keys is a weapon melee (butt-strike/pistol-whip instead); kick while crouched goes prone (kicking your legs out backwards to pushup position); kick while grabbing opponent is a grappling throw
 * **LCtrl** and **C** - hold crouch (toggle is an option); tap crouch will stand from crawl if hold crouch in Settings; tap crouch will go to crouch is toggle crouch in Settings; Because of how many keys are used up by this, like Interact, it'd be worthwhile to ask player on first start game which they'd prefer. LAlt, for instance, could be put to good effect
 * **Space** - jump/mantle/stand-from-crawl
 * **Q** & **E** (optional) - lean left, lean right; hold together to lean forwards
@@ -83,6 +83,10 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 * **LMB (tap)** - Cut (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * **LMB (held)** - If close and point is out of alignment, pommel-punch; otherwise, thrust and hold it there as long as player holds button (can eventually be used to impale something on a weapon and move it around, like taking it to the ground)
 * **R (offhand, held)** and **Mouse-thumb (mainhand, held)** - reverse grip (dagger or similar - more damage with reverse grip but more parryable, lower range slashes); for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held (or half-circle guard if in inside guard against cut 3)
+
+Melee (unarmed)
+* **LMB (tap)** - punch
+* **LMB (held)** - grab and drag opponent
 
 Firearm (main-hand)
 * **LMB** - fire
@@ -208,19 +212,6 @@ Some inventory ideas:
 * What about mousewheel for right hand items, firearms...but should allow firearm in left... Numbers for left hand items. But this isweird and requires mousewheel (not a big requirement?)
 * Minus and Equals - maybe remove armor, remove helmet, cycle through scrolls
 
-
-PROBABLY NOT:
-Grab requires an open hand? Puts away non light source hand?, na, you can manipulate some stuff with some stuff in hand
-F is pull or take with left hand
-E is push or put in? (or punch)
-Hold Q puts away instead of swaps hands?
-
-ALT INTERACTION IDEA, basically no F key, Left-click is right-hand use
-* alt-use could be grab when context sensitive and empty hand?
-* E and R could be like L-click and R-click for mouse...
-* L-click and E thrust, R-click and R are tap to take, hold to grab
-* I think it's easier to just not do that, since it's messy to have to hold R to aim and E to shoot, for instance, but would allow more options for rotating things and melee thrust and swing
-* think more on this, main reason is reload is an important life-or-death action and we probably want the offhand automatically put away if possible to do this (having light-source out is also life or death)
 
 blindfold and earplugs? maybe O or P for that? not really needed
 
