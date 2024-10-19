@@ -51,6 +51,7 @@ UI/Settings/Music
 * Most complicated system, especially procedural navmesh generation; nevertheless, rarely a source of bugs
 * Current dungeon gen uses an adapted 2D version of https://vazgriz.com/119/procedurally-generated-dungeons/
 * Rooms are purposed then filled appropriately
+* Spawning overview at [#682](https://github.com/Mooses2k/SecretHistories/pull/682#issue-2539607144)
 
 #### OBJECTS & INVENTORY
 * Objects can have different sizes that determine how they can be interacted with. Tiny items can be held in infinite amounts, small items take up an inventory slot, medium items such as swords and longguns can only be used in the main hand and suffer penalties if anything is in the off-hand, bulky items can be equipped but not stored in inventory, large items are RigidBodies in the world to be grabbed and dragged but not equipped
