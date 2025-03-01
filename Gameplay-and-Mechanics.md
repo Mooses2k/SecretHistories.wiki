@@ -502,7 +502,7 @@ Collaborators only.
 
 
 
-### STOPPING GRINDING/SQUIRRELING/CACHEING/UNFUN STRATEGIC OPTIMA
+### STOPPING GRINDING/SQUIRRELING/CACHEING/STASHING/UNFUN STRATEGIC OPTIMA/TEDIOUS OPTIMAL PLAY
 Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference? Maybe promote the idea that behind secret passages is good.
 
 Maybe want to force no ascension til done by insisting on not going up stairs - Maybe a "I Can't Escape" moment early? Corny
@@ -515,9 +515,18 @@ have the player voice and even enemy behavior react to hoarding. Like, ideally, 
 Does cacheing make sense ever for the game progression I have planned?
 Why? For ascent, maybe - what about weapons with other ammo to come back for when exhaust others?
 
+Cacheing makes game balance harder, but mostly can lead to tedious optimal play. Enemies periodically take stuff when you're away perhaps.
+
 Having treasure affect score leads to caching which is fun unoptimal.
 How about cacheing for useful items?
 Stuff not left in a safe room tends to disappear?
+
+
+"To be clear, by tedium I mean for example going out of one’s way to spend lots of time doing something that isn’t particularly fun or strategically interesting, or otherwise excessively repetitive boring actions.
+
+Players are incredibly creative, and there are a lot more of them than developers, so exploits are inevitable. But there’s a fuzzy line between an exploit and strategy… what really classifies as an exploit? My attempt at a definition: An exploit is an unintended interaction that circumvents one or more challenges in a very easy way and (probably the most important factor for me) is reliably repeatable."
+--https://www.gridsagegames.com/blog/2022/05/kyzratis-game-design-philosophy/
+
 
 Carrying a loot sack?
 * extra weapons and equipment and the cost of noise, speed, and inability to carry it past many obstacles...we don't want to boor people by having them take each item out individually, ferry it across, and put it back in the sack, though...
@@ -574,7 +583,7 @@ Character skills and mechanics must remain secondary to player ingenuity and pro
 Supplies and equipment depletion should remain a threat and part of players’ risk v. reward calculations. 
 
 No social skills.  No Investigate, Perception, Investigation, or Trap Finding.<br>
--- https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
+--https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
 [Personally, I'd say no INT, WIS, CHA too.]
 
 
@@ -672,7 +681,7 @@ The concept even explains why a living dungeon might offer adventurers clues to 
 Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
 
 For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."<br>
--- [DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
+--[DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
 
 
 "The blinding blackness of the underworld held back only by the sputtering light of your candles, lanterns and torches -- dim points in a vast ocean of darkness. Dank stone walls close in the and the weight of earth and stone above grinds down on a maze of corridors, galleries, vaults, tombs, caverns and ancient fortresses.  You trespass in the domains of long extinct subterranean peoples - the histories of their underworld unclear or unknown, their wealth abandoned and unclaimed. The darkness is full of death, yet it draws fools and fortune hunters with whispered intimations of gold for the plundering, only to devour them -- the dead's monuments melted candle stubs and mummified corpses clad in rusted mail laying forgotten in dusty endless halls."
@@ -692,7 +701,7 @@ Orienteering: Success or failure in the dangerous environment of the dungeon oft
 "Light sources and food are different, their lack threatens character survival as well as exploration progress, making them the most meaningful Supply in the traditional Dungeon Crawl." "the depletion mechanic: lights burning out over time, and exhaustion slowly overtaking the characters requiring rest and (at least with the mechanics I prefer to run) rations." "torches may still be useful for dropping down pits to test their depths, lantern oil as a crude weapon and rations a way to distract some creatures"
 
 "as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."<br>
--- https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
+--https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
 
 
 "Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
@@ -700,7 +709,7 @@ Orienteering: Success or failure in the dangerous environment of the dungeon oft
 Another problem is that because the upgrades are the only elements that change the game experience, simply shuffling or procedurally generating the environment is not changing how someone plays the game. A popular design that developers use is generating the overworld map while still making the points of interest hard-coded; see the game Darkwood as an example. The issue is that once again, changing the environment around is not impacting how someone plays the game.
 ...
 This is why the better rogue-likes focus on a core gameplay loop that then grows out and changes based on what is given to the player. Both the Binding of Isaac and Dead Cells have their runs changed dramatically based on what items show up, not what environments they go through. While Spelunky sticks with a basic gameplay loop, but mixes up what the player is doing via the level generation."<br>
--- https://game-wisdom.com/critical/zelda-rogue
+--https://game-wisdom.com/critical/zelda-rogue
 
 
 almost all gun loot (not necessarily ammo loot) in game should be found on characters, except in armories?
