@@ -28,7 +28,7 @@ don't tell them what to do, let player do whatever. It would actually be kind of
 
 ### 5.2. CONTROL SYSTEM
 
-The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real firearm used in that hand - has the fiddliness of Receiver's firearms that make them feel 'real' rather than the Left-click to shoot, Left-click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of firearms have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Firearms didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds
+The general idea is for the keys and buttons used to be as close to where they'd actually be if this was a real firearm used in that hand - has the fiddliness of Receiver's firearms that make them feel 'real' rather than the Left-click to shoot, Left-click when empty to reload sort of deal. Makes the experience weightier, slower, tenser. Yes, it means different types of firearms have different ways of working them...like real life. Teach the player slowly, starting with something relatively easy like a lever-action rifle. Firearms didn't fire fast in this era unless you were an expert gunslinger - this should be simulated with feats that improve various skills & speeds or (perhaps better) simply player skill
 
 Better to have fewer keys, overloaded uses rather than TOO MANY KEYS!
 
@@ -38,7 +38,12 @@ Be able to do everything you can do in Amnesia
     
 Encumbering items slow player slightly for each medium-sized (sword, longgun) item PC has.
 
-Item sizes: 1) tiny (keys, most ammo) - as many as you want, not equippable; 2) small (5 spikes, 3 potions, 1 pistol) - some are stackable, equippable; 3) medium (sword, longgun) - only usable in main hand, slows player and makes more visible the more they have; 4) bulky (spear, chair) - bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object; large (bookcase, table, body, door) - not equippable, just grab and draggable.
+Item sizes:
+1) tiny (keys, most ammo) - as many as you want, not equippable
+2) small (5 spikes, 3 potions, 1 pistol) - some are stackable, equippable
+3) medium (sword, longgun) - only usable in main hand, slows player and makes more visible the more they have
+4) bulky (spear, chair) - bulky items can't be stowed in inventory. Both hands grasp bulky item...this can include a long weapon like a pitchfork (then used as weapon) or a piece of furniture (bulky item dropped by pressing any hotbar number; reasoning behind all this is so player can't unrealistically carry more than one polearm or other bulky object
+5) large (bookcase, table, body, door) - not equippable, just grab and draggable.
 
 Accessible, have left-hand mouse bind as well; what else? options to not hold keys down? visual impairment mode? (brighter, colorblindness settings?)
 
@@ -123,6 +128,7 @@ Map & journal
 * **R** - 'read' current item (show accessible font printout of it and perhaps even voice it if that's chosen in Settings Menu)
 * **Enter** - write note on/beside page/map if possible?
 * **Tab (maybe)** and **M** and **MMB** - put book away and take out previous item in main-hand
+* **Unknown** - Allow rotate map in hand for orienteering
 
 OPTIONAL FIREARM REALISM MODE (play Receiver and you'll either 'get it' or you won't; if you don't 'get it', use easy reloading by pressing R):
 
