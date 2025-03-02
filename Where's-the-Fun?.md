@@ -77,7 +77,7 @@ But it's the knowledge stage that Shouldice likes best - when you have "the bits
 "So the game is about undisciplined adrenaline freaks who want to get rich without doing an honest day’s labor. By presenting an adventure hook in such a game, a Referee means two things: “There is a carrot here!” and “By
 chasing after this treasure, you are giving me permission to screw around with you so bad and do my best to beat you to death with this stick!” And the players will take it and they will like it (if both the stick and the carrot are interesting enough!), because what else could they possibly expect playing characters that crawl
 into dark holes, armed to the teeth, preparing to slaughter and loot?"<br>
--- James Edward Raggi IV
+-- James Edward Raggi IV, ["LotFP Referee Book"](https://www.drivethrurpg.com/en/product/148012/lotfp-referee-book-old-grindhouse-edition?filters=0_0_45582_0_0&manufacturers_id=2795)
 
 The purpose of games is, ultimately, to have fun. But worrying about the
 “fun” of any particular detail of the game is the surest way to suck the fun
@@ -89,4 +89,24 @@ A well-run, interesting campaign will provide unlimited hours of fun for
 all involved. A campaign expressly designed to provide the most “fun”
 will likely succeed for only a certain value of “fun.”
 Don’t micro-manage the fun right out of your game.<br>
--- James Edward Raggi IV, "LotFP Referee Book"
+-- James Edward Raggi IV, ["LotFP Referee Book"](https://www.drivethrurpg.com/en/product/148012/lotfp-referee-book-old-grindhouse-edition?filters=0_0_45582_0_0&manufacturers_id=2795)
+
+It is suggested that you use as “normal” a campaign world as possible. If monsters and magic are everywhere in a world, then fear and terror
+becomes harder to portray. If the average villager has never seen a
+monster, never encountered a real magician, then those who deal with
+such regularly (the PCs) will be distrusted and shunned, and that villager’s reactions to supernatural events can then be used to highlight to the players how macabre the situation really is.
+The average game will quickly see PCs becoming well-acquainted with
+the supernatural, and so it might be difficult to come up with something frightening after they’ve already dealt with the living dead, skeletons, and a cult engaging in human sacrifice. The best way to instill fear in the
+players (and even so, it will not be true fear, but rather a concern for their characters within the game) on a regular basis is to make terrifying situations terrifying. In many games, player success is assumed, leaving the adventure details to be mere dressing. In a game where character death and/or failure are forever possible, then players will respect things that are supposed to be fearsome within the game. They won’t need to be poked with any rule, because they will know that if their characters act rashly or nonchalantly towards the supernatural, the supernatural will kill them.
+-- James Edward Raggi IV, ["LotFP Referee Book"](https://www.drivethrurpg.com/en/product/148012/lotfp-referee-book-old-grindhouse-edition?filters=0_0_45582_0_0&manufacturers_id=2795)
+
+(Mystery)
+It is quite essential to presenting a Weird atmosphere that the players, and characters, not have a true understanding of the situation as it is presented to them. They may come to realize what exactly is going on, but they very well may not.
+-- James Edward Raggi IV, ["LotFP Referee Book"](https://www.drivethrurpg.com/en/product/148012/lotfp-referee-book-old-grindhouse-edition?filters=0_0_45582_0_0&manufacturers_id=2795)
+
+(Railroading)
+Repeat after me:
+“My adventures and campaigns will have no pre-set endings. Characters
+are not required to act as I wish them to act during the course of the game.
+It is natural player behavior to trash scenarios and take the game to places unforeseen.”
+-- James Edward Raggi IV, ["LotFP Referee Book"](https://www.drivethrurpg.com/en/product/148012/lotfp-referee-book-old-grindhouse-edition?filters=0_0_45582_0_0&manufacturers_id=2795)
