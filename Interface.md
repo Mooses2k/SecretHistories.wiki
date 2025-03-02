@@ -197,6 +197,19 @@ Things this would affect:
 * interact - have to have a hand free to interact with world and that is an annoyance we're trying to avoid - this is kinda the killer of this idea
 
 
+optional - have a separate interact key that doesn't do ADS
+* situational action/interact with world/ADS: RMB
+* situational action/interact with world
+
+Provide options in keybind for jump/mantle/sprint/kick/dodge:
+* Jump/mantle: Spacebar
+* Jump/mantle/dodge:
+* Sprint/kick/dodge: LShift
+* Sprint/kick:
+* Sprint/dodge:
+* Kick:
+
+
 
 #### DISCARDED IDEAS AND REASONS WHY WE DON'T LIKE CERTAIN OPTIONS
 
