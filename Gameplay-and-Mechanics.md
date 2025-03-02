@@ -498,11 +498,7 @@ Collaborators only.
 
 ### 3.6 UNSORTED
 
-
-
-
-
-### STOPPING GRINDING/SQUIRRELING/CACHEING/STASHING/UNFUN STRATEGIC OPTIMA/TEDIOUS OPTIMAL PLAY
+#### STOPPING GRINDING/SQUIRRELING/CACHEING/STASHING/UNFUN STRATEGIC OPTIMA/TEDIOUS OPTIMAL PLAY
 Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference? Maybe promote the idea that behind secret passages is good.
 
 Maybe want to force no ascension til done by insisting on not going up stairs - Maybe a "I Can't Escape" moment early? Corny
@@ -533,7 +529,19 @@ Carrying a loot sack?
 
 
 
-## SOME DESIGN GOALS 
+#### SOME DESIGN GOALS 
+OUR DESIGN GOALS
+* Fun
+* Painless interface
+* High skill ceiling - speedruns and no-damage runs should be possible and suitably challenging
+* Avoidance of grinding (no scumming)
+* Meaningful decisions (no no-brainers)
+* Versimilitude/believability
+* Systems not scripted sequences
+* Multiple pillars of play: sneak, flee, explore, scavenge, fight, converse, * cooperate, strategize, plan ahead expedition-style
+* avoid or limit oneshot kills and beware anything perceived as being unfair - Make enemies learnable without dying. Can run from most anything and if can't, can stagger, drop food or gold, spike doors, hide, spellbinding, there's Elbereth - or they're not as damaging
+* replayability? Different objectives as unlock secrets of world; random equipment, layouts,
+
 Avoid 'Cursed' problems:
 
 Unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game - of experiences during game and objectives/driving forces
@@ -630,16 +638,7 @@ Player can succeed while their character fails - mainly by the learning meta
 * magpie take it, can be recovered
 
 
-competing objectives and strategic commitment
-* clarify tradeoffs
-* ensure a balance of goals
-* can leverage an ambiguous future
-
-
 Is there a way we can increase the mastery loop for this skill?
-
-
-Darkness is hateful, sticking doors etc to make it difficult for you to progress
 
 
 "As for ecology, a megadungeon should have a certain amount of
@@ -693,7 +692,7 @@ Light, food and equipment are another, far more regular, character resource subs
 
 "Resources I’ve mentioned above and might be the most easily accessible aspect of Exploration, but both orientation and secrets are other ways that encourage and add to the fun of Exploration play.
 Orienteering: Success or failure in the dangerous environment of the dungeon often depends on the players knowing where their characters are. How far from an exit or choke point for an obvious example but other details can be a key to successful adventures as well: the hunting territories of alpha predators, the domains of dungeon factions, how sub-levels connect via underground rivers, shafts or chimneys. Many of the most powerful spells are about providing or preventing access to parts of the dungeon, from hold portal and knock to earth to mud and dimension door - but these spells are largely useless if the caster doesn’t know which door to spell shut or which floor to dimension door through."
-
+oals
 "One popular complaint about classic Dungeon Crawls, but even more, about modern efforts to implement the Dungeon Crawl is the high lethality and arbitrary nature of puzzle obstacles. Critics reject adventures where players quickly come to fear traps and dungeon dressing that threatens or conceals instant destruction. To some extent this is a playstyle problem - a player ethics of completionism (likely borrowed from computer RPGs), or a GM problem of antagonism"
 
 "the plan may damage or destroy equipment such as ropes, poles and even weapons that are used"
@@ -723,4 +722,11 @@ SECRETS
 * Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
 * 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
 * "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
+
+
+definitely punish completionism most places (except REDACTED city) - do this without punishing 'exploration': completionism is insisting on greed even in the face of clearly deadly situation
+
+
+Limit Mobility:
+Limit darkvision, flight, teleportation, water breathing, spider climb. Keep the practical limitations of dungeons in place, & it allows for players to interact naturally. "use verticality instead of a wall" is great because it allows you to see down into areas you can't immediately reach. It's a non-magical version of an invisible wall.
 
