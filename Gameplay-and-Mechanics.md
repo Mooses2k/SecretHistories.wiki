@@ -485,6 +485,13 @@ general other forms of advancement?
 * knowledge of story and objectives - progress deeper into what's really going on
 * gear including artifacts
 
+What causes a PC to level up is the fundamental driver of gameplay across the board, and thus shapes the entire game:
+* treasure brought out
+* exploration/discovery
+* kills
+* story developments
+
+
 
 ### 3.3. GAME OPTIONS
 
