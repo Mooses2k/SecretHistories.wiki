@@ -322,7 +322,8 @@ standing silently in the corner of the
 room, watching you as you read this.
 The darkness is a character. It only wants
 one thing.
-The dark hates you." --[Veins of the Earth](https://preview.drivethrurpg.com/en/product/209509/Veins-of-the-Earth) (VotE)
+The dark hates you."<br>
+--[Veins of the Earth](https://preview.drivethrurpg.com/en/product/209509/Veins-of-the-Earth) (VotE)
 
 
 #### Randy Smith Level building and stealth gameplay
