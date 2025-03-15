@@ -735,6 +735,14 @@ oals
 --https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
 
 
+
+"Tower of the Stargazer, designed to be an introductory adventure, emphasizes the lethality aspect and can be quite punishing to those seeking to fiddle with the environment as is typical for old-school games.  Eventually LotFP's modules gained a reputation for unremitting hostility: just as the smartest thing to do in a Call of Cthulhu game is to burn without reading any book you find, the wisest thing to do in a typical early LotFP module is to dynamite the entrance and fuck off to somewhere with only liches and archdemons to worry about.  This concept of the dungeon that punishes you for having the temerity to play it became popularly known as the negadungeon, and was strongly associated with LotFP."<br>
+--https://osrsimulacrum.blogspot.com/2021/12/a-historical-look-at-osr-part-v.html
+
+http://rottenpulp.blogspot.com/2013/03/negadungeon.html?m=1
+
+
+
 "Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
 ...
 Another problem is that because the upgrades are the only elements that change the game experience, simply shuffling or procedurally generating the environment is not changing how someone plays the game. A popular design that developers use is generating the overworld map while still making the points of interest hard-coded; see the game Darkwood as an example. The issue is that once again, changing the environment around is not impacting how someone plays the game.
