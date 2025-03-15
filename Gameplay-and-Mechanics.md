@@ -423,7 +423,7 @@ candelabra is 15’?
 I can see the logic in that line of reasoning.
 However, I'm not approaching this from a simulationist angle.  The Underworld is a mythic place.  It is a nest of dreams and darkness, and even the smallest basement is an extension of its will.  Light is a speartip that holds the Darkness at bay.
 And this reinforces the type of tension that I want to create.  I want players to have to choose between safety now VS conservation for the future.  Will low HP force them to burn through all of their torches in a hurry?  Will low torches force them to creep around in the thickening gloom?
-If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either.
+If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either."<br>
 --https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
 
 Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
@@ -544,7 +544,7 @@ Stuff not left in a safe room tends to disappear?
 
 "To be clear, by tedium I mean for example going out of one’s way to spend lots of time doing something that isn’t particularly fun or strategically interesting, or otherwise excessively repetitive boring actions.
 
-Players are incredibly creative, and there are a lot more of them than developers, so exploits are inevitable. But there’s a fuzzy line between an exploit and strategy… what really classifies as an exploit? My attempt at a definition: An exploit is an unintended interaction that circumvents one or more challenges in a very easy way and (probably the most important factor for me) is reliably repeatable."
+Players are incredibly creative, and there are a lot more of them than developers, so exploits are inevitable. But there’s a fuzzy line between an exploit and strategy… what really classifies as an exploit? My attempt at a definition: An exploit is an unintended interaction that circumvents one or more challenges in a very easy way and (probably the most important factor for me) is reliably repeatable."<br>
 --https://www.gridsagegames.com/blog/2022/05/kyzratis-game-design-philosophy/
 
 
@@ -610,9 +610,16 @@ Knave's design of you are (and can do) what you have, no skills etc is
 Combat should still be considered somewhat of a fail state, ala Thief and OSR
 "combat is a fail state" or accurately, “combat is the near inevitable and dangerous result of player risk taking, lack of perfect knowledge, excessive caution or incaution.” 
  
-Character skills and mechanics must remain secondary to player ingenuity and problem solving 
+Character skills and mechanics must remain secondary to player ingenuity and problem solving
 
-Supplies and equipment depletion should remain a threat and part of players’ risk v. reward calculations. 
+
+
+Skill systems remove fun:<br>
+"to understand why they matter from a specifically old-school perspective, it's important to realize that, when a player wanted to do most anything in the game prior to this point, they usually had to negotiate with the DM for how to do it: was it possible, if so what would it entail, how long would it take (for time was a vital currency in old-school play) and finally, how would it be resolved mechanically (e.g. roll 1D6, 2D6, 1D20; Gygax favoured percentile).  A player would a) in general have to describe what they were doing (even if often this was just a very brief description), and b) tend to leave things that were assumed to be outside their grasp to NPC specialists (“why would I know anything about alchemy?”).  Tasks were arbitrated on the fly by the DM, with those that came up often enough typically given answers that progressed to the status of house rule.  Each group could handle things in their own preferred fashion.  With skill lists, even if optional, players tend to look to these as official implementations and want to use them in that fashion, greatly reducing the scope of rulings.
+
+Skills also almost inevitably shift the playstyle to what one might call button-based gameplay.  Players no longer feel the need to describe what they’re doing, because the relevant skill check (or its kissing cousin, the attribute check) allows a shortcut.  To pick one example, every old-school ruleset back to OD&D had a basic X-in-1D6 roll search method for secret doors, but this existed side by side with a narrative approach to actually finding the door that could entirely obviate the need for a roll; see p. 13 of The Underworld & Wilderness Adventures and pp. 97 and 99 of the 1st edition DMG for a good example.  As time went on, the roll aspect came further to the fore, while the narrative angle retreated to the background.  B/X was happy to run with a declaration of intent followed by a roll (p. B21 and B60), as was Mentzer, largely ignoring the narrative element.  Eventually we wound up with a universal application of “I make a Search check”, with the narrative element abandoned entirely.[5]  This broad tendency is so powerful that even with there being a caveat right in the rules of “X roll shouldn’t take the place of roleplaying or logic”, you still have people just shortcutting to rolls, because people are naturally lazy.[6]  To return to the question I opened with, \"what sort of gameplay does this rule create?\"  Here we see a mechanic slowly but surely changing the face of play."<br>
+-- https://osrsimulacrum.blogspot.com/2021/02/a-historical-look-at-osr-part-ii.html
+
 
 No social skills.  No Investigate, Perception, Investigation, or Trap Finding.<br>
 --https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
@@ -683,11 +690,11 @@ be used. Torches, lanterns, and magic swords will illuminate the way,
 but they also allow monsters to "see" the users so that monsters will
 never be surprised unless coming through a door. Also, torches can be
 blown out by a strong gust of wind. Monsters are assumed to have
-permanent infravision as long as they are not serving some character."
+permanent infravision as long as they are not serving some character."<br>
 --http://www.philotomy.net/musing/mythic_underworld/
 
 TLDR: It's a way of seeing megadungeons as mythical places, that is, highly symbolic spaces that are unexplained (and unexplainable) where things are wholly different than the overworld both in scope and how reality unfolds. The more you delve into them, the more the mystery and mythical aspect thickens.
-Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."
+Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."<br>
 --https://www.reddit.com/user/Hispalensis/
 
 https://en.wikipedia.org/wiki/Katabasis#Trip_into_the_underworld
@@ -738,7 +745,7 @@ This is why the better rogue-likes focus on a core gameplay loop that then grows
 almost all gun loot (not necessarily ammo loot) in game should be found on characters, except in armories?
 
 
-"I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."
+"I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."<br>
 --https://grognardia.blogspot.com/2009/11/review-stonehell-dungeon.html
 
 
