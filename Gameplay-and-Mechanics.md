@@ -33,6 +33,13 @@ playing with doors, strategy for controlling the space
 * great stealth and tactical combat
 * really fucking scary at times
 
+What keeps the back half of my game still good?
+* New areas in later Acts
+* New opponents
+* New dyamnics such as challenge modes (no magic, etc)
+* Unfolding story
+
+
 
 ### 3.1.3. PUZZLE STRUCTURE
 
