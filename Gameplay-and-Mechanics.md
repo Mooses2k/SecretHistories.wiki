@@ -360,6 +360,23 @@ Phases of Stealth Gameplay
 
 ---
 
+
+
+
+
+* "Stealth is your 'weapon' not your objective.
+* You have all the info you need to make on-the-fly plans.
+* Their AI is simple to predict, and their basic behavior never changes. What the game does to keep things dynamic is to give enemies an occasional power up to make you play around that.
+* Your tools/abilities have simple mechanics and the game tells you if they'll work.
+* You're given a quick 'reset button' in the form of an item or spell."<br>
+--https://www.reddit.com/r/truegaming/comments/1gs4xr2/how_can_a_stealth_game_convince_a_player_to/
+
+
+Maybe have them go to room locations more, saying, "let's check out the library, or I'm getting tired/hungry" to give the player a clue about where they're heading to increase predicitbility of behavior
+
+
+
+
 lighting environmental light sources as gameplay thing
 * have to push forward and explore into darkness to get to points you can light, but more exposed
 * can throw ahead torches etc at the risk of alerting enemies and burning them down faster
