@@ -312,3 +312,13 @@ This is the group, literally empty:
 ### How to add loot
 https://github.com/Mooses2k/SecretHistories/issues/406#issuecomment-1562871508
 
+
+## 7.8 SAVE/LOAD
+
+for save/load:
+* only allow autosave on stairs down or saferoom (optional, but recommended like permadeath, otherwise save anywhere)
+* when reload, level down stairs is regenerated
+* to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
+* maybe have fewer items (and creatures?) on the level each time until becomes empty
+* maybe literally more scum each time, as a fourth-wall breaking easter egg
+* cursed if load three times
