@@ -67,8 +67,6 @@ Must allow dead-ending self by not having grapple, rope, pitons, climbing claws,
 There is a 'figuring out how to play the game' element to this like Inscryption or Cultist Simulator or DS
 Game does NOT hold your hand. Deadly, confusing, diagetic, unpredictable.
 
-Not hackneyed shitty adventure game or bullshit Resident Evil style. Natural, realistic. Keys, tools, abilities, player knowledge for gating player.
-
 Provide diverse tools and player should have to make-do with less than the best.
 Most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
 
@@ -110,6 +108,11 @@ Spying opportunities:
 * large, echoy rooms
 * one-way mirrors
 * speaking tubes
+
+SECRETS
+* Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
+* 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
+* "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
 
 
 ### 3.1.4. OBJECTIVES
@@ -338,7 +341,7 @@ Phases of Stealth Gameplay
 
 ---
 
-
+More on AI page.
 
 
 
@@ -348,10 +351,6 @@ Phases of Stealth Gameplay
 * Your tools/abilities have simple mechanics and the game tells you if they'll work.
 * You're given a quick 'reset button' in the form of an item or spell."<br>
 --https://www.reddit.com/r/truegaming/comments/1gs4xr2/how_can_a_stealth_game_convince_a_player_to/
-
-
-Maybe have them go to room locations more, saying, "let's check out the library, or I'm getting tired/hungry" to give the player a clue about where they're heading to increase predicitbility of behavior
-
 
 
 
@@ -433,21 +432,13 @@ DIFFICULTY MODES as a series of toggles:
 * more handholding with journal
 
 
-### 3.4. REPLAYING AND SAVING
+### 3.4. REPLAYING
 
 Replayability comes from:
 * different character builds
 * different outcomes in story based on success or failure of missions
 * almost all levels are randomly generated
 * each Act adds additional challenge requirements
-
-for save/load:
-* only allow autosave on stairs down or saferoom (optional, but recommended like permadeath, otherwise save anywhere)
-* when reload, level down stairs is regenerated
-* to avoid being able to reload and try again until find an easier one (should each reload become easier or harder?):
-* maybe have fewer items (and creatures?) on the level each time until becomes empty
-* maybe literally more scum each time, as a fourth-wall breaking easter egg
-* cursed if load three times
 
 
 ### 3.5. CHEATS AND EASTER EGGS
@@ -614,12 +605,6 @@ almost all gun loot (not necessarily ammo loot) in game should be found on chara
 
 "I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."<br>
 --https://grognardia.blogspot.com/2009/11/review-stonehell-dungeon.html
-
-
-SECRETS
-* Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
-* 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
-* "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
 
 
 definitely punish completionism most places (except REDACTED city) - do this without punishing 'exploration': completionism is insisting on greed even in the face of clearly deadly situation
