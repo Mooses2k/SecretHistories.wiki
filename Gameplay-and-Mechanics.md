@@ -94,12 +94,7 @@ for locks
 IDENTIFICATION OF UNKNOWN ITEMS
 have the identification minigame of roguelikes: unknown items, potions, strange artifacts
 
-TRAPS
-* Some traps including spike pits and chutes to lower levels. How to make these interesting and fair instead of annoying? Can certainly affect enemies as well and the smart player uses them to their advantage. Some intelligent enemies would know about them (as they may have set them).
-* Brogue:“Deeper levels contain pit traps, fire traps, gas traps, net traps and flood traps. If you know where they are, you can trigger them from a distance by tossing an item onto their pressure plates."
-* Mud-filled bogs will gradually accumulate a layer of swamp gas. Beware: the gas is highly explosive when exposed to an open flame, and an immunity to fire will not protect you from its percussive blast. Any creature, no matter how powerful, will lose at least half of its maximum health from a single explosion.”
-* ideas:  The coal used in Maine was bituminous, which is known for releasing firedamp, a mixture of gases composed primarily of flammable methane that is prone to spontaneous explosions.
-* Blasting charges and other explosives can cause cave-in.
+[TRAPS](https://github.com/Mooses2k/SecretHistories/issues/33)
 
 Spying opportunities:
 * listen at doors
@@ -245,11 +240,6 @@ How to deal with falls? Auto-turn and hang onto edge or reel back, probably. May
 
 Meaty hits, high feeling of physicality; fairly lethal combat, yet not too annoying traps
 
-Two light rounds or one heavy round to center-mass stops a non-frenzied target;
-four-five light rounds or one to two heavy rounds to center-mass stops a frenzied; certain weapons always one-shot no matter where hit (2-bore or shotgun all pellets hit)
-
-Lethal attacks kill, but not always right away - maybe still use damage numbers and once lethal as been done, but character is slowed but still able to react somewhat - but without any further action, character will die, more damage speeds it up
-
 Intelligent enemies
 * survival instinct
 * some don't chase, some flank or wait in ambush around corners
@@ -258,8 +248,6 @@ Intelligent enemies
 * break morale
 
 For melee, stamina affects damage and distance matters: hit location will have different effects such as clashing swords, grazing (bleeding), disarm, dis-arm, or lethal
-
-Or maybe: one lethal versus non-frenzied, one to two versus frenzied, two to four versus reanimated corpses or perhaps animated corpses can only be grazed (cut off limbs) and crit
 
 Slashing doesn't work against armor, armored foes are largely immune to cutting
 
@@ -282,12 +270,6 @@ Can knock enemies down with grab or kick or door-slam or just a big hit then kic
 What should be the effect of wounds and ailments? Slow? Low luck max? Noise? Visible blood trail? Blurring vision, fading vision? Shaky aim? Occasionally fall over? Occasional vomiting.  
 
 Promote consumable use for interestingness
-
-Breach and clear tactics like Hotline Miami and Swat 4.
-
-Falls are grazing, lethal, or critical depending on height? Critical hit acts are two lethals? Maybe don't have crits.
-
-One or 0.5 second invulnerability for player between luck loss?
 
 Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, manual hammering/levering, easy reload, etc
 
@@ -378,47 +360,11 @@ Maybe have them go to room locations more, saying, "let's check out the library,
 
 
 
-lighting environmental light sources as gameplay thing
-* have to push forward and explore into darkness to get to points you can light, but more exposed
-* can throw ahead torches etc at the risk of alerting enemies and burning them down faster
-
-totally dark, no prelit crypts; it's BYOLightsource? but you should be able to place candles or light existing ones; throwable torches.
-
-Not all missions in the total dark, areas inhabited by sighted creatures like the cultists will have candles lit in some places like studies. Dark sections like in Infra Arcana don't really make sense for us. I think it's implied that there's candlelight in those normal areas of IA. So yeah, there can be subtle candle lighting in some rooms, and some hallways.
-
-Most commonly a hand will be required to hold a lightsource. The two best vision items in the game will not require a hand (clipped to belt or worn over eyes).
 
 enemies should be able to see light sources of player, hear sounds - respond like Thief
 
-matches always available? if so, how do you just light and hold one?
-
-Some enemies carry light sources if they need them?
-* candleabra
-* torch
-* lantern
-* bio-luminescence
-* burning wick on their head? :)
-
-gunshots should light environment and be a little smoky, not to mention loud and attention-grabbing.
-
-light can reflect in eyes of some creatures just outside light radius?
-Have light reflect off reflective surfaces at the higher distance...metal, mirrors, glass,...eyes
-
-The different kinds of darkness (VotE)
-actually visible darkness like some games
-https://docs.google.com/document/d/e/2PACX-1vRyFxem6pxh07mu-rXQ0N5i73cgBz-IMRMlfz3Put9tOzYqSMfoBwRLTg6XQiuF2oFuuxUkzjfEiVzx/pub
-
 Common tactic could be to throw a torch into a room or at enemy before engaging? annoying/repetitive?
 Dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces. Longer the candle, the more breaks off if dropped.
-
-torch estimate:
-* 2e they're 15' radius and last 30 minutes. Hooded lanterns are 30' radius and 6 hours per pint of lamp oil. Bullseye lanterns are 60' beams.
-* 10’ for candle (half is dim for all the above) - there’s loose candle and candle in holder
-candelabra is 15’?
-* torch - medium quality (loosely wrapped naphtha or tallow or bee's wax dipped cloth) : 15-25 mins (5 or 10 even) - 30’
-* remember Lindybeige on torches
-* have ancient oil lamps present to light?
-* braziers too - 30’, oil or coals, can’t carry
 
 “Sidebar: Shouldn't More Light Lead to More Encounters?
 I can see the logic in that line of reasoning.
@@ -440,26 +386,11 @@ LIGHT SOURCES FOUND IN WORLD:
 * other VotE lamps
 * magma
 
-dark lanterns can hang from belt, but swing wildly
-
 dark makes things more dangerous with traps etc but better stealth?
 
 make noise/talk button (to also avoid having to walk up to people and press F) (alternatively, maybe mouse pointed at person and hit use?)
 
 stepping on rubble and bones makes noise; disturbing creatures with sounds like flock of ravens, etc like Hunt
-
-Brogue: "Your stealth range is affected by your armor, invisibility, the local light level, rings of stealth and whether you spent the previous turn resting.
-
-DOORS
-doors can be missing, broken, open, closed, stuck, locked
-Move stuff to block doors, Stake doors
-Allow doors to open both ways? If not, stakes only work on one side. (Too nitty gritty?)
-Doors can be exploded or kicked open to damage and/or stun enemies like Dead Cells or Hotline Miami
-
-Have feelings for levels like some roguelikes, voiced by player
-
-Dungeon population amounts - monsters, treasure, traps, special features, empty rooms, etc
-https://www.enworld.org/threads/the-basic-expert-dungeon.688639/#post-8640505
 
 
 ### 3.2.8. LOSING & ADVANCEMENT
@@ -531,34 +462,7 @@ Collaborators only.
 ### 3.6 UNSORTED
 
 #### STOPPING GRINDING/SQUIRRELING/CACHEING/STASHING/UNFUN STRATEGIC OPTIMA/TEDIOUS OPTIMAL PLAY
-Is it alright to promote basecamping somewhere on each level and being extra prepared before going down stairs? Okay to dump treasure and marginal and extra consumable, guns, etc, in some rare areas likely devoid of interference? Maybe promote the idea that behind secret passages is good.
-
-Maybe want to force no ascension til done by insisting on not going up stairs - Maybe a "I Can't Escape" moment early? Corny
-
-AB test Tendency to squirrel if don’t enforce that
-* stress timer for anti-hoarding
-* No overall mission timer (that the player doesn't set), stressful, there should be moments of calm
-have the player voice and even enemy behavior react to hoarding. Like, ideally, player stores the crystal for later pickup on ascension, but enemies could find it first
-
-Does cacheing make sense ever for the game progression I have planned?
-Why? For ascent, maybe - what about weapons with other ammo to come back for when exhaust others?
-
-Cacheing makes game balance harder, but mostly can lead to tedious optimal play. Enemies periodically take stuff when you're away perhaps.
-
-Having treasure affect score leads to caching which is fun unoptimal.
-How about cacheing for useful items?
-Stuff not left in a safe room tends to disappear?
-
-
-"To be clear, by tedium I mean for example going out of one’s way to spend lots of time doing something that isn’t particularly fun or strategically interesting, or otherwise excessively repetitive boring actions.
-
-Players are incredibly creative, and there are a lot more of them than developers, so exploits are inevitable. But there’s a fuzzy line between an exploit and strategy… what really classifies as an exploit? My attempt at a definition: An exploit is an unintended interaction that circumvents one or more challenges in a very easy way and (probably the most important factor for me) is reliably repeatable."<br>
---https://www.gridsagegames.com/blog/2022/05/kyzratis-game-design-philosophy/
-
-
-Carrying a loot sack?
-* extra weapons and equipment and the cost of noise, speed, and inability to carry it past many obstacles...we don't want to boor people by having them take each item out individually, ferry it across, and put it back in the sack, though...
-
+The game combats unfun hoarding and caching strategies through lightweight anti-grinding measures: items left outside safe rooms may vanish, enemies can snatch stowed gear when you're away, and accumulating treasure beyond what's immediately useful offers diminishing returns—encouraging players to carry only what they need and embrace the risk of lighter expeditions rather than tedious, optimal stashing.
 
 
 #### SOME DESIGN GOALS 
@@ -652,10 +556,6 @@ Optimize for shenanigans
 
 
 countdowns and escalations: sanity, AI alert levels
-
-side quests like item in parts to put together
-* adds more motivation to look around
-* can be new info about an area, causing them to backtrack or see something new there next time
 
 
 Tactics and situations should favor player, game's hard enough as it is, especially with permadeath.
