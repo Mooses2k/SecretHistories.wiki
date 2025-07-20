@@ -204,12 +204,9 @@ See https://github.com/Mooses2k/SecretHistories/wiki/Interface
 
 
 ### 3.2.4. NON-COMBAT ACTIONS IN THE WORLD
+Non-combat interactions let players treat the environment as both obstacle and ally. Every fixture—doors, furniture, torches, braziers, loose bricks, living cultists, or mold-caked chandeliers—obeys consistent physical rules: it can be lifted, shifted, wedged, toppled, soaked, burned, hammered or leaned-on. With this tool-box the game replaces abstract “lock/unlock” states with real weight, leverage and consequence; one plan might stack candle-laden pews into an instant barricade, while another jams a cadaver rib through two handles to hold a door long enough to drown a torch and silence footsteps.
 
-F held to grab enemy, furniture, door, anything that can be moved; maybe where on item you point is where you grab, allows grabbing low to shift tall furniture or grabbing high to topple it
-
-F tap to use an item in the world such as a door, a lever, a trap, pickup an item (should environment pieces be takeable? To throw as distractions or damage?)
-
-Enter to player chat but also talk with or at least initiate menu chat with NPCs. Can make more noise by putting ! At end, so it functions as making noise (like in IA) as well. In the long term, speech-to-text, GPT-3 NPC cultist dialog, text-to-speech.
+Because each object communicates its properties visually—the squeal of rusted hinges, the swing-weight of a candelabrum, the sparking pop of wet coal—discovering and improvising become the central puzzle. Resources are limited but reusable; the trick is deciding when a lamp oil would serve you better for lighting or a fulminating throwable. The game encourages you to watch the world answer your experiments, not simply look for the right key for the next lock.
 
 
 ### 3.2.5. COMBAT
@@ -223,8 +220,6 @@ Drop and draw mechanic where can't use stuff if offhand is full; can't stow larg
 Slow down characters when attacking so it's not so floaty, but not annoyingly locked-in like Souls
 
 Pretty tight shotgun spreads except the sawed-off, just trail off damage quickly
-
-Realistic ballistics are good, but only nod might be blood, gore, impact - be a little loose with these
 
 Ways to deal with unlikelihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? 
 
