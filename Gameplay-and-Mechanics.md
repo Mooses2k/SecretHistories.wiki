@@ -580,50 +580,6 @@ Player can succeed while their character fails - mainly by the learning meta
 Is there a way we can increase the mastery loop for this skill?
 
 
-"As for ecology, a megadungeon should have a certain amount of
-verisimilitude and internal consistency, but it is an underworld: a place where the normal laws of reality may not apply, and may be bent,
-warped, or broken. Not merely an underground site or a lair, not sane,
-the underworld gnaws on the physical world like some chaotic cancer.
-It is inimical to men; the dungeon, itself, opposes and obstructs the
-adventurers brave enough to explore it. For example, consider the
-OD&D approach to doors and to vision in the underworld:
-Generally, doors will not open by turning the handle or by a push.
-Doors must be forced open by strength...Most doors will automatically
-close, despite the difficulty in opening them. Doors will automatically
-open for monsters, unless they are held shut against them by
-characters. Doors can be wedged open by means of spikes, but there
-is a one-third chance (die 5-6) that the spike will slip and the door will
-shut...In the underworld some light source or an infravision spell must
-be used. Torches, lanterns, and magic swords will illuminate the way,
-but they also allow monsters to "see" the users so that monsters will
-never be surprised unless coming through a door. Also, torches can be
-blown out by a strong gust of wind. Monsters are assumed to have
-permanent infravision as long as they are not serving some character."<br>
---http://www.philotomy.net/musing/mythic_underworld/
-
-TLDR: It's a way of seeing megadungeons as mythical places, that is, highly symbolic spaces that are unexplained (and unexplainable) where things are wholly different than the overworld both in scope and how reality unfolds. The more you delve into them, the more the mystery and mythical aspect thickens.
-Ever read folktales about someone visiting Faerie? It's basically like that. The dungeon is huge, doesn't entirely follow mundane rules, and seems to be alive, aware, and hostile. It makes doors stick when adventurers try to open them, but open automatically for monsters. It gives all its inhabitants infravision, which they lose if they are recruited by the players. It keeps traps functioning in areas that were supposedly sealed off for centuries."<br>
---https://www.reddit.com/user/Hispalensis/
-
-https://en.wikipedia.org/wiki/Katabasis#Trip_into_the_underworld
-https://en.wikipedia.org/wiki/Underworld
-
-"Dungeons had one-way doors and gently sloping corridors that lured prey deeper and closer to their deaths. Did the architects of these dungeons aim to foil explorers, or do the walls themselves bend to snare them? Was the door you went through earlier one-way or just gone now.
-
-Other special dungeons, known as ‘living dungeons,’ rise spontaneously from beneath the underworld, moving upward steadily toward the surface as they spiral across the map. Living dungeons don’t follow any logic; they’re bizarre expressions of malignant magic.
-
-The game charges heroic adventurers with the goal of slaying living dungeons. “Some living dungeons can be slain by eliminating all their monsters. Others have actual crystalline hearts, and can be slain by specific magic rituals whose components and clues can be found among their corridors and chests.”
-
-The concept even explains why a living dungeon might offer adventurers clues to its secrets. “More than one party of adventurers has observed that most living dungeons have some form of a death wish.”
-
-Adam Dray gives the best sense of the concept’s flavor. “Like any good monster, the living dungeon wants to kill. It’s a mass murderer, gaining more and more power as it takes life. Like a clever virus, it knows that it can’t just instantly kill anything that enters it. It seduces and teases. It lures people into its depths with the promise of treasure.”
-
-For me, I think the mythic underworld resonates when it feels less alive and more haunted or cursed. Not cycle of life, but living dead. Stones that echo with so much hate and hunger and chaos that they mock life."<br>
---[DMDavid](https://dmdavid.com/tag/the-dungeon-comes-alive-in-the-mythic-underworld/)
-
-
-"The blinding blackness of the underworld held back only by the sputtering light of your candles, lanterns and torches -- dim points in a vast ocean of darkness. Dank stone walls close in the and the weight of earth and stone above grinds down on a maze of corridors, galleries, vaults, tombs, caverns and ancient fortresses.  You trespass in the domains of long extinct subterranean peoples - the histories of their underworld unclear or unknown, their wealth abandoned and unclaimed. The darkness is full of death, yet it draws fools and fortune hunters with whispered intimations of gold for the plundering, only to devour them -- the dead's monuments melted candle stubs and mummified corpses clad in rusted mail laying forgotten in dusty endless halls."
-
 "Slow building tension and risk is one of the goals of the Risk Economy, a way to encourage exploration by offering the chance and creating a need to find the best routes through a location, unpuzzle secret entrances into new areas or discover safe havens within the dungeon. Yet, time and space alone won’t make a compelling Dungeon Crawl. Wandering endless halls can still feel like a time filling chore rather then slowly building tension and a constant concern that the characters have delved too deep. For the Dungeon Crawl to work there needs to be palpable slowly increasing risk. Random encounters provide one essential form of risk, but by design they aren’t predictable and calculable to the players - they may create dread or a sense of danger, but it’s one that only incidentally increases over time as the dangers of the dungeon become better understood at the price of depleting party numbers, spells, equipment and hit points.
 Light, food and equipment are another, far more regular, character resource subsystem.. "
 
