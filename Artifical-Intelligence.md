@@ -186,6 +186,8 @@ Have AI patrol around large rooms and to objects not just random tile nearby.
 
 AI should make sure it can get back from where it plans to go (Rain World pathfinding does this)
 
+Maybe have them go to room locations more, saying, "let's check out the library, or I'm getting tired/hungry" to give the player a clue about where they're heading to increase predicitbility of behavior
+
 
 #### AI BEHAVIORS - FOR HORROR
 (many of these tricks should be used only once per run to avoid over-familiarity)
@@ -222,10 +224,3 @@ OSR-style reaction rolls - not every cultist attacks on sight
 We've made a custom behavior tree AI system.
 
 Navmesh generation at runtime is procedural and custom-made.
-
-
-### 6.4. MACHINE LEARNING AND FANCY STUFF
-
-Would be neat to integrate GPT-3 into character chat.
-Would be neat to use some machine learning for level design.
-Would be neat to use machine learning for some opponent AI.
