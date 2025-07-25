@@ -139,13 +139,3 @@ Videos
 * Bird Box
 * It Follows
 * YellowBrickRoad
-
-## 2.8. SOME ADVENTURE IDEAS USING THIS SYSTEM
-
-* The main one discussed above, involving the the comet
-* Deep Carbon Observatory as a modern-day SCP field containment specialist/MTF game with few other changes (the dwarf is a stout guy with a sniper rifle)
-* Fever Swamp in the matchlock era
-* Death Frost Doom as-is or as a college-kid cabin-in-the-woods schlock horror
-* Neverwinter Nights style Dungeon Master-run topdown thing with some chatbot NPCs
-* 3D first-person Noita meets Magic Carpet & Dome Keeper (& maybe Dungeon Keeper)
-* Coop, realtime, first-person Cataclysm: Dark Days Ahead with some server-wide downtime system for crafting etc
