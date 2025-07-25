@@ -20,36 +20,51 @@ Co-op or singleplayer 3D FPS stealth/combat roguelite immersive sim
 
 ### 2.3. TARGET AUDIENCE
 
-Roguelike gamers, topdown shooter gamers, stealth gamers, Souls gamers, masochistic folks who like their games hard as shit, generally.
+The primary audience includes:
+* Roguelike and roguelite enthusiasts
+* Stealth game aficionados
+* Souls-like challenge seekers
+* Players who appreciate hard, skill-based gameplay
+* Fans of atmospheric horror and cosmic horror themes
+* OSR D&D enthusiasts interested in digital dungeon crawling
 
 
 ### 2.4. CORE GAMEPLAY LOOP
 
-FPS, enter the procedurally generated underworld and explore, discover secrets. Sneak past foes, fight brutally and realistically when necessary. Fighting uses realistic melee tactics and skills. Long-guns of the 1890s such as the Martini-Henry rifle and double-barreled shotguns will be common. Offhand items can be melee weapons, guns, throwable potions, dynamite, lanterns, and more. Guns optionally use a Receiver-style fiddliness and weightiness. All weapons suitably deadly with one- and two-shots common. Overall, rewards skill and leans towards showing that the player is not Rambo versus the unknown horrors.
+Players enter procedurally-generated underworld environments with limited resources and must explore, discover secrets, and survive encounters through tactical decision-making. Movement is deliberately measured to emphasize tension and stealth, with combat options that feel weighty and consequential.
 
-Things that lurk can hear noise the player makes, and see spill-over from the player's light-source. They will flank or lay in ambush and run to gather reinforcements. Different factions will move through the level with their own objectives and reactions to other factions.
+The game's lethality encourages careful planning and environmental awareness. Players can choose to sneak past enemies, engage in brutal melee combat with realistic timing mechanics, or employ period-appropriate firearms ranging from Martini-Henry rifles to double-barreled shotguns. Weapon handling can be configured for either accessible or simulationist (Receiver-style) complexity.
 
-Foci are combat, exploration, story, and conversation. The game will allow interesting tactics, character development/item-use strategy, exploration strategy. We want to emphasize development of player skill rather than character skill, e.g. numbers going up.
+Light sources become crucial resources that both enable exploration and reveal the player to lurking threats. Sound and light discipline are essential, as enemies actively respond to player actions with intelligent behaviors including flanking, ambushing, and calling for reinforcements.
+
+The core pillars of gameplay include:
+* Exploration: Systematic mapping and discovery of environmental storytelling elements
+* Stealth: Environmental manipulation and light management to avoid confrontation
+* Combat: Skill-based melee and firearms engagement with lasting consequences
+* Resource Management: Careful conservation of limited ammunition, light sources, and consumables
+* Tactical Problem-Solving: Environmental manipulation and improvised solutions using physics-based interactions
 
 
 ### 2.6. THEMES
 
 Game is 100% free culture - GPLv3 license
 
-* The darkness is alive and it hates you
-* The past is not dead, it's not even past
-* We weren't the first, but we may be the last
-* There are other histories where events occur differently; history is malleable in both directions
-* Grit, cunning, & understanding connections and secrets win the day
-* Science is in its infancy, dark corners of the earth are yet unexplored
-* There is no eternal victory, only eternal vigilance; this is a holding action against the abyss
-* Concepts are real things with real power
-* Cognitohazards and basilisk attacks - Burn Before Reading is sometimes the best policy
-* Crab mentality and short-sightedness is a common and persistent threat
-* Teach heuristics and biases
-* Colonialism/independence/racism/sexism; don't idealize nor whitewash the past, it was nasty and we’ve come a long ways
-* Danger of active SETI
-* Danger of super-intelligence - being out-thought and out-planned by an entity dramatically more capable than you
+Core thematic elements:
+
+The darkness as an active, malevolent force
+* History's weight and persistence
+* Humanity's precarious position against cosmic indifference
+* Cunning and resourcefulness as survival tools
+* The dangers of knowledge and exploration
+* Colonial era social structures and their consequences
+* Risks inherent in active investigation of unknown phenomena
+
+Narrative themes:
+* Reality's malleability across multiple histories
+* Cognitohazardous concepts with tangible power
+* Collective short-sightedness as persistent threat
+* Educational elements addressing cognitive biases
+
 
 ### 2.7. INSPIRATIONS
 
