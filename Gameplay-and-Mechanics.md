@@ -1,615 +1,122 @@
-### 3. GAMEPLAY AND MECHANICS
+# 3. GAMEPLAY AND MECHANICS
 
-_Apologies for the note-taking, stream-of-consciousness, messy style of this_
+## 3.1. Core Design Philosophy
 
-### 3.1. GAMEPLAY
+### 3.1.1. The Heart of the Game
 
-### 3.1.1. GAMEPLAY PROGRESSION
+At its core, Secret Histories is about the tension between curiosity and survival. Every corridor you explore, every door you open, every decision you make carries weight—not because the game tells you it does, but because the systems themselves create consequences. This isn't a game about being a hero. It's a game about being human in a place that has forgotten what humanity means.
 
-Starting with tutorial, adding complexity as the game progresses. Teach basic movement and interaction first, then melee, then basic offhand item use, then firearms, more complicated offhand use. 
+The darkness isn't just absence of light—it's a character. It watches, it waits, and it learns. When you light a torch, you're not just pushing back shadows; you're announcing your presence to things that have been waiting in silence for longer than your civilization has existed. Every flame you carry is a countdown timer, every step forward a gamble with forces you barely understand.
 
-Feats add options too. Feats are gained when finding a safe room or perhaps when finding specific, rare objects?
+### 3.1.2. Player Agency and Emergent Narrative
 
-Ammo should be kept minimal to keep survival horror feel. Player should never be OP.
+We don't tell you a story. You discover it, piece by piece, through the evidence left behind. A bloodstain on the wall isn't just decoration—it's a clue. The way a chair is overturned, the echoes of chatter down the hallway, the twinkling of light in a room beyond—these are the game's language, and learning to read it is your primary skill.
 
-CARRYOVER OF STUFF AFTER PLAYER DEATH
-* main carryover is world knowledge and player skill
-* should be cosmetic or change the game in an interesting way but not be 'unlock to win'
-* Binding of Issac okay, FTL okay, Rogue Legacy and Dead Cells not okay in this respect
+Your character doesn't level up through killing. They level up through understanding. Every new room mapped, every secret found, every impossible situation survived adds to your knowledge, and knowledge is the only thing that truly carries over when you die. The next character inherits not your gear, but you the player's wisdom.
 
+### 3.1.3. The OSR Philosophy in Practice
 
-### 3.1.2. MISSION/CHALLENGE STRUCTURE
+This is Old School Renaissance design philosophy brought to life in a modern engine. We don't give you skills to roll—we give you problems to solve. There are no "Investigate" or "Perception" checks. There's just you, your tools, and your ability to think creatively under pressure.
 
-The game takes place in five Acts, with gradually increasing skill being required. Firstly, basic skills are learned and the requirements to complete the first Act are fairly straightforward. Act II unlocks most of the rest of the game. Act III and IV build are similar to Act II except each adds additional challenges. Act V is a timed challenge section with a boss arena.
+The dungeon doesn't care about your character sheet. It cares about whether you remembered to bring chalk to mark your path, whether you thought to listen at doors, whether you have the courage (read: foolhardiness) to walk into darkness with only a flickering candle between you and whatever's waiting in the shadows.
 
-Game design first - If it's not fun, then it's only for the story.
+## 3.2. Core Design Goals
 
-What are the elements of fun?
-* It's like a CDDA or IA or Delver
-playing with doors, strategy for controlling the space
-* progressing through levels by lighting your way
-*:exploring the realistically generated rooms and the stories they tell
-* reaction rolls and NPC communication with voice recognition and GPT-3 lol
-* great stealth and tactical combat
-* really fucking scary at times
+### 3.2.1. Meaningful Decisions
 
-What keeps the back half of my game still good?
-* New areas in later Acts
-* New opponents
-* New dyamnics such as challenge modes (no magic, etc)
-* Unfolding story
+Every choice matters, but not in the way you expect. Choosing to bring a lantern instead of a torch isn't just about light—it's about the sound of glass breaking when you drop it, the way oil spreads across stone. Or the fact that they're not really disposable when you want to throw it ahead of you to light up a room in advance, so you can keep your hands free for weapons. These aren't arbitrary limitations. They're the physics of a world that operates by rules older than any rulebook.
 
+### 3.2.2. High Skill Ceiling
 
+We want speedruns. We want no-damage runs. We want players who know the systems so well they can navigate it blindfolded, who've learned every behavior, every strategy, every way the game tries to trick you. The game should be learnable, masterable, but never completely solved, in good part because of the roguelike level randomization.
 
-### 3.1.3. PUZZLE STRUCTURE
+### 3.2.3. Systems Over Scripts
 
-Survival horror puzzles = OSR challenges (therefor no illogical bullshit)
-* avoid having one solution
-* make systems that allow emergent solutions to be found; physics, consumables, faction interactions, etc
+Nothing in this game happens because we strictly scripted it to happen that way. It happens because the basic and sensible systems interact in interesting and believable ways that you can eventually learn to predict. When you throw a torch into a room and it lands in a puddle of oil, setting off a chain reaction that causes a cultist to flee screaming, bring back reinforcements, but thereby clear other parts of the dungeon—that's not a scripted sequence. That's just physics and causality.
 
-Some puzzles should apparently require disquieting or painful solutions, digging the player's moral grave
-* torture
-* perhaps in the end, the PC is almost unrecognizable as a moral and normal human given what they're done; they've become a monster of sorts, and it was for a greater good that only they know about
+### 3.2.4. Multiple Pillars of Play
 
-with puzzles, you're not really outsmarting the forces of evil, you're not figuring these things out against their will. You're playing into their hands, they know you're here and what you're doing, and enjoying watching you try.
+You can sneak past the thing in the dark. You can run from it. You can trap it. You can talk to it, if you're brave enough. You can wear it's dead companion's clothing if you think that might help. You can find another way around. The game doesn't tell you which approach is right—it just gives you the tools and lets you figure it out. Sometimes the best solution is the one you invent on the spot, using a candle, a rope, and a dead rat in ways the designers never imagined (dead rats are designed to be garbage, so any use at all count).
 
-For OSR style, to play on fear of helplessness, heavily restrict/make rare:
-* flight
-* darkvision
-* tele
-* clairvoyance
-* no free light sources, torches go out underwater
-* no waterbreathing
+## 3.3. Progression and Structure
 
-Must allow dead-ending self by not having grapple, rope, pitons, climbing claws, crampons, etc - be prepared
+### 3.3.1. The Five-Act Structure
 
-"No quest logs, no maps and cryptic background, you unravel the story based on your observation of the environment and items description."
-There is a 'figuring out how to play the game' element to this like Inscryption or Cultist Simulator or DS
-Game does NOT hold your hand. Deadly, confusing, diagetic, unpredictable.
-
-Provide diverse tools and player should have to make-do with less than the best.
-Most generally useful tools should be the rarest. Give a lot of seemingly situationally useful stuff.
-
-https://goblinpunch.blogspot.com/2023/01/puzzle-dos-and-donts-some-examples.html
-
-Thing is, this is a D&D-style adventure exploration game first, horror second. I want to avoid bullshit horror. Scripted jump-scares for the sake of boo! This game is about systems and I don't want the game to cheat in order to scare the player. Frightening moments will simply arise from the rules and setting of the game. I'm willing to have the game cheat in the player's favor to avoid perceived unfairness, but I don't want to cheat against the player. It's more fun if it all builds naturally and mostly in a way that can be mastered by a player.
-
-Finding ladders and other ways to unlock paths back would interesting but difficult to design...
-Creating efficient pathways could be a fun part of the game with shortcuts opening up, often DCSS style go down to go up.
-
-Have no fast travel, like DS1, creates feeling of isolation.
-
-Have the 'toy box' style of puzzles like in escape rooms, very physical.
-
-puzzles - don't use as locks typically unless testing for something like cleverness
-
-for locks
-* keys required
-* magic
-* padlocks can be broken by gun, hammer, maul
-* many doors can be kicked or burned down or blown open
+The game unfolds across five acts, each a complete experience that builds on the last:
 
-IDENTIFICATION OF UNKNOWN ITEMS
-have the identification minigame of roguelikes: unknown items, potions, strange artifacts
+**Act I: Shard**
+You wake up in a place you don't recognize, with tools you barely understand, facing problems that seem impossible. This is a tutorial—but also a test. Can you figure out how to open a door when the handle is on the other side? Can you light a torch when your hands are shaking? Can you walk down a corridor when every instinct tells you to run?
 
-[TRAPS](https://github.com/Mooses2k/SecretHistories/issues/33)
+**Act II: Deep Strata**
+Here the real game begins. Most mechanics unlock, most of the world becomes available. But now you understand the stakes. You've seen what happens when you make noise. You've learned that sometimes the best treasure is the knowledge of how to get out alive.
 
-Spying opportunities:
-* listen at doors
-* sneak and follow enemies, listen to them
-* mirror under door or around corner?
-* notes and journals left around
-* interrogation
-* galleries and overlooks
-* crawlspaces, catwalks, and bridges
-* asking other factions
-* spells and items
-* portcullises
-* large, echoy rooms
-* one-way mirrors
-* speaking tubes
-
-SECRETS
-* Secret rooms - empty spaces on map, symmetrical rooms with one in slight asymmetry.
-* 'Don't put a required thing behind a puzzle', maybe have voice of char say "there must be an exit from here".
-* "secret doors shouldn’t prevent access to entire regions of a dungeon or conceal the likely goals of explorers. Rather secret doors exist largely as a bonus or shortcut for canny adventurers providing unexpected rewards (a secret treasury), or ways to avoid risks and dangers, including entrances and exits to deeper levels or more distant regions in the dungeon (secret shortcuts)."
-
-
-### 3.1.4. OBJECTIVES
-
-Build character strength, learn player skills (git gud), defeat or temporarily inhibit rise of ancient evil. No pressure.
+**Act III: The Black Pyramid**
+Each act adds complexity without adding complexity. The same systems, but deeper. The same enemies, but smarter. Can you accomplish mostly the same quest, but without most of the crutches Act II has allowed you to lean on? While Act II allowed moments where you felt overpowered, Act III is there to humble you. You're alone in the dark.
 
-
-### 3.1.6.  SKILLS FOR PLAYER TO DEVELOP
+**Act IV: Let Sleeping Gods Die**
+Unlocks the entirety of the world, and uses your knowledge of the dungeon branches and various interactions to plot an expedition in multiple parts to accomplish a goal that seems like a fever dream, and eventually arrive at your objective, having carried with you a heavy burden, then released. Solve the puzzle and run away in the time and you will live to see...
 
-Player skills
-* Melee distancing and timing
-* Parry timing
-* Enemy movesets and behavior
-* Gun use and reloading
-* Inventory handling
-* Planning tactics before entering a room
-* Having contingencies other than purely running away
-* Use of cover and popping out of cover in different place than where entered
-* Navigation and mapping, including having player draw a map as they go if they like
-* etc
+**Act V: The Night of the Comet**
+A new yet familiar location, above-ground for once. Time becomes your enemy. Understand what's really going on and make your choice.
 
-Classic OSR D&D lessons:
-* don’t split the party
-* bring help
-* keep a map
-* carry chalk
-* scout ahead, Dmagic always
-* carry a 10’ pole “don’t stick your hands anywhere you wouldn’t stick your dick” (all your 10ft poles should have hooks on the end or it's obviously your first time playing --Arnold K)
-* watch out for mimics
-* throw or push things/summons ahead of you to trigger traps (The Log/Summoned Rogue)
-* look up
-* don’t forget the loot
-* rooms can be interconnected
-* secure the area before messing with stuff
-* investigate, explore
-* take care negotiating with dubious NPCs
-* puzzle-solve
-* Locked doors always take time to force open unless by explosives
-    stuck doors, if you're not strong enough, eliminates surprise cuz it takes time, otherwise forces open
-* listening at doors, when touching door, sound on other side is heard louder
-* enemies won’t break down locked or spiked/stuck doors unless chasing player
-* if you know hostiles are coming around corner, consider snuffing out lights to get the drop on them
-* creatures keep track of whether they know a trap exists; traps can be used against creatures unaware
-* during chase, chance that dropping treasure or food as appropriate cause them to pause to pick it up; also dropping obstacles is a thing, like caltrops
-* award XP by spotting, exploration, treasure, instead of killing promotes different playstyle
-* spying opportunities – long distances, portcullises and bars, one-way mirror, speaking tubes,
-* Never take a risk.
-* Never attack when there is any chance of failure.
-* Always separate the enemy.
-* Always wait, if there is time.
-* Use summons to separate them.
-* Use terrain to separate them.
-* Use organic elements of the environment - tactically valuable areas like chokepoints, bridges, overwatch positions, fortifications and arrowslits
-* No direct contact in the first area, use secondary elements to slow and kill opposition.
-* Be behind the enemy rather than in front of them.
-* Set up a battle. Send in a significant force of expendables and watch them fight to see what they do.
-* Don’t raid a tomb until it’s the last thing you’re ready to do on the level, then run to exit
-* Burning the place should be a powerful strategy but creates dangerous smoke and destroys loot and teaches future levels to lock away flammables and keep water handy and they're more defensive
-* Drinking dungeon sludge (potions, fountains) is risky but potentially rewarding
-* Not everything encountered in the dungeon in inherently hostile - information and other help can be gained from some
-* don't run/flee into the black (fog of war)
+### 3.3.2. Knowledge as Progression
 
+You don't get stronger. You get smarter. The first time you die to a trap, you learn where traps are likely to be. The second time, you learn how to spot them. The third time, you learn how to use them against your enemies.
 
-### 3.2. MECHANICS
+This is the real progression system. Not numbers going up, but understanding deepening. The dungeon changes between each run, sure, but the system doesn't. You learn its rhythms, its patterns, its secrets. You learn that the scariest sound isn't a scream—it's silence, because silence means something is hunting, and hunting means it knows you're there and it's smart enough to be quiet.
 
-### 3.2.1. PHYSICS
+## 3.4. The World as Character
 
-Realism generally except where it’s fun to break it.
-High impacts by weapons on ragdolls is fun and okay.
-To avoid the “action hero sloughing off bullets like pebbles” trope, we introduce luck as a factor. When your luck runs out, the next lethal attack will kill.
+### 3.4.1. Environmental Storytelling
 
-Magic and the nature of reality – spoiled section hidden for all but collaborators.
+The dungeon tells its own story, if you know how to listen. The way the stones are worn smooth in certain places, the pattern of the scratches on the walls, the arrangement of the bones—they're all chapters in a book written in a language of fear and time.
 
-Gunsmoke obscuring vision slightly like in SBTF.
+A room isn't just a room. It's a place where something happened. The blood on the floor isn't just decoration—it's evidence. The broken furniture isn't just clutter—it's the aftermath of a struggle you can piece together if you're observant enough. Every corridor has a history, every door a secret.
 
-Smoke from torches a hazard, thanks Lindybeige.
+### 3.4.2. The Pathetic and the Sublime
 
-Would be nice: simulation like Noita of fire spreading, mainly; water too
+This is a world of beautiful decay, where grandeur and horror exist side by side. The architecture speaks of civilizations that rose and fell before your people learned to write. The statues are cracked, the murals faded, but you can still see the skill that went into them—the artistry of a people who understood that beauty and terror are often the same thing. The storied history is layered like geological strata.
 
+You walk through halls where priests once ruled, now home to things that have forgotten what they were. You stand in chambers where prayers were offered, now echoing with sounds that have no name. This isn't just a dungeon—it's a graveyard of dreams, a museum of nightmares, a testament to the fact that even the greatest civilizations eventually become just another layer of stone for something else to build on.
 
-### 3.2.2. MOVEMENT IN THE GAME
+## 3.5. Combat and Survival
 
-Relatively slow for tension and stealth, maybe speeding up automatically in combat. Sprint possible.
-Jump and mantling.
-Crouch for cover and stealth.
-Think Thief: The Dark Project or Dishonored when adding some 'magic' abilities
+### 3.5.1. The Fail State Philosophy
 
+Combat isn't the point. It's what happens when everything else has failed. When your stealth has been broken, when your planning has gone wrong, when the thing in the dark has found you despite your best efforts. This is when you find out what you're really made of.
 
-### 3.2.3. OBJECTS
+But even here, the game doesn't give you the tools to win. It gives you the tools to survive. A gun isn't a solution—it's a last resort. A sword isn't a weapon—it's a promise that you won't go down without a fight. Every bullet you fire is a reminder that you're running out of options, every swing of a blade a prayer that this time, you'll be lucky enough to live.
 
-See https://github.com/Mooses2k/SecretHistories/wiki/Interface
+### 3.5.2. Luck and Wounds
 
+Instead of health points, you have luck. Every attack that would kill you becomes a graze instead, until your luck runs out. Then the next one is real. This isn't plot armor—it's the universe's way of telling you that you're pushing your limits, that you're walking the edge between survival and becoming just another set of bones for the next explorer to find.
 
-### 3.2.4. NON-COMBAT ACTIONS IN THE WORLD
-Non-combat interactions let players treat the environment as both obstacle and ally. Every fixture—doors, furniture, torches, braziers, loose bricks, living cultists, or mold-caked chandeliers—obeys consistent physical rules: it can be lifted, shifted, wedged, toppled, soaked, burned, hammered or leaned-on. With this tool-box the game replaces abstract “lock/unlock” states with real weight, leverage and consequence; one plan might stack candle-laden pews into an instant barricade, while another jams a cadaver rib through two handles to hold a door long enough to drown a torch and silence footsteps.
+Injuries, however, stack. Your movement speed, your accuracy, even your sight, can be affected by damage and mistakes. The time to remedy them is rarely found.
 
-Because each object communicates its properties visually—the squeal of rusted hinges, the swing-weight of a candelabrum, the sparking pop of wet coal—discovering and improvising become the central puzzle. Resources are limited but reusable; the trick is deciding when a lamp oil would serve you better for lighting or a fulminating throwable. The game encourages you to watch the world answer your experiments, not simply look for the right key for the next lock.
+## 3.6. Stealth and Light
 
+### 3.6.1. The Resource of Light
 
-### 3.2.5. COMBAT
+Light isn't just illumination—it's currency. Every torch you burn, every candle you light, every lantern you carry is a choice. Do you use it now to see what's ahead, or save it for when you really need it? Do you throw it into a room to see what's inside, or keep it close to see what's behind you?
 
-COMBAT MECHANICS
+The darkness isn't passive. It watches your light, learns from it, adapts to it. It knows that when your torch goes out, you're vulnerable. It knows that when your lantern runs dry, you're blind. It knows that when you're in the dark, you're not the hunter anymore—you're the prey. The darkness sees you-and it hates you.
 
-Plenty of unknown friendly/hostile status so it doesn't reward pure run and gun sometimes
+### 3.6.2. The Sound of Fear
 
-Drop and draw mechanic where can't use stuff if offhand is full; can't stow large/long items
+Every sound you make is a risk. The clink of metal on stone, the rustle of fabric, the scrape of your boots on the floor—they all travel further than you think, and they all tell the things in the dark exactly where you are. But silence is worse, because silence means you're not moving, and not moving means you're not getting closer to whatever you're looking for, or further from whatever's looking for you.
 
-Slow down characters when attacking so it's not so floaty, but not annoyingly locked-in like Souls
+## 3.7. The Philosophy of Failure
 
-Pretty tight shotgun spreads except the sawed-off, just trail off damage quickly
+### 3.7.1. Losing as Learning
 
-Ways to deal with unlikelihood of one-man army? Devil's own luck such that it's mostly grazes until your luck runs out (luck instead of health, but grazes still cause bleeding, wounding maybe? 
+Death isn't failure—it's education. Every time you die, you learn something new about the dungeon. Every mistake is a lesson, every misstep a teacher. The game doesn't punish you for failing; it rewards you for learning.
 
-Gunshots are grazing as long as have luck. 
+The next character you play isn't starting from scratch. They're starting from where the last one left off—not in terms of gear or abilities, but in terms of knowledge. They know what to look for. They know what the sounds mean. What works, what doesn't. They know that sometimes the best thing to do is run, and sometimes the best thing to do is hide, and sometimes the best thing (or the only thing) to do is walk forward into the darkness with nothing but your courage and whatever you've managed to carry this far.
 
-Luck = plot armor?
+## 3.8. The Endless Game
 
-Player outclasses almost all opponents, but enemy numbers and their sneakiness can overwhelm. Opponents in multitudes, with traps, and ranged, and magic are especially bad.
+### 3.8.1. Replayability Through Mastery
 
-How will armor work? Stops or reduces grazes while present? Stops one or more lethal then breaks? In general, Player can't be crit except in extraordinary circumstances?
+Every time you play, you see something new. Not because the game has changed, but because you've changed. You notice details you missed before. You understand implications you didn't grasp the first time. You find solutions that seem obvious now but were impossible before.
 
-How to deal with falls? Auto-turn and hang onto edge or reel back, probably. Maybe trap fails to spring? Uses a luck.
-
-Meaty hits, high feeling of physicality; fairly lethal combat, yet not too annoying traps
-
-Intelligent enemies
-* survival instinct
-* some don't chase, some flank or wait in ambush around corners
-* attack somewhat unpredictably
-* runs at you when reloading
-* break morale
-
-For melee, stamina affects damage and distance matters: hit location will have different effects such as clashing swords, grazing (bleeding), disarm, dis-arm, or lethal
-
-Slashing doesn't work against armor, armored foes are largely immune to cutting
-
-For undead, big guns may not terminate them, but they'll knock em down
-
-Ghosts...? must find special method or run away or find way to put them to rest somehow?
-
-Mindless enemy should be able to walk onto point of spear (for a bit less damage)? :)
-
-Interesting off-hand and tricky combat stuff should be possible like throwing sand in the eyes
-
-Any invisible enemies will either have ambient sound like ghost or cackling little jenkins or a visible effect such as bloody hand or footprints on the ground or both. Invisible enemies are bullshit shenanigans sometimes, so be careful with player fun here.
-
-Fewer but better enemies is a good trope ala Monstrum
-
-Should be able to kick over braziers like in IA.
-
-Can knock enemies down with grab or kick or door-slam or just a big hit then kick or melee can finish, but sometimes it'll swipe at you from the ground. Stand near their head side to minimize that.
-
-What should be the effect of wounds and ailments? Slow? Low luck max? Noise? Visible blood trail? Blurring vision, fading vision? Shaky aim? Occasionally fall over? Occasional vomiting.  
-
-Promote consumable use for interestingness
-
-Difficulty is number of enemies, alarm rate, frequency of out of depth creatures, friendly fire, loot modifier, manual hammering/levering, easy reload, etc
-
-
-### 3.2.7. AUDIO & STEALTH
-
-EXPLORATION MECHANICS / LIGHTING / STEALTH / NOISE
-
-LIGHT/VISIBILITY
-
-"Light is the primary resource.
-Never assume sight. Assume dark.
-The darkness is alive. Instead of being
-a simple black absence regard it as a
-kind of active liquid. It does not meekly
-disappear on the lighting of a candle. It
-follows the players like a stalking predator.
-The darkness is following them,
-surrounding them. It infiltrates slender
-claws behind shadowed columns, reaching
-towards the lantern, hungering to snuff it
-out. It backs away reluctantly before the
-light, it follows carefully and relentlessly,
-creeping as close as it can. It leaves chew
-marks in the corners of your sight.
-It should be almost embodied. In the
-same way that people in the Middle Ages
-often thought of god as a presence in the
-room. Not a general awareness or a set of
-laws but an actual person. Like someone
-standing silently in the corner of the
-room, watching you as you read this.
-The darkness is a character. It only wants
-one thing.
-The dark hates you."<br>
---[Veins of the Earth](https://preview.drivethrurpg.com/en/product/209509/Veins-of-the-Earth) (VotE)
-
-
-#### Randy Smith Level building and stealth gameplay
-Common Stealth Aesthetic
-* Success - Stealth makes player powerful, Someone less stealthy would get caught, Creating/exploiting security flaws
-* Failure - Stealth is unnecessary, Area isn’t well guarded, A non-stealthy solution is easier and/or more fun, Stealth doesn’t work - Get caught too often
-
-In a combat game, it’s valid to create a challenging room and assume all players will experience some degree of failure.
-To support stealth gameplay, you can’t assume players will fail.
-
-For every stealth encounter, you must:
-* Provide a means for the player to experience
-zero failure
-* Communicate those means
-* Don’t be too obvious about it
-
-Challenges (Guards, Loud Flooring, Dead Ends) vs. Advantages (Scouting Locations, Connectivity, Shadows) - what are ours?
-
-Need more scouting locations
-* Player can observe upcoming challenges
-from a position of safety
-* Safety = Stealth Friendly
-* Observe = Good sight lines, things worth
-seeing
-* Examples
-* Dark crossroads / alcoves
-* Balconies / Rafters / Hills
-(Players don’t use Stealth-Unfriendly scouting spots)
- 
-Phases of Stealth Gameplay
-* No Enemies Present
-* Undetected by Enemies
-* Being Searched For
-* Been Caught
-
----
-
-More on AI page.
-
-
-
-* "Stealth is your 'weapon' not your objective.
-* You have all the info you need to make on-the-fly plans.
-* Their AI is simple to predict, and their basic behavior never changes. What the game does to keep things dynamic is to give enemies an occasional power up to make you play around that.
-* Your tools/abilities have simple mechanics and the game tells you if they'll work.
-* You're given a quick 'reset button' in the form of an item or spell."<br>
---https://www.reddit.com/r/truegaming/comments/1gs4xr2/how_can_a_stealth_game_convince_a_player_to/
-
-
-
-
-enemies should be able to see light sources of player, hear sounds - respond like Thief
-
-Common tactic could be to throw a torch into a room or at enemy before engaging? annoying/repetitive?
-Dropping a torch reduces its potential; throwing a lightsource into the center of the room should be a resource-using but safer option; hitting someone with it as well, reduces. Longer the candle, the more breaks off if dropped.
-
-“Sidebar: Shouldn't More Light Lead to More Encounters?
-I can see the logic in that line of reasoning.
-However, I'm not approaching this from a simulationist angle.  The Underworld is a mythic place.  It is a nest of dreams and darkness, and even the smallest basement is an extension of its will.  Light is a speartip that holds the Darkness at bay.
-And this reinforces the type of tension that I want to create.  I want players to have to choose between safety now VS conservation for the future.  Will low HP force them to burn through all of their torches in a hurry?  Will low torches force them to creep around in the thickening gloom?
-If you follow the philosophy of less light = fewer encounters, then you're encouraging your players to wriggle through your dungeons with the tiniest candles.  (This seems less fun, since you'll have to describe rooms through a narrow straw.)  And at the extremes, you may force players to choose between using a tiny candle and travelling in pure darkness, which doesn't seem like a dilemma I want to encourage either."<br>
---https://goblinpunch.blogspot.com/2019/07/encounter-stew.html
-
-Dungeon "weather" can blow out torches, be foggy, dusty, hot or cold, wet,
-Occasional dungeon breeze can blow out open candle. Protected by having a lantern.
-
-Torches smoke more, burn brighter, can frighten monsters, reduce shock lost, short lifespan
-    is candlelight same shock loss reduction as torch? I guess so, in order to promote lighting 
-
-LIGHT SOURCES FOUND IN WORLD:
-* match, candle, oil lamp, candle lantern, candelabra, torch, kerosene lantern, bullseye lantern
-* Bio luminescent spores in caves and can get a lantern of them
-* fireflies
-* other VotE lamps
-* magma
-
-dark makes things more dangerous with traps etc but better stealth?
-
-make noise/talk button (to also avoid having to walk up to people and press F) (alternatively, maybe mouse pointed at person and hit use?)
-
-stepping on rubble and bones makes noise; disturbing creatures with sounds like flock of ravens, etc like Hunt
-
-
-### 3.2.8. LOSING & ADVANCEMENT
-
-Losing is fun. You knew that, right?
-
-Experience is mostly gathered by discovering new items and enemies and descending the dungeon. You get little experience for killing enemies...or maybe only in special circumstances like bosses?
-
-FEATS selection on saferoom/down-stairs/etc
-
-Branch rewards:
-* Darkvision artifact
-* VotE lightsource
-* Superior gun like dampened spike thrower
-* Spells and potions
-* Magic weapon
-* Garbage, subverting expectations
-* Person to save and talk to
-* Pertinent, high-level, clarifying lore
-
-general other forms of advancement?
-* player skill
-* knowledge of story and objectives - progress deeper into what's really going on
-* gear including artifacts
-
-What causes a PC to level up is the fundamental driver of gameplay across the board, and thus shapes the entire game:
-* treasure brought out
-* exploration/discovery
-* kills
-* story developments
-
-
-
-### 3.3. GAME OPTIONS
-
-DIFFICULTY MODES as a series of toggles:
-* no permadeath
-* save anywhere
-* advanced, Receiver-style firearms/reloading
-* reduced horror elements
-* reduced claustrophobia
-* no spiders
-* no snakes
-* bright darkness
-* more handholding with journal
-
-
-### 3.4. REPLAYING
-
-Replayability comes from:
-* different character builds
-* different outcomes in story based on success or failure of missions
-* almost all levels are randomly generated
-* each Act adds additional challenge requirements
-
-
-### 3.5. CHEATS AND EASTER EGGS
-
-Collaborators only.
-
-### 3.6 UNSORTED
-
-#### STOPPING GRINDING/SQUIRRELING/CACHEING/STASHING/UNFUN STRATEGIC OPTIMA/TEDIOUS OPTIMAL PLAY
-The game combats unfun hoarding and caching strategies through lightweight anti-grinding measures: items left outside safe rooms may vanish, enemies can snatch stowed gear when you're away, and accumulating treasure beyond what's immediately useful offers diminishing returns—encouraging players to carry only what they need and embrace the risk of lighter expeditions rather than tedious, optimal stashing.
-
-
-#### SOME DESIGN GOALS 
-OUR DESIGN GOALS
-* Fun
-* Painless interface
-* High skill ceiling - speedruns and no-damage runs should be possible and suitably challenging
-* Avoidance of grinding (no scumming)
-* Meaningful decisions (no no-brainers)
-* Versimilitude/believability
-* Systems not scripted sequences
-* Multiple pillars of play: sneak, flee, explore, scavenge, fight, converse, * cooperate, strategize, plan ahead expedition-style
-* avoid or limit oneshot kills and beware anything perceived as being unfair - Make enemies learnable without dying. Can run from most anything and if can't, can stagger, drop food or gold, spike doors, hide, spellbinding, there's Elbereth - or they're not as damaging
-* replayability? Different objectives as unlock secrets of world; random equipment, layouts,
-
-Avoid 'Cursed' problems:
-
-Unsolvable design problem - existence of incompatible player promises - what the player expects to get from the game - of experiences during game and objectives/driving forces
-
-Solutions:
-* barriers - make stuff impossible if don't want player to do it
-* gates - hide bad states behind challenge
-* carrots - incentivize avoiding the bad states
-* s'mores - make it fun
-
-Consider World Impact
-* can a system overtake the world?
-* can a system become extinct?
-* how does this impact my narrative?
-
-
-Be light handed setting explicit goals for the player; sense of curiosity, exploration, and wonder (and horror) is the goal
-* a goal you set yourself is way more powerful than a goal someone sets for you
-* let the player walk out, warning them that this will end the game, basically, but allow it
-* exploration and creative puzzle solving
-* better to use large, overarching goals players can complete however they want
-* focus on personal bests, scoring afterwards
-* rewards that are a surprise, low value, and intrinsicly tied to the action are the best (and intermittent)
-* make secrets good enough and rewarding, usually magic and maybe important info
-* provide high level of agency
-
-
-like the hunter and hunted with the great bear from The Long Dark - 
-Many levels will have just one creature, to make the encounter more like Monstrum. More tense (hunter levels...or rather, hunted levels)
-
-
-mix the pillars of gameplay to change up pacing
-
-Ico - Design by Subtraction:
-find the core, ruthlessly prune the rest
-* exploration and curiosity
-* stealth and fleeing from things you can't defeat
-* mastering your environment
-Knave's design of you are (and can do) what you have, no skills etc is
-* no crafting, minimal inventory, side missions (other than discovering what's really going on)
-
-Combat should still be considered somewhat of a fail state, ala Thief and OSR
-"combat is a fail state" or accurately, “combat is the near inevitable and dangerous result of player risk taking, lack of perfect knowledge, excessive caution or incaution.” 
- 
-Character skills and mechanics must remain secondary to player ingenuity and problem solving
-
-
-
-Skill systems remove fun:<br>
-"to understand why they matter from a specifically old-school perspective, it's important to realize that, when a player wanted to do most anything in the game prior to this point, they usually had to negotiate with the DM for how to do it: was it possible, if so what would it entail, how long would it take (for time was a vital currency in old-school play) and finally, how would it be resolved mechanically (e.g. roll 1D6, 2D6, 1D20; Gygax favoured percentile).  A player would a) in general have to describe what they were doing (even if often this was just a very brief description), and b) tend to leave things that were assumed to be outside their grasp to NPC specialists (“why would I know anything about alchemy?”).  Tasks were arbitrated on the fly by the DM, with those that came up often enough typically given answers that progressed to the status of house rule.  Each group could handle things in their own preferred fashion.  With skill lists, even if optional, players tend to look to these as official implementations and want to use them in that fashion, greatly reducing the scope of rulings.
-
-Skills also almost inevitably shift the playstyle to what one might call button-based gameplay.  Players no longer feel the need to describe what they’re doing, because the relevant skill check (or its kissing cousin, the attribute check) allows a shortcut.  To pick one example, every old-school ruleset back to OD&D had a basic X-in-1D6 roll search method for secret doors, but this existed side by side with a narrative approach to actually finding the door that could entirely obviate the need for a roll; see p. 13 of The Underworld & Wilderness Adventures and pp. 97 and 99 of the 1st edition DMG for a good example.  As time went on, the roll aspect came further to the fore, while the narrative angle retreated to the background.  B/X was happy to run with a declaration of intent followed by a roll (p. B21 and B60), as was Mentzer, largely ignoring the narrative element.  Eventually we wound up with a universal application of “I make a Search check”, with the narrative element abandoned entirely.[5]  This broad tendency is so powerful that even with there being a caveat right in the rules of “X roll shouldn’t take the place of roleplaying or logic”, you still have people just shortcutting to rolls, because people are naturally lazy.[6]  To return to the question I opened with, \"what sort of gameplay does this rule create?\"  Here we see a mechanic slowly but surely changing the face of play."<br>
--- https://osrsimulacrum.blogspot.com/2021/02/a-historical-look-at-osr-part-ii.html
-
-
-No social skills.  No Investigate, Perception, Investigation, or Trap Finding.<br>
---https://goblinpunch.blogspot.com/2023/03/gloghack-copper-glog.html
-[Personally, I'd say no INT, WIS, CHA too.]
-
-
-Embrace the high verticality in sound design too, muffled lower, stuff built on stuff built on older stuff (Dark Souls does this well).
-
-In general, sense of direction is 'downwards' and when in doubt about where to go, it's explore branches and move downwards.
-
-
-do more with invisible choices - https://www.youtube.com/watch?v=6HZuSzlN2eI
-* options ambiguous
-* unequal options
-* fine-grained choices
-* surprising outcomes (later on)
-
-
-Story should organically emerge, not be heavy-handedly plotted
-
-Optimize for shenanigans
-
-
-countdowns and escalations: sanity, AI alert levels
-
-
-Tactics and situations should favor player, game's hard enough as it is, especially with permadeath.
-
-
-"In the works of many OSR writers, though, I've noticed that ruin tends to be something which operates on every level: not just in the boringly literal form of physically ruined buildings, but also biological ruins (decaying corpses, malfunctioning ecosystems, unstable mutations, degenerate bloodlines), social ruins (fallen empires, disintegrating social orders, lost knowledge, dying traditions), moral ruins (madness, perversion, fanaticism, corruption), and so on. Their works are full of broken machines that no longer function, lost knowledge which no-one understands, degenerate clans sinking into feral barbarism, once-brilliant minds declining into madness, and scavengers living among the corpses of giants. Their preferred fauna are vermin and scavengers: frogs, snakes, rats, toads, insects, and spiders. Their preferred flora are usually mushrooms and fungi. Frequently-used motifs include rust, cannibalism, insanity, mutation, disintegration, mutilation, and biological decay. Rather than a perfectly healthy tribe of orcs practicing perfectly functional evil magic, their ruin-settings are more likely to be inhabited by clans of mad and degenerate morlocks practicing weird semi-functional cargo-cult sorcery based on badly-misunderstood fragments of ancient knowledge that they found scratched onto the dungeon walls. They don't just live in ruins: they have ruined bodies, ruined minds, ruined societies, and sometimes even ruined souls, as well.
-
-'pathetic aesthetic' - using 'pathetic' in the old sense of the word, as something capable of arousing feelings of pity or pathos in its audience. But that's only half of it. The fear and vulnerability of its protagonists - and of many of its antagonists, come to that - can and should arouse pathos, although it can also be played for comedy value. But the immense mismatch between their fragile, mortal lives and their huge and ancient surroundings also inspires feelings of awe and grandeur: the aesthetic which used to be known as 'the sublime'. A man bleeding to death in a gutter is pathetic. A man bleeding to death in a gutter in the middle of a pre-human city of mile-high spires combines pathos with sublimity.
-
-(The technical term for the deliberately incongruous combination of sublime and non-sublime elements was 'the grotesque', which is an aesthetic that the OSR also gets a lot of mileage out of. But there's a difference between an aesthetic which deliberately jumbles up high and low elements and an aesthetic which simply places them both on the same stage in order to call attention to the vast disparity between them.)"<br>
---http://udan-adan.blogspot.com/2016/09/osr-aesthetics-of-ruin.html?m=1
-
-
-Player can succeed while their character fails - mainly by the learning meta
-
-
-"Deny the urge to take inventory items away from the player without a legitimate reason."
-* on damage, drop it
-* magpie take it, can be recovered
-
-
-Is there a way we can increase the mastery loop for this skill?
-
-
-"Slow building tension and risk is one of the goals of the Risk Economy, a way to encourage exploration by offering the chance and creating a need to find the best routes through a location, unpuzzle secret entrances into new areas or discover safe havens within the dungeon. Yet, time and space alone won’t make a compelling Dungeon Crawl. Wandering endless halls can still feel like a time filling chore rather then slowly building tension and a constant concern that the characters have delved too deep. For the Dungeon Crawl to work there needs to be palpable slowly increasing risk. Random encounters provide one essential form of risk, but by design they aren’t predictable and calculable to the players - they may create dread or a sense of danger, but it’s one that only incidentally increases over time as the dangers of the dungeon become better understood at the price of depleting party numbers, spells, equipment and hit points.
-Light, food and equipment are another, far more regular, character resource subsystem.. "
-
-"the best rewards are deep in the dungeon, so overcoming attrition by finding new entrances/shortcuts, creating safe spaces to rest, or learning to neutralize menaces efficiently (even by knowing what one should run away from) become useful means of triumphing over the dungeon environment"
-
-"Resources I’ve mentioned above and might be the most easily accessible aspect of Exploration, but both orientation and secrets are other ways that encourage and add to the fun of Exploration play.
-Orienteering: Success or failure in the dangerous environment of the dungeon often depends on the players knowing where their characters are. How far from an exit or choke point for an obvious example but other details can be a key to successful adventures as well: the hunting territories of alpha predators, the domains of dungeon factions, how sub-levels connect via underground rivers, shafts or chimneys. Many of the most powerful spells are about providing or preventing access to parts of the dungeon, from hold portal and knock to earth to mud and dimension door - but these spells are largely useless if the caster doesn’t know which door to spell shut or which floor to dimension door through."
-oals
-"One popular complaint about classic Dungeon Crawls, but even more, about modern efforts to implement the Dungeon Crawl is the high lethality and arbitrary nature of puzzle obstacles. Critics reject adventures where players quickly come to fear traps and dungeon dressing that threatens or conceals instant destruction. To some extent this is a playstyle problem - a player ethics of completionism (likely borrowed from computer RPGs), or a GM problem of antagonism"
-
-"the plan may damage or destroy equipment such as ropes, poles and even weapons that are used"
-"lack of things like rope, spikes and poles is more likely to discourage further exploration then result in character death."
-"Light sources and food are different, their lack threatens character survival as well as exploration progress, making them the most meaningful Supply in the traditional Dungeon Crawl." "the depletion mechanic: lights burning out over time, and exhaustion slowly overtaking the characters requiring rest and (at least with the mechanics I prefer to run) rations." "torches may still be useful for dropping down pits to test their depths, lantern oil as a crude weapon and rations a way to distract some creatures"
-
-"as much as Rust Monsters, prying open doors, rolling down slopes of jagged scree and wedging moving walls apart make losing weapons or armor make sense, weapons, armor and magic items are generally considered permanent - players don’t expect them to be exhausted, while other items are disposable. Food, light sources (including oil bombs), scrolls, potions and a few mundane supplies like iron spikes are something that players expect to exhaust during the adventure and resupply in town. It’s useful to make a distinction between these types of supplies - semi-permanent equipment and usually the easily exhausted consumables (or supplies)."<br>
---https://alldeadgenerations.blogspot.com/search/label/Design%20Principles
-
-
-
-"Tower of the Stargazer, designed to be an introductory adventure, emphasizes the lethality aspect and can be quite punishing to those seeking to fiddle with the environment as is typical for old-school games.  Eventually LotFP's modules gained a reputation for unremitting hostility: just as the smartest thing to do in a Call of Cthulhu game is to burn without reading any book you find, the wisest thing to do in a typical early LotFP module is to dynamite the entrance and fuck off to somewhere with only liches and archdemons to worry about.  This concept of the dungeon that punishes you for having the temerity to play it became popularly known as the negadungeon, and was strongly associated with LotFP."<br>
---https://osrsimulacrum.blogspot.com/2021/12/a-historical-look-at-osr-part-v.html
-
-http://rottenpulp.blogspot.com/2013/03/negadungeon.html?m=1
-
-
-
-"Breath of the Wild went in a different direction by making every dungeon beatable with your basic load-out and balancing the areas based on how easy or hard it was to reach them.
-...
-Another problem is that because the upgrades are the only elements that change the game experience, simply shuffling or procedurally generating the environment is not changing how someone plays the game. A popular design that developers use is generating the overworld map while still making the points of interest hard-coded; see the game Darkwood as an example. The issue is that once again, changing the environment around is not impacting how someone plays the game.
-...
-This is why the better rogue-likes focus on a core gameplay loop that then grows out and changes based on what is given to the player. Both the Binding of Isaac and Dead Cells have their runs changed dramatically based on what items show up, not what environments they go through. While Spelunky sticks with a basic gameplay loop, but mixes up what the player is doing via the level generation."<br>
---https://game-wisdom.com/critical/zelda-rogue
-
-
-almost all gun loot (not necessarily ammo loot) in game should be found on characters, except in armories?
-
-
-"I prefer megadungeons to be a lot more wild and woolly, with lots of sub-levels, side levels, chutes, and elevators rather than a neat stack of levels descending infinitely into the depths."<br>
---https://grognardia.blogspot.com/2009/11/review-stonehell-dungeon.html
-
-
-definitely punish completionism most places (except REDACTED city) - do this without punishing 'exploration': completionism is insisting on greed even in the face of clearly deadly situation
-
-
-Limit Mobility:
-Limit darkvision, flight, teleportation, water breathing, spider climb. Keep the practical limitations of dungeons in place, & it allows for players to interact naturally. "use verticality instead of a wall" is great because it allows you to see down into areas you can't immediately reach. It's a non-magical version of an invisible wall.
-
+The dungeon doesn't change, but your relationship to it does. What was terrifying becomes familiar. What was impossible becomes routine. What was a death trap becomes a shortcut. This is the real progression—not getting stronger, but getting smarter, getting braver, getting better at being human in a place that has forgotten what humanity means.
