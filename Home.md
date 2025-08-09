@@ -37,7 +37,7 @@ Demo intro video:
 https://github.com/Mooses2k/SecretHistories/assets/50756427/e31a2318-ac4f-4f8f-81ed-151d74591ef7
 <br>
 <br>
-<img width="1281" height="717" alt="image" src="https://github.com/user-attachments/assets/c074b6ca-38cb-4cf6-9142-f5847cadec0f" />
+<img alt="image" src="https://github.com/user-attachments/assets/c074b6ca-38cb-4cf6-9142-f5847cadec0f" />
 ![dungeon1](https://github.com/Mooses2k/SecretHistories/assets/50756427/944a73ce-ce51-4c89-8b48-43486de100d6)
 ![dungeon2](https://github.com/Mooses2k/SecretHistories/assets/50756427/558a9493-e714-452b-85f3-d985b8e85138)
 ![dungeon3](https://github.com/Mooses2k/SecretHistories/assets/50756427/aa846d59-68b3-482b-ae6b-82db059fa879)
