@@ -41,11 +41,11 @@ UI/Settings/Music
 
 
 #### CHARACTERS & CONTROLLERS
-* Character inherits from KinematicBody, Player and Neophyte (Cultist) inherit from Character
-* Player Controller is abstraction that allows other future controllers such as top-down or 3rd person, but for now uses fps_control_mode.gd
-* Cultist AI is currently a Behavior Tree with plans to move to a GOAP system
-* Needs move to a more RigidBody controller like it used to have to avoid some of the glitchy physics interactions that can come from no inertia or infinite inertia
-* Character, Player, and Neophyte are all quite messy and can be scened out and cleaned up in many ways; this is the number one system in need of a rewrite
+* Character inherits from RigidBody3D to avoid infinite force glitches since this is a physics-based game. Clambering, pushing objects through walls, etc, we want to avoid.
+* HumanoidCharacter is the base that Player inherits from.
+* There's a Player Controller and then other parts of the controller (items, interactions) are separated out
+* Cultist AI is currently a Behavior Tree
+* Character attempts to largely follow a Model-View-Controller pattern
 
 #### WORLD GENERATION
 * Most complicated system, especially procedural navmesh generation; nevertheless, rarely a source of bugs
