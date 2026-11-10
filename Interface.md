@@ -139,7 +139,7 @@ Break-open/Cylinder-swing-out reloading (option for easy reloading with R)
 * **LAlt** - enter new shells (with speedloader if available) (feat to do two at a time)
 
 Bolt-action/stripper-clip reloading (option for easy reloading with R)
-* **R** - hold and release to cycle bolt for next shot, tapp to toggle bolt into open/closed position for reloading
+* **R** - hold and release to cycle bolt for next shot, tap to toggle bolt into open/closed position for reloading
 * **LAlt** - set stripper-clip in grooves
 * **Mouse-far-thumb (held)** - when held, presses rounds from stripper-clip into magazine
 
