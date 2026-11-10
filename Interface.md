@@ -87,7 +87,7 @@ Melee (knife/machete, cut & thrust sword/sabre, cudgel/mace/hatchet, sledgehamme
 (looking a bit right, left, or up of the enemy will put your weapon into a guard on that side)
 * **LMB (tap)** - Cut (there will be four thrusts and four cuts which will depend on which direction of the opponent's center the player is looking when they attack)
 * **LMB (held)** - If close and point is out of alignment, pommel-punch; otherwise, thrust and hold it there as long as player holds button (can eventually be used to impale something on a weapon and move it around, like taking it to the ground)
-* **R (offhand, held)** and **Mouse-thumb (mainhand, held)** - reverse grip (dagger or similar - more damage with reverse grip but more parryable, lower range slashes); for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held (or half-circle guard if in inside guard against cut 3)
+* **R (offhand, held)** and **Mouse-thumb (mainhand, held)** and optionally **RMB (mainhand, held)** - reverse grip (dagger or similar - more damage with reverse grip but more parryable, lower range slashes); for weapons like sabre where a reverse grip doesn't make sense, it puts you in a 'hanger' guard as long as it's held (or half-circle guard if in inside guard against cut 3)
 
 Melee (unarmed)
 * **LMB (tap)** - punch
