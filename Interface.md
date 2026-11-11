@@ -153,9 +153,9 @@ Pre-swing-out-cylinder revolver reloading like the Single Action Army (option fo
 
 Lever-action/Tube-magazine reloading (option for easy reloading with R)
 * **Mouse-far-thumb (held)** - when held, firearm is tilted into position
+* **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round; If Mouse-far-thumb held, click opens lever for loading or closes again when done; If in ADS, letting go and pressing again cycles; if hip-firing, tapping and releasing cycles; so basically toggling the ADS key
 * **LAlt** - enter new shells
 * **R** - racks shotgun
-* **RMB** - overrides aim for lever-action firearms when no round is chambered in order to chamber next round; If in ADS, letting go and pressing again cycles; if hip-firing, tapping and releasing cycles; so basically toggling the ADS key
 
 (for completeness/other time periods) (Semi-)automatic pistol/SMG/rifle reloading (option for easy reloading with R)
 * **Mouse-far-thumb** - magazine release button
